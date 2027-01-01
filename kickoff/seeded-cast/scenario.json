@@ -107,75 +107,261 @@
   "staffedSupplies": "season",
   "preload": "season",
   "scoringTargets": {
-    "BLUE": {
-      "centerXYZ": [
-        11.107,
-        -0.058,
-        1.757
-      ],
-      "shootXY": [
-        10.387,
-        -0.058
-      ],
-      "priority": 5.0,
-      "mode": "place",
-      "supportKey": "thing.vault blue 1",
-      "afterScore": "rest",
-      "pieceKinds": [
-        "piece.power-cube"
-      ],
-      "ferryXY": [
-        5.199,
-        1.44
-      ]
-    },
-    "RED": {
-      "centerXYZ": [
-        -11.107,
-        0.058,
-        1.757
-      ],
-      "shootXY": [
-        -10.387,
-        0.058
-      ],
-      "priority": 5.0,
-      "mode": "place",
-      "supportKey": "thing.vault red 1",
-      "afterScore": "rest",
-      "pieceKinds": [
-        "piece.power-cube"
-      ],
-      "ferryXY": [
-        -5.199,
-        1.44
-      ]
-    }
+    "BLUE": [
+      {
+        "centerXYZ": [
+          8.389,
+          -0.921,
+          0.25
+        ],
+        "shootXY": [
+          7.393,
+          -1.496
+        ],
+        "priority": 5.0,
+        "mode": "place",
+        "supportKey": "thing.exchange blue 1",
+        "afterScore": "leave",
+        "pieceKinds": [
+          "piece.power-cube"
+        ],
+        "shootPosesXY": [
+          [
+            7.393,
+            -1.496
+          ],
+          [
+            7.393,
+            -0.346
+          ],
+          [
+            7.239,
+            -0.921
+          ]
+        ],
+        "ferryXY": [
+          5.199,
+          1.44
+        ]
+      },
+      {
+        "centerXYZ": [
+          -0.0,
+          1.827,
+          1.902
+        ],
+        "shootXY": [
+          -0.575,
+          2.823
+        ],
+        "priority": 2.0,
+        "mode": "place",
+        "supportKey": "thing.scale-plate none 1",
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ],
+        "shootPosesXY": [
+          [
+            -0.575,
+            2.823
+          ],
+          [
+            -1.15,
+            1.827
+          ],
+          [
+            0.575,
+            2.823
+          ]
+        ]
+      },
+      {
+        "centerXYZ": [
+          3.962,
+          1.368,
+          0.61
+        ],
+        "shootXY": [
+          3.962,
+          2.518
+        ],
+        "priority": 2.0,
+        "mode": "place",
+        "supportKey": "thing.switch-plate blue 1",
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "centerXYZ": [
+          -3.963,
+          1.368,
+          0.61
+        ],
+        "shootXY": [
+          -3.963,
+          2.518
+        ],
+        "priority": 2.0,
+        "mode": "place",
+        "supportKey": "thing.switch-plate red 1",
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      }
+    ],
+    "RED": [
+      {
+        "centerXYZ": [
+          -8.389,
+          0.921,
+          0.25
+        ],
+        "shootXY": [
+          -7.393,
+          1.496
+        ],
+        "priority": 5.0,
+        "mode": "place",
+        "supportKey": "thing.exchange red 1",
+        "afterScore": "leave",
+        "pieceKinds": [
+          "piece.power-cube"
+        ],
+        "shootPosesXY": [
+          [
+            -7.393,
+            1.496
+          ],
+          [
+            -7.393,
+            0.346
+          ],
+          [
+            -7.239,
+            0.921
+          ]
+        ],
+        "ferryXY": [
+          -5.199,
+          1.44
+        ]
+      },
+      {
+        "centerXYZ": [
+          0.0,
+          -1.827,
+          1.902
+        ],
+        "shootXY": [
+          -1.15,
+          -1.827
+        ],
+        "priority": 2.0,
+        "mode": "place",
+        "supportKey": "thing.scale-plate none 2",
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ],
+        "shootPosesXY": [
+          [
+            -1.15,
+            -1.827
+          ],
+          [
+            -0.0,
+            -2.977
+          ],
+          [
+            0.996,
+            -2.402
+          ]
+        ]
+      },
+      {
+        "centerXYZ": [
+          3.963,
+          -1.368,
+          0.61
+        ],
+        "shootXY": [
+          3.963,
+          -2.518
+        ],
+        "priority": 2.0,
+        "mode": "place",
+        "supportKey": "thing.switch-plate blue 2",
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "centerXYZ": [
+          -3.962,
+          -1.368,
+          0.61
+        ],
+        "shootXY": [
+          -3.962,
+          -2.518
+        ],
+        "priority": 2.0,
+        "mode": "place",
+        "supportKey": "thing.switch-plate red 2",
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      }
+    ]
   },
   "endgameTargets": {
     "BLUE": [
       {
         "key": "thing.rung blue 1",
         "approachXY": [
-          1.162,
-          0.0
+          -0.897,
+          0.396
         ],
         "targetXYZ": [
-          0.462,
+          0.4615,
           0.0,
-          2.134
+          2.1125
         ],
+        "periods": [
+          "TELEOP"
+        ],
+        "pointsByPeriod": {
+          "TELEOP": 30.0
+        },
+        "minReachHeightM": 2.1125,
+        "stepReachM": 2.1125,
+        "requiredBumperBottomM": 0.1151,
+        "liftBodyBottomM": 0.12,
+        "levelRank": 1,
         "endsXYZ": [
           [
-            0.462,
-            -0.35,
-            2.134
+            0.4615,
+            -0.1651,
+            2.1125
           ],
           [
-            0.462,
-            0.35,
-            2.134
+            0.4615,
+            0.1651,
+            2.1125
           ]
+        ],
+        "awardIds": [
+          "award.climbing",
+          "award.parking"
+        ],
+        "ladderKeys": [
+          "thing.rung blue 1"
         ]
       }
     ],
@@ -183,25 +369,43 @@
       {
         "key": "thing.rung red 1",
         "approachXY": [
-          -1.162,
-          0.0
+          0.897,
+          0.396
         ],
         "targetXYZ": [
-          -0.462,
+          -0.4615,
           0.0,
-          2.134
+          2.1125
         ],
+        "periods": [
+          "TELEOP"
+        ],
+        "pointsByPeriod": {
+          "TELEOP": 30.0
+        },
+        "minReachHeightM": 2.1125,
+        "stepReachM": 2.1125,
+        "requiredBumperBottomM": 0.1151,
+        "liftBodyBottomM": 0.12,
+        "levelRank": 1,
         "endsXYZ": [
           [
-            -0.462,
-            -0.35,
-            2.134
+            -0.4615,
+            -0.1651,
+            2.1125
           ],
           [
-            -0.462,
-            0.35,
-            2.134
+            -0.4615,
+            0.1651,
+            2.1125
           ]
+        ],
+        "awardIds": [
+          "award.climbing",
+          "award.parking"
+        ],
+        "ladderKeys": [
+          "thing.rung red 1"
         ]
       }
     ]

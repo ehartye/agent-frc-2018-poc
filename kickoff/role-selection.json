@@ -1,0 +1,30 @@
+{
+  "schema": "agent-frc/role-selection@1",
+  "role": "scale-switch-cycler",
+  "title": "Scale + Switch High-Reach Cycler (2.13 m Rung Climb)",
+  "status": "selected",
+  "recordedAt": "2027-01-01T23:21:09.197Z",
+  "recordedBy": "2018 Design Pod",
+  "actor": {
+    "kind": "students",
+    "who": "2018 Design Pod"
+  },
+  "upstreamArchetypeApproval": {
+    "file": "archetype-approval.json",
+    "sha256": "99cfa33da080de67a19c8f91f3017cac90c612e45825673f9a56baa771ede836"
+  },
+  "fallbackRole": "scale-rung-climber",
+  "patternNarrative": "Scale ownership anchors every driver pressure: scale-dominance finishes #1 at rookie (+70.8, 7-1-0, Nash 100%), veteran (+98.0, 8-0-0, Nash 100%), and elite (+121.4, 8-0-0, Nash 100%). Switch+Vault rush and full-time zone denial cannot overcome ceded Scale seconds.",
+  "season": "2018",
+  "rationale": "Select scale-switch-cycler as primary CP3b/CP4 conceptual role (with differential-drive scale-rung-climber as lower-complexity fallback) because Scale reach (>=2.00 m), swerve maneuverability (+51 to +79 pts matched speed), and 2.13 m Rung climb (+28 to +73 pts over park) deliver the highest margin across all tested ecosystems.",
+  "evidence": [
+    {
+      "file": "meta-matrix.json",
+      "sha256": "c4f008a89e42975840f11c387f2f9a400150f1707d4d61d7aa0abc3860f13946"
+    },
+    {
+      "file": "archetype-approval.json",
+      "sha256": "99cfa33da080de67a19c8f91f3017cac90c612e45825673f9a56baa771ede836"
+    }
+  ]
+}

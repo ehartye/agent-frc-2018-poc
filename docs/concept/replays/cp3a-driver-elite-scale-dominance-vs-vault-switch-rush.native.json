@@ -1,0 +1,6328 @@
+{
+  "nativeOutcome": {
+    "format": "game_model referee",
+    "model_version": 34,
+    "level": "QUALIFICATION",
+    "events": [],
+    "disputed": [],
+    "readings": [
+      {
+        "reading": null,
+        "log": {
+          "level": "QUALIFICATION",
+          "events": [],
+          "alliances": [
+            {
+              "alliance": "RED",
+              "happened": [
+                {
+                  "achievement": "ach.auto-run",
+                  "period": "period.auto",
+                  "robot": 1,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.auto-run",
+                  "period": "period.auto",
+                  "robot": 2,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.auto-run",
+                  "period": "period.auto",
+                  "robot": 3,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.boost-switch",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.climbing",
+                  "period": "period.teleop",
+                  "robot": 1,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.levitate",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.scale-ownership-est",
+                  "period": "period.auto",
+                  "robot": null,
+                  "count": 3
+                },
+                {
+                  "achievement": "ach.scale-ownership-est",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 4
+                },
+                {
+                  "achievement": "ach.scale-ownership-sec",
+                  "period": "period.auto",
+                  "robot": null,
+                  "count": 8
+                },
+                {
+                  "achievement": "ach.scale-ownership-sec",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 58
+                },
+                {
+                  "achievement": "ach.switch-owned-auto-end",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.switch-ownership-est",
+                  "period": "period.auto",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.switch-ownership-sec",
+                  "period": "period.auto",
+                  "robot": null,
+                  "count": 10
+                },
+                {
+                  "achievement": "ach.switch-ownership-sec",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 125
+                },
+                {
+                  "achievement": "ach.switch-ownership-sec-boost",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 10
+                },
+                {
+                  "achievement": "ach.vault-boost-cube",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 2
+                },
+                {
+                  "achievement": "ach.vault-force-cube",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 3
+                },
+                {
+                  "achievement": "ach.vault-levitate-cube",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 3
+                }
+              ],
+              "penalties": [
+                {
+                  "penalty": "pen.foul",
+                  "robot": null,
+                  "count": 2
+                },
+                {
+                  "penalty": "pen.match-held",
+                  "robot": null,
+                  "count": 3
+                }
+              ]
+            },
+            {
+              "alliance": "BLUE",
+              "happened": [
+                {
+                  "achievement": "ach.auto-run",
+                  "period": "period.auto",
+                  "robot": 1,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.auto-run",
+                  "period": "period.auto",
+                  "robot": 2,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.auto-run",
+                  "period": "period.auto",
+                  "robot": 3,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.scale-ownership-est",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 2
+                },
+                {
+                  "achievement": "ach.scale-ownership-sec",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 51
+                },
+                {
+                  "achievement": "ach.switch-ownership-est",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "achievement": "ach.switch-ownership-sec",
+                  "period": "period.teleop",
+                  "robot": null,
+                  "count": 132
+                }
+              ],
+              "penalties": [
+                {
+                  "penalty": "pen.foul",
+                  "robot": null,
+                  "count": 1
+                },
+                {
+                  "penalty": "pen.match-held",
+                  "robot": null,
+                  "count": 3
+                }
+              ]
+            }
+          ]
+        },
+        "score": {
+          "season": "2018",
+          "level": "QUALIFICATION",
+          "complete": true,
+          "incomplete": [],
+          "untold": [],
+          "alliances": {
+            "RED": {
+              "match_points": {
+                "q": "Points",
+                "si": 371.0,
+                "num": 371,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              },
+              "ranking_points": {
+                "q": "RankingPoints",
+                "si": 3.0,
+                "num": 3,
+                "den": 1,
+                "base": "ranking points",
+                "shown": "ranking points"
+              },
+              "team_ranking_points": {
+                "1": {
+                  "q": "RankingPoints",
+                  "si": 3.0,
+                  "num": 3,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "2": {
+                  "q": "RankingPoints",
+                  "si": 3.0,
+                  "num": 3,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "3": {
+                  "q": "RankingPoints",
+                  "si": 3.0,
+                  "num": 3,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                }
+              },
+              "other_credit": {
+                "q": "OtherCredit",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "credits",
+                "shown": "credits"
+              },
+              "result": "WIN",
+              "lines": [
+                {
+                  "row": "award.auto-run",
+                  "term": "AUTO-RUN",
+                  "label": "AUTO-RUN",
+                  "amount": {
+                    "q": "Points",
+                    "si": 15.0,
+                    "num": 15,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.climbing",
+                  "term": "CLIMBING",
+                  "label": "CLIMBING",
+                  "amount": {
+                    "q": "Points",
+                    "si": 30.0,
+                    "num": 30,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.levitate",
+                  "term": "LEVITATE",
+                  "label": "LEVITATE free climb",
+                  "amount": {
+                    "q": "Points",
+                    "si": 30.0,
+                    "num": 30,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.switch-est-auto",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "SWITCH OWNERSHIP established (AUTO)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 2.0,
+                    "num": 2,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.switch-sec-auto",
+                  "term": "ALLIANCE\u2019S SWITCH",
+                  "label": "SWITCH OWNERSHIP per second (AUTO)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 20.0,
+                    "num": 20,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.switch-sec-teleop",
+                  "term": "ALLIANCE\u2019S SWITCH",
+                  "label": "SWITCH OWNERSHIP per second (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 125.0,
+                    "num": 125,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.switch-sec-boost",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "SWITCH OWNERSHIP per second (BOOST)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 20.0,
+                    "num": 20,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.scale-est-auto",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "SCALE OWNERSHIP established (AUTO)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 6.0,
+                    "num": 6,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.scale-sec-auto",
+                  "term": "SCALE",
+                  "label": "SCALE OWNERSHIP per second (AUTO)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 16.0,
+                    "num": 16,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.scale-est-teleop",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "SCALE OWNERSHIP established (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 4.0,
+                    "num": 4,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.scale-sec-teleop",
+                  "term": "SCALE",
+                  "label": "SCALE OWNERSHIP per second (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 58.0,
+                    "num": 58,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.vault-force",
+                  "term": "VAULT",
+                  "label": "VAULT POWER CUBE (FORCE)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 15.0,
+                    "num": 15,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.vault-boost",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "VAULT POWER CUBE (BOOST)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 10.0,
+                    "num": 10,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.vault-levitate",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "VAULT POWER CUBE (LEVITATE)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 15.0,
+                    "num": 15,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.auto-quest",
+                  "term": "AUTO QUEST",
+                  "label": "AUTO QUEST RP",
+                  "amount": {
+                    "q": "RankingPoints",
+                    "si": 1.0,
+                    "num": 1,
+                    "den": 1,
+                    "base": "ranking points",
+                    "shown": "ranking points"
+                  }
+                },
+                {
+                  "row": "award.win",
+                  "term": "Win",
+                  "label": "Win RP",
+                  "amount": {
+                    "q": "RankingPoints",
+                    "si": 2.0,
+                    "num": 2,
+                    "den": 1,
+                    "base": "ranking points",
+                    "shown": "ranking points"
+                  }
+                },
+                {
+                  "row": "pen.foul",
+                  "term": "FOUL",
+                  "label": "FOUL given to BLUE",
+                  "amount": {
+                    "q": "Points",
+                    "si": 5.0,
+                    "num": 5,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                }
+              ],
+              "reached": [
+                "ach.three-auto-runs",
+                "ach.auto-quest",
+                "ach.win"
+              ],
+              "notes": [
+                "store.vault-force: 3 put in, 0 used",
+                "store.vault-boost: 2 put in, 0 used",
+                "store.vault-levitate: 3 put in, 3 used",
+                "the alliance received 3 x pen.match-held (MATCH_HELD)"
+              ]
+            },
+            "BLUE": {
+              "match_points": {
+                "q": "Points",
+                "si": 211.0,
+                "num": 211,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              },
+              "ranking_points": {
+                "q": "RankingPoints",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "ranking points",
+                "shown": "ranking points"
+              },
+              "team_ranking_points": {
+                "1": {
+                  "q": "RankingPoints",
+                  "si": 0.0,
+                  "num": 0,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "2": {
+                  "q": "RankingPoints",
+                  "si": 0.0,
+                  "num": 0,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                },
+                "3": {
+                  "q": "RankingPoints",
+                  "si": 0.0,
+                  "num": 0,
+                  "den": 1,
+                  "base": "ranking points",
+                  "shown": "ranking points"
+                }
+              },
+              "other_credit": {
+                "q": "OtherCredit",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "credits",
+                "shown": "credits"
+              },
+              "result": "LOSS",
+              "lines": [
+                {
+                  "row": "award.auto-run",
+                  "term": "AUTO-RUN",
+                  "label": "AUTO-RUN",
+                  "amount": {
+                    "q": "Points",
+                    "si": 15.0,
+                    "num": 15,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.switch-est-teleop",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "SWITCH OWNERSHIP established (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 1.0,
+                    "num": 1,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.switch-sec-teleop",
+                  "term": "ALLIANCE\u2019S SWITCH",
+                  "label": "SWITCH OWNERSHIP per second (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 132.0,
+                    "num": 132,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.scale-est-teleop",
+                  "term": {
+                    "not_stated": "the manual prints no name for it"
+                  },
+                  "label": "SCALE OWNERSHIP established (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 2.0,
+                    "num": 2,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "award.scale-sec-teleop",
+                  "term": "SCALE",
+                  "label": "SCALE OWNERSHIP per second (TELEOP)",
+                  "amount": {
+                    "q": "Points",
+                    "si": 51.0,
+                    "num": 51,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                },
+                {
+                  "row": "pen.foul",
+                  "term": "FOUL",
+                  "label": "FOUL given to RED",
+                  "amount": {
+                    "q": "Points",
+                    "si": 10.0,
+                    "num": 10,
+                    "den": 1,
+                    "base": "match points",
+                    "shown": "match points"
+                  }
+                }
+              ],
+              "reached": [
+                "ach.three-auto-runs"
+              ],
+              "notes": [
+                "the alliance received 3 x pen.match-held (MATCH_HELD)"
+              ]
+            }
+          }
+        },
+        "credits": [
+          {
+            "achievement": "ach.auto-run",
+            "alliance": "BLUE",
+            "robot": "B1",
+            "period": "period.auto",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.auto-run",
+            "alliance": "BLUE",
+            "robot": "B2",
+            "period": "period.auto",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.auto-run",
+            "alliance": "BLUE",
+            "robot": "B3",
+            "period": "period.auto",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.auto-run",
+            "alliance": "RED",
+            "robot": "R1",
+            "period": "period.auto",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.auto-run",
+            "alliance": "RED",
+            "robot": "R2",
+            "period": "period.auto",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.auto-run",
+            "alliance": "RED",
+            "robot": "R3",
+            "period": "period.auto",
+            "count": 1,
+            "asserted": false,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.boost-switch",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 1,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.climbing",
+            "alliance": "RED",
+            "robot": "R1",
+            "period": "period.teleop",
+            "count": 1,
+            "asserted": true,
+            "officials_call": false,
+            "checks": [
+              150
+            ]
+          },
+          {
+            "achievement": "ach.levitate",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 1,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.scale-ownership-est",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 2,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.scale-ownership-est",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.auto",
+            "count": 3,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.scale-ownership-est",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 4,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.scale-ownership-sec",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 51,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.scale-ownership-sec",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.auto",
+            "count": 8,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.scale-ownership-sec",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 58,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-owned-auto-end",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 1,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-ownership-est",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 1,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-ownership-est",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.auto",
+            "count": 1,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-ownership-sec",
+            "alliance": "BLUE",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 132,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-ownership-sec",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.auto",
+            "count": 10,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-ownership-sec",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 125,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.switch-ownership-sec-boost",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 10,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.vault-boost-cube",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 2,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.vault-force-cube",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 3,
+            "asserted": true,
+            "officials_call": false
+          },
+          {
+            "achievement": "ach.vault-levitate-cube",
+            "alliance": "RED",
+            "robot": null,
+            "period": "period.teleop",
+            "count": 3,
+            "asserted": true,
+            "officials_call": false
+          }
+        ],
+        "timeline": [
+          {
+            "state": "ach.auto-run",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 0.0
+          },
+          {
+            "state": "ach.auto-run",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 0.0
+          },
+          {
+            "state": "ach.auto-run",
+            "holder": "B3",
+            "change": "BEGIN",
+            "at": 0.0
+          },
+          {
+            "state": "ach.auto-run",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 0.0
+          },
+          {
+            "state": "ach.auto-run",
+            "holder": "R2",
+            "change": "BEGIN",
+            "at": 0.0
+          },
+          {
+            "state": "ach.auto-run",
+            "holder": "R3",
+            "change": "BEGIN",
+            "at": 0.0
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 3.1
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 4.1
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 4.1
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 4.9
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 5.5
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 5.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "END",
+            "at": 6.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 6.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 8.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 8.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B3",
+            "change": "BEGIN",
+            "at": 12.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B3",
+            "change": "END",
+            "at": 13.9
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 14.5
+          },
+          {
+            "state": "ach.switch-owned-auto-end",
+            "holder": "RED",
+            "change": "BEGIN",
+            "at": 15.0
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 15.5
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 17.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 17.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 17.5
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "END",
+            "at": 17.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 17.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 17.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 18.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 18.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 19.9
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 19.9
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "END",
+            "at": 20.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "END",
+            "at": 20.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "END",
+            "at": 20.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 20.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B3",
+            "change": "BEGIN",
+            "at": 20.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 20.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 21.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 21.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 21.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B3",
+            "change": "END",
+            "at": 21.9
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "END",
+            "at": 22.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 23.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 25.9
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 26.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 26.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 26.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "END",
+            "at": 26.9
+          },
+          {
+            "state": "ach.boost-1",
+            "holder": "RED",
+            "change": "BEGIN",
+            "at": 29.8
+          },
+          {
+            "state": "ach.boost-switch",
+            "holder": "RED",
+            "change": "BEGIN",
+            "at": 29.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "END",
+            "at": 31.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 33.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 34.8
+          },
+          {
+            "state": "ach.force-2",
+            "holder": "RED",
+            "change": "BEGIN",
+            "at": 34.9
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 35.0
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 36.7
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 37.3
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 37.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "END",
+            "at": 37.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 37.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 37.9
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "END",
+            "at": 38.2
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 38.2
+          },
+          {
+            "state": "ach.boost-1",
+            "holder": "RED",
+            "change": "END",
+            "at": 39.8
+          },
+          {
+            "state": "ach.boost-switch",
+            "holder": "RED",
+            "change": "END",
+            "at": 39.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "END",
+            "at": 39.8
+          },
+          {
+            "state": "ach.force-2",
+            "holder": "RED",
+            "change": "END",
+            "at": 44.9
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 47.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 48.4
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 48.4
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 48.4
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "END",
+            "at": 48.7
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 48.7
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 49.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 49.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "END",
+            "at": 49.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 50.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 50.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 50.2
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "END",
+            "at": 50.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "END",
+            "at": 50.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 51.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 51.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 52.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 52.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 53.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 53.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 53.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 54.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 55.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 56.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 58.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 59.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 59.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 59.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 60.6
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 60.6
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 60.6
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "END",
+            "at": 61.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 61.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 62.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 62.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 63.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 64.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 65.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 65.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 65.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 65.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 66.6
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 68.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 68.9
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 75.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 75.9
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "END",
+            "at": 76.5
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 76.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 76.5
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 76.9
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "END",
+            "at": 77.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 77.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "END",
+            "at": 77.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 78.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 79.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 88.9
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 89.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 89.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "END",
+            "at": 91.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 96.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "END",
+            "at": 97.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 98.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 100.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 105.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 105.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "END",
+            "at": 106.2
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 106.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 106.2
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "END",
+            "at": 107.2
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 116.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 116.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 117.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 117.2
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "END",
+            "at": 117.3
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "END",
+            "at": 118.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 124.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 124.9
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 125.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 125.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 132.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 132.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 132.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "R1",
+            "change": "END",
+            "at": 133.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 133.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 134.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 135.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 135.9
+          },
+          {
+            "state": "ach.climbing",
+            "holder": "R1",
+            "change": "BEGIN",
+            "at": 136.2
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "END",
+            "at": 136.2
+          },
+          {
+            "state": "ach.parking",
+            "holder": "R1",
+            "change": "END",
+            "at": 136.2
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 136.2
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B2",
+            "change": "END",
+            "at": 137.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 137.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 138.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R2",
+            "change": "BEGIN",
+            "at": 140.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 141.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 142.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 143.8
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B2",
+            "change": "END",
+            "at": 144.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "BEGIN",
+            "at": 144.9
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R3",
+            "change": "BEGIN",
+            "at": 144.9
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R3",
+            "change": "END",
+            "at": 145.2
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "R3",
+            "change": "BEGIN",
+            "at": 146.8
+          },
+          {
+            "state": "ach.in-own-null-territory",
+            "holder": "B1",
+            "change": "BEGIN",
+            "at": 148.6
+          },
+          {
+            "state": "ach.in-own-platform-zone",
+            "holder": "B1",
+            "change": "END",
+            "at": 148.6
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B1",
+            "change": "END",
+            "at": 148.8
+          },
+          {
+            "state": "ach.parking",
+            "holder": "B2",
+            "change": "END",
+            "at": 149.9
+          }
+        ],
+        "violations": [
+          {
+            "rule": "req.g01-start",
+            "robot": "B1",
+            "alliance": "BLUE",
+            "begin": 0.0,
+            "end": 2.8,
+            "period": "MATCH_START",
+            "value": null,
+            "asserted": true,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x MATCH held until corrected (pen.match-held) to violating_alliance: opponent gets 0 match points; The match will not start until the problem is fixed."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "req.g01-start",
+            "robot": "B2",
+            "alliance": "BLUE",
+            "begin": 0.0,
+            "end": 2.8,
+            "period": "MATCH_START",
+            "value": null,
+            "asserted": true,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x MATCH held until corrected (pen.match-held) to violating_alliance: opponent gets 0 match points; The match will not start until the problem is fixed."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "req.g01-start",
+            "robot": "B3",
+            "alliance": "BLUE",
+            "begin": 0.0,
+            "end": 2.8,
+            "period": "MATCH_START",
+            "value": null,
+            "asserted": true,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x MATCH held until corrected (pen.match-held) to violating_alliance: opponent gets 0 match points; The match will not start until the problem is fixed."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "req.g01-start",
+            "robot": "R1",
+            "alliance": "RED",
+            "begin": 0.0,
+            "end": 2.8,
+            "period": "MATCH_START",
+            "value": null,
+            "asserted": true,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x MATCH held until corrected (pen.match-held) to violating_alliance: opponent gets 0 match points; The match will not start until the problem is fixed."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "req.g01-start",
+            "robot": "R2",
+            "alliance": "RED",
+            "begin": 0.0,
+            "end": 2.8,
+            "period": "MATCH_START",
+            "value": null,
+            "asserted": true,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x MATCH held until corrected (pen.match-held) to violating_alliance: opponent gets 0 match points; The match will not start until the problem is fixed."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "req.g01-start",
+            "robot": "R3",
+            "alliance": "RED",
+            "begin": 0.0,
+            "end": 2.8,
+            "period": "MATCH_START",
+            "value": null,
+            "asserted": true,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x MATCH held until corrected (pen.match-held) to violating_alliance: opponent gets 0 match points; The match will not start until the problem is fixed."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 0.0,
+                "num": 0,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "limit.g22",
+            "robot": "R3",
+            "alliance": "RED",
+            "begin": 4.1,
+            "end": 150.0,
+            "period": "period.auto",
+            "value": 2.0,
+            "asserted": false,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x FOUL (pen.foul) to violating_alliance: opponent gets 5 match points; Only gives points to the opponent."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 5.0,
+                "num": 5,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "limit.g22",
+            "robot": "B2",
+            "alliance": "BLUE",
+            "begin": 11.2,
+            "end": 150.0,
+            "period": "period.auto",
+            "value": 2.0,
+            "asserted": false,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x FOUL (pen.foul) to violating_alliance: opponent gets 5 match points; Only gives points to the opponent."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 5.0,
+                "num": 5,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          },
+          {
+            "rule": "limit.g22",
+            "robot": "R2",
+            "alliance": "RED",
+            "begin": 11.5,
+            "end": 150.0,
+            "period": "period.auto",
+            "value": 2.0,
+            "asserted": false,
+            "excusable": [],
+            "cost": {
+              "tiers": [
+                0
+              ],
+              "lines": [
+                "1 x FOUL (pen.foul) to violating_alliance: opponent gets 5 match points; Only gives points to the opponent."
+              ],
+              "opponent_points": {
+                "q": "Points",
+                "si": 5.0,
+                "num": 5,
+                "den": 1,
+                "base": "match points",
+                "shown": "match points"
+              }
+            }
+          }
+        ],
+        "undecided": [
+          {
+            "test": "limit.g05",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g05",
+            "holder": "B2",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g05",
+            "holder": "B3",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g05",
+            "holder": "R1",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g05",
+            "holder": "R2",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g05",
+            "holder": "R3",
+            "fact": "measure",
+            "missing": "the EXTENSION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-repin-wait",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the DURATION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-repin-wait",
+            "holder": "B2",
+            "fact": "measure",
+            "missing": "the DURATION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-repin-wait",
+            "holder": "B3",
+            "fact": "measure",
+            "missing": "the DURATION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-repin-wait",
+            "holder": "R1",
+            "fact": "measure",
+            "missing": "the DURATION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-repin-wait",
+            "holder": "R2",
+            "fact": "measure",
+            "missing": "the DURATION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-repin-wait",
+            "holder": "R3",
+            "fact": "measure",
+            "missing": "the DURATION of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the DISTANCE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "B1",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "B2",
+            "fact": "conditions.1",
+            "missing": "the DISTANCE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "B2",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "B3",
+            "fact": "conditions.1",
+            "missing": "the DISTANCE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "B3",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "R1",
+            "fact": "conditions.1",
+            "missing": "the DISTANCE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "R1",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "R2",
+            "fact": "conditions.1",
+            "missing": "the DISTANCE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "R2",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "R3",
+            "fact": "conditions.1",
+            "missing": "the DISTANCE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.g14-separation",
+            "holder": "R3",
+            "fact": "conditions.1",
+            "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.r66-bandwidth",
+            "holder": "B1",
+            "fact": "measure",
+            "missing": "the DATA_RATE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.r66-bandwidth",
+            "holder": "B2",
+            "fact": "measure",
+            "missing": "the DATA_RATE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.r66-bandwidth",
+            "holder": "B3",
+            "fact": "measure",
+            "missing": "the DATA_RATE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.r66-bandwidth",
+            "holder": "R1",
+            "fact": "measure",
+            "missing": "the DATA_RATE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.r66-bandwidth",
+            "holder": "R2",
+            "fact": "measure",
+            "missing": "the DATA_RATE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "limit.r66-bandwidth",
+            "holder": "R3",
+            "fact": "measure",
+            "missing": "the DATA_RATE of thing.robot",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.a05",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 14.9,
+            "ticks": 29
+          },
+          {
+            "test": "req.g03-a",
+            "holder": "thing.drivers-and-coaches",
+            "fact": "actor",
+            "missing": "facts about thing.drivers-and-coaches (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 0.0,
+            "ticks": 1
+          },
+          {
+            "test": "req.g03-b",
+            "holder": "thing.human-player",
+            "fact": "actor",
+            "missing": "facts about thing.human-player (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 0.0,
+            "ticks": 1
+          },
+          {
+            "test": "req.g03-c",
+            "holder": "thing.technician",
+            "fact": "actor",
+            "missing": "facts about thing.technician (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 0.0,
+            "ticks": 1
+          },
+          {
+            "test": "req.h10",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 150.0,
+            "ticks": 375
+          },
+          {
+            "test": "req.h11",
+            "holder": "thing.coach",
+            "fact": "actor",
+            "missing": "facts about thing.coach (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.h12",
+            "holder": "thing.coach",
+            "fact": "actor",
+            "missing": "facts about thing.coach (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s02",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 0.0,
+            "ticks": 1
+          },
+          {
+            "test": "req.s04",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s05",
+            "holder": "B1",
+            "fact": "demands.1",
+            "missing": "a geometry item for zone zone.outside-field",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s05",
+            "holder": "B2",
+            "fact": "demands.1",
+            "missing": "a geometry item for zone zone.outside-field",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s05",
+            "holder": "B3",
+            "fact": "demands.1",
+            "missing": "a geometry item for zone zone.outside-field",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s05",
+            "holder": "R1",
+            "fact": "demands.1",
+            "missing": "a geometry item for zone zone.outside-field",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s05",
+            "holder": "R2",
+            "fact": "demands.1",
+            "missing": "a geometry item for zone zone.outside-field",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s05",
+            "holder": "R3",
+            "fact": "demands.1",
+            "missing": "a geometry item for zone zone.outside-field",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.s06",
+            "holder": "thing.drive-team",
+            "fact": "actor",
+            "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          },
+          {
+            "test": "req.t10",
+            "holder": "thing.pit-crew",
+            "fact": "actor",
+            "missing": "facts about thing.pit-crew (a snapshot holds facts about robots and pieces)",
+            "first": 0.0,
+            "last": 149.9,
+            "ticks": 374
+          }
+        ],
+        "events": [
+          {
+            "at": 3.1,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 4.1,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 4.9,
+            "key": "thing.switch-est red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-est"
+            ]
+          },
+          {
+            "at": 5.1,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 5.8,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 5.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 6.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 6.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 7.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 7.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 8.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 8.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 9.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 9.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 10.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 10.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 11.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 11.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 12.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 13.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 14.5,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 14.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 15.5,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 15.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 15.9001,
+            "key": "thing.vault-levitate red 1",
+            "piece": "st-power-cube-pile-red-7",
+            "robot": "R2",
+            "credited": [
+              "ach.vault-levitate-cube"
+            ]
+          },
+          {
+            "at": 16.5,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 16.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 17.5,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 17.8,
+            "key": "thing.switch-est blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-est"
+            ]
+          },
+          {
+            "at": 17.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 18.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 18.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 19.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 19.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 20.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 20.8,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 20.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 21.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 21.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 21.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 21.9001,
+            "key": "thing.vault-levitate red 1",
+            "piece": "power-cube-portal-red-2-3",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-levitate-cube"
+            ]
+          },
+          {
+            "at": 22.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 22.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 22.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 23.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 23.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 23.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 24.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 24.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 25.5,
+            "key": "thing.vault-levitate red 1",
+            "piece": "st-power-cube-pile-red-1",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-levitate-cube",
+              "ach.levitate"
+            ]
+          },
+          {
+            "at": 25.6,
+            "key": "thing.vault red 1",
+            "piece": null,
+            "robot": null,
+            "credited": []
+          },
+          {
+            "at": 25.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 25.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 26.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 26.8,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 26.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 27.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 27.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 27.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 28.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 28.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 28.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 29.7,
+            "key": "thing.vault-boost red 1",
+            "piece": "st-power-cube-pile-red-2",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-boost-cube"
+            ]
+          },
+          {
+            "at": 29.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 29.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 29.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 30.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 30.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 30.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 31.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 31.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 31.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 32.1,
+            "key": "thing.vault-force red 1",
+            "piece": "power-cube-portal-red-1-3",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-force-cube"
+            ]
+          },
+          {
+            "at": 32.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 32.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 32.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 33.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 33.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 33.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 34.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 34.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 34.8001,
+            "key": "thing.vault-force red 1",
+            "piece": "power-cube-portal-red-1-5",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-force-cube"
+            ]
+          },
+          {
+            "at": 34.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 34.9,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 35.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 35.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 35.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 36.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 36.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 36.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 37.2,
+            "key": "thing.vault-force red 1",
+            "piece": "power-cube-portal-red-1-4",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-force-cube"
+            ]
+          },
+          {
+            "at": 37.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 37.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 37.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 38.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 38.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec-boost"
+            ]
+          },
+          {
+            "at": 38.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 39.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 39.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 39.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 40.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 40.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 40.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 41.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 41.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 41.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 42.0001,
+            "key": "thing.vault-boost red 1",
+            "piece": "st-power-cube-switch-red-3",
+            "robot": "R3",
+            "credited": [
+              "ach.vault-boost-cube"
+            ]
+          },
+          {
+            "at": 42.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 42.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 42.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 43.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 43.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 43.9,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 44.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 44.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 45.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 45.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 46.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 46.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 47.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 47.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 48.4,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 48.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 48.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 49.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 49.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 50.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 50.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 51.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 51.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 52.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 52.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 53.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 53.8,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 53.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 54.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 54.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 54.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 55.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 55.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 55.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 56.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 56.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 56.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 57.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 57.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 57.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 58.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 58.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 58.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 59.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 59.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 59.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 60.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 60.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 60.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 61.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 61.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 61.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 62.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 62.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 62.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 63.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 63.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 63.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 64.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 64.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 64.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 65.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 65.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 65.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 66.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 66.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 66.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 67.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 67.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 67.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 68.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 68.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 68.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 69.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 69.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 69.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 70.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 70.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 70.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 71.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 71.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 71.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 72.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 72.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 72.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 73.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 73.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 73.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 74.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 74.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 74.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 75.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 75.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 75.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 76.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 76.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 76.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 77.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 77.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 77.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 78.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 78.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 78.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 79.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 79.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 79.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 80.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 80.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 80.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 81.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 81.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 81.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 82.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 82.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 82.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 83.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 83.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 83.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 84.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 84.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 84.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 85.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 85.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 85.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 86.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 86.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 86.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 87.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 87.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 87.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 88.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 88.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 88.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 89.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 89.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 89.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 90.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 90.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 90.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 91.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 91.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 91.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 92.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 92.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 92.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 93.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 93.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 93.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 94.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 94.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 94.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 95.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 95.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 95.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 96.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 96.8,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "R1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 96.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 97.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 97.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 98.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 98.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 99.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 99.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 100.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 100.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 101.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 101.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 102.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 102.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 103.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 103.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 104.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 104.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 105.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 105.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 106.2,
+            "key": "thing.scale-est none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-est"
+            ]
+          },
+          {
+            "at": 106.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 106.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 107.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 107.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 107.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 108.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 108.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 108.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 109.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 109.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 109.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 110.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 110.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 110.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 111.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 111.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 111.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 112.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 112.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 112.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 113.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 113.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 113.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 114.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 114.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 114.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 115.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 115.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 115.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 116.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 116.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 116.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 117.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 117.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 117.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 118.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 118.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 118.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 119.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 119.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 119.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 120.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 120.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 120.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 121.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 121.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 121.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 122.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 122.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 122.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 123.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 123.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 123.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 124.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 124.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 124.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 125.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 125.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 125.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 126.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 126.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 126.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 127.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 127.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 127.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 128.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 128.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 128.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 129.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 129.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 129.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 130.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 130.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 130.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 131.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 131.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 131.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 132.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 132.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 132.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 133.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 133.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 133.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 134.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 134.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 134.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 135.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 135.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 135.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 136.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 136.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 136.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 137.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 137.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 137.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 138.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 138.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 138.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 139.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 139.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 139.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 140.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 140.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 140.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 141.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 141.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 141.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 142.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 142.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 142.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 143.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 143.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 143.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 144.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 144.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 144.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 145.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 145.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 145.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 146.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 146.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 146.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 147.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 147.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 147.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 148.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B2",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 148.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 148.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 149.2,
+            "key": "thing.scale-sec none 1",
+            "piece": null,
+            "robot": "B1",
+            "credited": [
+              "ach.scale-ownership-sec"
+            ]
+          },
+          {
+            "at": 149.8,
+            "key": "thing.switch-sec blue 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          },
+          {
+            "at": 149.9,
+            "key": "thing.switch-sec red 1",
+            "piece": null,
+            "robot": null,
+            "credited": [
+              "ach.switch-ownership-sec"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

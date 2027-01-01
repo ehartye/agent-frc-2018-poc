@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/kickoff-motion-scope@1",
   "status": "approved",
-  "recordedAt": "2027-01-01T21:51:08.417Z",
+  "recordedAt": "2027-01-01T23:10:42.854Z",
   "actor": {
     "kind": "students",
     "who": "2018 Design Pod"
   },
   "catalog": {
     "file": "motions-catalog.json",
-    "sha256": "b294aaee2c790a9e4849f889bcd87a067a6cbca67b1a0641417a6a7f06d50992"
+    "sha256": "f4d7c512c49d203349f4d7a8704e815c428116d79f585dea94b754f3a89b9d7a"
   },
   "rationale": "Analyze the nine core 2018 FIRST POWER UP circuits (Switch and Scale ownership, Vault delivery via Alliance Station and Portal, Exchange lower-opening banking route, LEVITATE Power Up, Auto-Line crossing, Platform Park, and 2.13 m Rung Climb) and exclude eight duplicate Switch/Scale ownership sub-rows plus the non-drivable game-piece Exchange tunnel.",
   "decisions": [
@@ -106,15 +106,15 @@
   "proposalChecks": [
     {
       "file": "proposals/vault-and-climb.result.json",
-      "sha256": "d474ce74edada008cdd0547a396b524a0fa098b9f4753fcadb225f31c9dd03ad"
+      "sha256": "2aed56ea9e40c6ec020401f18cbe86cc7148e5108fd3649d7d0ebe13045a2c14"
     },
     {
       "file": "proposals/auto-quest-face-boss.result.json",
-      "sha256": "df49e6a6fe470bc72cad1e6f8decc6b8a4c6a0c22f26561f35142c195ba10469"
+      "sha256": "2a3ea7a3a507b70e6bdeb6b11bae070a0bbeb99e12b41e0872844a6dcbc5400d"
     },
     {
       "file": "proposals/scale-switch-vs-vault-climb.result.json",
-      "sha256": "5599d7a600c47941f0178604eddd22c66d315a4e433fa728d9ad7c57ed7116b5"
+      "sha256": "77b422fe188a960b77bc54141502b25e5fb99753c21ceb8abdf58159acd6cfcc"
     }
   ]
 }

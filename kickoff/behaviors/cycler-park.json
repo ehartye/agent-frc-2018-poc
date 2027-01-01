@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "label": "Cycler + Platform Park",
+  "arbiter": {
+    "decision_interval_s": 0.25,
+    "commitment_s": 0.45,
+    "confirm_s": 1.2,
+    "recovery_s": 1.0,
+    "cooldown_s": 1.5
+  },
+  "behaviors": [
+    {
+      "module": "endgame_climb",
+      "priority": 4.0,
+      "params": {
+        "start_remaining_s": 10.0,
+        "expected_points": 5.0,
+        "cycle_points": 3.0
+      }
+    },
+    {
+      "module": "score_target",
+      "priority": 3.0,
+      "params": {
+        "min_batch": 1,
+        "when_closed": "defer",
+        "stage_lead_s": 2.0
+      }
+    },
+    {
+      "module": "collect_stock",
+      "priority": 2.0,
+      "params": {
+        "fill_target": 1
+      }
+    }
+  ],
+  "stock_selector": {
+    "module": "area-weighted",
+    "areas": {
+      "zone.power-cube-zone blue 1": {
+        "priority": 3.0,
+        "max_route_m": 28.0
+      },
+      "zone.power-cube-zone red 1": {
+        "priority": 3.0,
+        "max_route_m": 28.0
+      },
+      "zone.exchange-zone blue 1": {
+        "priority": 2.4,
+        "max_route_m": 28.0
+      },
+      "zone.exchange-zone red 1": {
+        "priority": 2.4,
+        "max_route_m": 28.0
+      },
+      "zone.portal blue 1": {
+        "priority": 2.2,
+        "max_route_m": 28.0
+      },
+      "zone.portal blue 2": {
+        "priority": 2.2,
+        "max_route_m": 28.0
+      },
+      "zone.portal red 1": {
+        "priority": 2.2,
+        "max_route_m": 28.0
+      },
+      "zone.portal red 2": {
+        "priority": 2.2,
+        "max_route_m": 28.0
+      },
+      "zone.null-territory blue 1": {
+        "priority": 1.8,
+        "max_route_m": 28.0
+      },
+      "zone.null-territory red 1": {
+        "priority": 1.8,
+        "max_route_m": 28.0
+      },
+      "zone.alliance-half blue 1": {
+        "priority": 2.0,
+        "max_route_m": 28.0
+      },
+      "zone.alliance-half red 1": {
+        "priority": 2.0,
+        "max_route_m": 28.0
+      },
+      "zone.platform-zone blue 1": {
+        "priority": 1.8,
+        "max_route_m": 28.0
+      },
+      "zone.platform-zone red 1": {
+        "priority": 1.8,
+        "max_route_m": 28.0
+      },
+      "zone.field none 1": {
+        "priority": 1.5,
+        "max_route_m": 28.0
+      }
+    }
+  }
+}

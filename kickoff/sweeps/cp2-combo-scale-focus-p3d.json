@@ -1,0 +1,856 @@
+{
+  "scenarioId": "power-up-2018-scale",
+  "mode": "physics3d",
+  "summary": {
+    "mode": "physics3d",
+    "elapsedSolverS": 21.079,
+    "blueMatchPoints": 328.0,
+    "redMatchPoints": 359.0,
+    "blueRankingPoints": 1.0,
+    "redRankingPoints": 2.0,
+    "creditCounts": {
+      "ach.auto-run": 6,
+      "ach.boost-switch": 2,
+      "ach.climbing": 2,
+      "ach.levitate": 2,
+      "ach.scale-ownership-est": 8,
+      "ach.scale-ownership-sec": 118,
+      "ach.switch-owned-auto-end": 1,
+      "ach.switch-ownership-est": 2,
+      "ach.switch-ownership-sec": 247,
+      "ach.switch-ownership-sec-boost": 20,
+      "ach.vault-boost-cube": 4,
+      "ach.vault-force-cube": 3,
+      "ach.vault-levitate-cube": 6
+    },
+    "placedCounts": {
+      "B1": 16,
+      "B2": 13,
+      "B3": 2,
+      "R1": 13,
+      "R2": 12,
+      "R3": 6
+    },
+    "capturedCounts": {
+      "B1": 15,
+      "B2": 12,
+      "B3": 1,
+      "R1": 12,
+      "R2": 11,
+      "R3": 5
+    },
+    "shotCounts": {
+      "B1": 16,
+      "B2": 13,
+      "B3": 2,
+      "R1": 13,
+      "R2": 12,
+      "R3": 6
+    },
+    "climbs": {
+      "B1": [
+        {
+          "period": "TELEOP",
+          "targetKey": "thing.rung blue 1",
+          "levelRank": 1,
+          "latchedAtS": 139.9,
+          "unlatchedAtS": null,
+          "awardId": "award.climbing"
+        }
+      ],
+      "B2": [],
+      "B3": [],
+      "R1": [
+        {
+          "period": "TELEOP",
+          "targetKey": "thing.rung red 1",
+          "levelRank": 1,
+          "latchedAtS": 140.0,
+          "unlatchedAtS": null,
+          "awardId": "award.climbing"
+        }
+      ],
+      "R2": [],
+      "R3": []
+    },
+    "latchedAtS": {
+      "B1": 139.9,
+      "B2": null,
+      "B3": null,
+      "R1": 140.0,
+      "R2": null,
+      "R3": null
+    },
+    "violationCount": 4,
+    "peakPitchDeg": {
+      "B1": 16.63,
+      "B2": 43.12,
+      "B3": 3.35,
+      "R1": 39.55,
+      "R2": 29.49,
+      "R3": 11.54
+    },
+    "sustainedPitchSec": {
+      "B1": 0.0,
+      "B2": 4.4,
+      "B3": 0.0,
+      "R1": 0.4,
+      "R2": 0.0,
+      "R3": 0.0
+    },
+    "peakUprightHeightM": {
+      "B1": 2.0729,
+      "B2": 0.72,
+      "B3": 1.22,
+      "R1": 2.0706,
+      "R2": 0.72,
+      "R3": 1.22
+    },
+    "selfHitCount": {
+      "B1": 0,
+      "B2": 0,
+      "B3": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0
+    },
+    "shotObstructedBySelf": {
+      "B1": false,
+      "B2": false,
+      "B3": false,
+      "R1": false,
+      "R2": false,
+      "R3": false
+    },
+    "timeBuckets": {
+      "B1": {
+        "travelEmptyS": 68.7,
+        "acquireS": 0.6,
+        "travelLoadedS": 58.8,
+        "windowWaitS": 0.0,
+        "deliverS": 4.8,
+        "defendS": 0.0,
+        "endgameS": 15.0,
+        "idleOrDisabledS": 2.2,
+        "travelEmptyPct": 46.5,
+        "acquirePct": 0.4,
+        "travelLoadedPct": 39.8,
+        "windowWaitPct": 0.0,
+        "deliverPct": 3.2,
+        "defendPct": 0.0,
+        "endgamePct": 10.1,
+        "trafficEscapes": 9,
+        "confirmTimeouts": 0,
+        "doubleCommits": 2,
+        "hesitations": 0,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 9.24
+      },
+      "B2": {
+        "travelEmptyS": 24.5,
+        "acquireS": 1.5,
+        "travelLoadedS": 106.0,
+        "windowWaitS": 0.0,
+        "deliverS": 3.9,
+        "defendS": 0.0,
+        "endgameS": 9.2,
+        "idleOrDisabledS": 5.0,
+        "travelEmptyPct": 16.9,
+        "acquirePct": 1.0,
+        "travelLoadedPct": 73.1,
+        "windowWaitPct": 0.0,
+        "deliverPct": 2.7,
+        "defendPct": 0.0,
+        "endgamePct": 6.3,
+        "trafficEscapes": 16,
+        "confirmTimeouts": 0,
+        "doubleCommits": 1,
+        "hesitations": 1,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 11.16
+      },
+      "B3": {
+        "travelEmptyS": 31.5,
+        "acquireS": 0.0,
+        "travelLoadedS": 88.4,
+        "windowWaitS": 0.0,
+        "deliverS": 0.6,
+        "defendS": 0.0,
+        "endgameS": 0.0,
+        "idleOrDisabledS": 29.6,
+        "travelEmptyPct": 26.1,
+        "acquirePct": 0.0,
+        "travelLoadedPct": 73.4,
+        "windowWaitPct": 0.0,
+        "deliverPct": 0.5,
+        "defendPct": 0.0,
+        "endgamePct": 0.0,
+        "trafficEscapes": 22,
+        "confirmTimeouts": 0,
+        "doubleCommits": 1,
+        "hesitations": 0,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 60.25
+      },
+      "R1": {
+        "travelEmptyS": 56.2,
+        "acquireS": 0.3,
+        "travelLoadedS": 45.6,
+        "windowWaitS": 0.0,
+        "deliverS": 3.9,
+        "defendS": 0.0,
+        "endgameS": 14.9,
+        "idleOrDisabledS": 29.2,
+        "travelEmptyPct": 46.5,
+        "acquirePct": 0.2,
+        "travelLoadedPct": 37.7,
+        "windowWaitPct": 0.0,
+        "deliverPct": 3.2,
+        "defendPct": 0.0,
+        "endgamePct": 12.3,
+        "trafficEscapes": 5,
+        "confirmTimeouts": 0,
+        "doubleCommits": 2,
+        "hesitations": 0,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 9.3
+      },
+      "R2": {
+        "travelEmptyS": 27.0,
+        "acquireS": 6.3,
+        "travelLoadedS": 95.9,
+        "windowWaitS": 0.0,
+        "deliverS": 3.6,
+        "defendS": 0.0,
+        "endgameS": 9.7,
+        "idleOrDisabledS": 7.6,
+        "travelEmptyPct": 18.9,
+        "acquirePct": 4.4,
+        "travelLoadedPct": 67.3,
+        "windowWaitPct": 0.0,
+        "deliverPct": 2.5,
+        "defendPct": 0.0,
+        "endgamePct": 6.8,
+        "trafficEscapes": 22,
+        "confirmTimeouts": 0,
+        "doubleCommits": 3,
+        "hesitations": 0,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 11.87
+      },
+      "R3": {
+        "travelEmptyS": 42.4,
+        "acquireS": 5.9,
+        "travelLoadedS": 52.0,
+        "windowWaitS": 0.0,
+        "deliverS": 1.8,
+        "defendS": 0.0,
+        "endgameS": 0.3,
+        "idleOrDisabledS": 47.7,
+        "travelEmptyPct": 41.4,
+        "acquirePct": 5.8,
+        "travelLoadedPct": 50.8,
+        "windowWaitPct": 0.0,
+        "deliverPct": 1.8,
+        "defendPct": 0.0,
+        "endgamePct": 0.3,
+        "trafficEscapes": 14,
+        "confirmTimeouts": 0,
+        "doubleCommits": 2,
+        "hesitations": 1,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 17.07
+      }
+    },
+    "matchQc": {
+      "passed": false,
+      "status": "FAIL",
+      "failureCount": 8,
+      "warningCount": 0,
+      "failures": [
+        {
+          "code": "robot_loop_without_progress",
+          "robot": "B2",
+          "alliance": "BLUE",
+          "windowS": [
+            0.3,
+            7.2
+          ],
+          "locationXy": [
+            6.21,
+            -0.04
+          ],
+          "module": "score_target",
+          "action": "drive_to_score",
+          "pathM": 0.0,
+          "spanM": 0.2,
+          "detail": "B2 stalled (drive_to_score) at (6.21, -0.04) within 0.20 m for 6.9 s without capture/delivery."
+        },
+        {
+          "code": "robot_loop_without_progress",
+          "robot": "R1",
+          "alliance": "RED",
+          "windowS": [
+            98.1,
+            105.0
+          ],
+          "locationXy": [
+            -0.79,
+            -2.05
+          ],
+          "module": "collect_stock",
+          "action": "drive_to_stock",
+          "pathM": 0.0,
+          "spanM": 0.33,
+          "detail": "R1 stalled (drive_to_stock) at (-0.79, -2.05) within 0.33 m for 6.9 s without capture/delivery."
+        },
+        {
+          "code": "robot_loop_without_progress",
+          "robot": "R2",
+          "alliance": "RED",
+          "windowS": [
+            0.3,
+            7.2
+          ],
+          "locationXy": [
+            -5.9,
+            0.02
+          ],
+          "module": "score_target",
+          "action": "drive_to_score",
+          "pathM": 0.0,
+          "spanM": 0.12,
+          "detail": "R2 stalled (drive_to_score) at (-5.90, 0.02) within 0.12 m for 6.9 s without capture/delivery."
+        },
+        {
+          "code": "robot_loop_without_progress",
+          "robot": "R3",
+          "alliance": "RED",
+          "windowS": [
+            113.4,
+            120.3
+          ],
+          "locationXy": [
+            -3.25,
+            2.76
+          ],
+          "module": "",
+          "action": "stop",
+          "pathM": 0.0,
+          "spanM": 0.39,
+          "detail": "R3 stalled (stop) at (-3.25, 2.76) within 0.39 m for 6.9 s without capture/delivery."
+        },
+        {
+          "code": "robot_path_oscillation",
+          "robot": "B2",
+          "alliance": "BLUE",
+          "windowS": [
+            115.5,
+            120.0
+          ],
+          "locationXy": [
+            6.08,
+            2.93
+          ],
+          "module": "score_target",
+          "action": "drive_to_score",
+          "timestampsS": [
+            116.7,
+            117.6
+          ],
+          "pathM": 3.93,
+          "netDisplacementM": 0.15,
+          "reversals": 2,
+          "detail": "B2 thrashed back-and-forth 3.9 m for 0.15 m net movement (2 reversals) at (6.08, 2.93) in [115.5s, 120.0s] (score_target)."
+        },
+        {
+          "code": "robot_path_oscillation",
+          "robot": "B3",
+          "alliance": "BLUE",
+          "windowS": [
+            81.0,
+            85.5
+          ],
+          "locationXy": [
+            7.11,
+            2.28
+          ],
+          "module": "score_target",
+          "action": "drive_to_score",
+          "timestampsS": [
+            83.1,
+            85.5
+          ],
+          "pathM": 4.86,
+          "netDisplacementM": 0.18,
+          "reversals": 2,
+          "detail": "B3 thrashed back-and-forth 4.9 m for 0.18 m net movement (2 reversals) at (7.11, 2.28) in [81.0s, 85.5s] (score_target)."
+        },
+        {
+          "code": "excessive_pitch_flip",
+          "robot": "B2",
+          "alliance": "BLUE",
+          "peakPitchDeg": 43.12,
+          "sustainedPitchSec": 4.4,
+          "detail": "B2 exceeded 3D stability limits (peakPitchDeg=43.1 deg, sustained>30deg=4.40s)."
+        },
+        {
+          "code": "excessive_pitch_flip",
+          "robot": "R1",
+          "alliance": "RED",
+          "peakPitchDeg": 39.55,
+          "sustainedPitchSec": 0.4,
+          "detail": "R1 exceeded 3D stability limits (peakPitchDeg=39.5 deg, sustained>30deg=0.40s)."
+        }
+      ],
+      "warnings": [],
+      "areaCoverage": {
+        "BLUE": {
+          "zone.alliance-half blue 1": {
+            "pieces": 9,
+            "share": 0.45,
+            "policyBots": [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "captured": 5,
+            "visited": true
+          },
+          "zone.power-cube-zone blue 1": {
+            "pieces": 10,
+            "share": 0.5,
+            "policyBots": [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "captured": 10,
+            "visited": true
+          }
+        },
+        "RED": {
+          "zone.alliance-half red 1": {
+            "pieces": 9,
+            "share": 0.45,
+            "policyBots": [
+              "R1",
+              "R2",
+              "R3"
+            ],
+            "captured": 5,
+            "visited": true
+          },
+          "zone.power-cube-zone red 1": {
+            "pieces": 10,
+            "share": 0.5,
+            "policyBots": [
+              "R1",
+              "R2",
+              "R3"
+            ],
+            "captured": 10,
+            "visited": true
+          }
+        }
+      },
+      "pathOscillation": {
+        "B1": {
+          "sharpReversals": 14,
+          "uncommandedReversals": 8,
+          "oscillationDetected": false,
+          "worst4sPathM": 11.1,
+          "worst4sNetM": 0.36
+        },
+        "B2": {
+          "sharpReversals": 11,
+          "uncommandedReversals": 7,
+          "oscillationDetected": true,
+          "worst4sPathM": 7.11,
+          "worst4sNetM": 0.51
+        },
+        "B3": {
+          "sharpReversals": 14,
+          "uncommandedReversals": 14,
+          "oscillationDetected": true,
+          "worst4sPathM": 4.86,
+          "worst4sNetM": 0.18
+        },
+        "R1": {
+          "sharpReversals": 7,
+          "uncommandedReversals": 3,
+          "oscillationDetected": false,
+          "worst4sPathM": 8.88,
+          "worst4sNetM": 0.25
+        },
+        "R2": {
+          "sharpReversals": 4,
+          "uncommandedReversals": 3,
+          "oscillationDetected": false,
+          "worst4sPathM": 2.75,
+          "worst4sNetM": 0.42
+        },
+        "R3": {
+          "sharpReversals": 4,
+          "uncommandedReversals": 3,
+          "oscillationDetected": false,
+          "worst4sPathM": 3.41,
+          "worst4sNetM": 0.6
+        }
+      },
+      "retrievalSweep": {
+        "B1": {
+          "collectExits": 15,
+          "meanFillAtExit": 0.933
+        },
+        "B2": {
+          "collectExits": 12,
+          "meanFillAtExit": 0.917
+        },
+        "B3": {
+          "collectExits": 1,
+          "meanFillAtExit": 1.0
+        },
+        "R1": {
+          "collectExits": 12,
+          "meanFillAtExit": 0.833
+        },
+        "R2": {
+          "collectExits": 11,
+          "meanFillAtExit": 0.909
+        },
+        "R3": {
+          "collectExits": 5,
+          "meanFillAtExit": 1.0
+        }
+      },
+      "humanPlayers": {
+        "mannequinAlliances": [
+          "BLUE",
+          "RED"
+        ],
+        "activatedHumanIds": [
+          "hp-blue-1",
+          "hp-blue-2",
+          "hp-blue-3",
+          "hp-red-1",
+          "hp-red-2",
+          "hp-red-3"
+        ],
+        "minInwardFacingDot": 0.626
+      },
+      "peakPitchDeg": {
+        "B1": 16.63,
+        "B2": 43.12,
+        "B3": 3.35,
+        "R1": 39.55,
+        "R2": 29.49,
+        "R3": 11.54
+      },
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "selfHitCount": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "shotObstructedBySelf": {
+        "B1": false,
+        "B2": false,
+        "B3": false,
+        "R1": false,
+        "R2": false,
+        "R3": false
+      }
+    },
+    "awardLines": {
+      "BLUE": {
+        "award.auto-run": 15.0,
+        "award.climbing": 30.0,
+        "award.levitate": 30.0,
+        "award.switch-est-auto": 2.0,
+        "award.switch-sec-auto": 14.0,
+        "award.switch-sec-teleop": 125.0,
+        "award.switch-sec-boost": 20.0,
+        "award.scale-est-teleop": 3.0,
+        "award.scale-sec-teleop": 19.0,
+        "award.vault-force": 15.0,
+        "award.vault-boost": 15.0,
+        "award.vault-levitate": 15.0,
+        "award.auto-quest": 1.0,
+        "pen.foul": 25.0
+      },
+      "RED": {
+        "award.auto-run": 15.0,
+        "award.climbing": 30.0,
+        "award.levitate": 30.0,
+        "award.switch-est-teleop": 1.0,
+        "award.switch-sec-teleop": 115.0,
+        "award.switch-sec-boost": 20.0,
+        "award.scale-est-auto": 4.0,
+        "award.scale-sec-auto": 4.0,
+        "award.scale-est-teleop": 3.0,
+        "award.scale-sec-teleop": 97.0,
+        "award.vault-boost": 5.0,
+        "award.vault-levitate": 15.0,
+        "award.win": 2.0,
+        "pen.foul": 20.0
+      }
+    },
+    "matchPointLines": {
+      "BLUE": [
+        {
+          "row": "award.auto-run",
+          "term": "AUTO-RUN",
+          "label": "AUTO-RUN",
+          "si": 15.0
+        },
+        {
+          "row": "award.climbing",
+          "term": "CLIMBING",
+          "label": "CLIMBING",
+          "si": 30.0
+        },
+        {
+          "row": "award.levitate",
+          "term": "LEVITATE",
+          "label": "LEVITATE free climb",
+          "si": 30.0
+        },
+        {
+          "row": "award.switch-est-auto",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SWITCH OWNERSHIP established (AUTO)",
+          "si": 2.0
+        },
+        {
+          "row": "award.switch-sec-auto",
+          "term": "ALLIANCE\u2019S SWITCH",
+          "label": "SWITCH OWNERSHIP per second (AUTO)",
+          "si": 14.0
+        },
+        {
+          "row": "award.switch-sec-teleop",
+          "term": "ALLIANCE\u2019S SWITCH",
+          "label": "SWITCH OWNERSHIP per second (TELEOP)",
+          "si": 125.0
+        },
+        {
+          "row": "award.switch-sec-boost",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SWITCH OWNERSHIP per second (BOOST)",
+          "si": 20.0
+        },
+        {
+          "row": "award.scale-est-teleop",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SCALE OWNERSHIP established (TELEOP)",
+          "si": 3.0
+        },
+        {
+          "row": "award.scale-sec-teleop",
+          "term": "SCALE",
+          "label": "SCALE OWNERSHIP per second (TELEOP)",
+          "si": 19.0
+        },
+        {
+          "row": "award.vault-force",
+          "term": "VAULT",
+          "label": "VAULT POWER CUBE (FORCE)",
+          "si": 15.0
+        },
+        {
+          "row": "award.vault-boost",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "VAULT POWER CUBE (BOOST)",
+          "si": 15.0
+        },
+        {
+          "row": "award.vault-levitate",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "VAULT POWER CUBE (LEVITATE)",
+          "si": 15.0
+        },
+        {
+          "row": "pen.foul",
+          "term": "FOUL",
+          "label": "FOUL given to RED",
+          "si": 25.0
+        }
+      ],
+      "RED": [
+        {
+          "row": "award.auto-run",
+          "term": "AUTO-RUN",
+          "label": "AUTO-RUN",
+          "si": 15.0
+        },
+        {
+          "row": "award.climbing",
+          "term": "CLIMBING",
+          "label": "CLIMBING",
+          "si": 30.0
+        },
+        {
+          "row": "award.levitate",
+          "term": "LEVITATE",
+          "label": "LEVITATE free climb",
+          "si": 30.0
+        },
+        {
+          "row": "award.switch-est-teleop",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SWITCH OWNERSHIP established (TELEOP)",
+          "si": 1.0
+        },
+        {
+          "row": "award.switch-sec-teleop",
+          "term": "ALLIANCE\u2019S SWITCH",
+          "label": "SWITCH OWNERSHIP per second (TELEOP)",
+          "si": 115.0
+        },
+        {
+          "row": "award.switch-sec-boost",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SWITCH OWNERSHIP per second (BOOST)",
+          "si": 20.0
+        },
+        {
+          "row": "award.scale-est-auto",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SCALE OWNERSHIP established (AUTO)",
+          "si": 4.0
+        },
+        {
+          "row": "award.scale-sec-auto",
+          "term": "SCALE",
+          "label": "SCALE OWNERSHIP per second (AUTO)",
+          "si": 4.0
+        },
+        {
+          "row": "award.scale-est-teleop",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SCALE OWNERSHIP established (TELEOP)",
+          "si": 3.0
+        },
+        {
+          "row": "award.scale-sec-teleop",
+          "term": "SCALE",
+          "label": "SCALE OWNERSHIP per second (TELEOP)",
+          "si": 97.0
+        },
+        {
+          "row": "award.vault-boost",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "VAULT POWER CUBE (BOOST)",
+          "si": 5.0
+        },
+        {
+          "row": "award.vault-levitate",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "VAULT POWER CUBE (LEVITATE)",
+          "si": 15.0
+        },
+        {
+          "row": "pen.foul",
+          "term": "FOUL",
+          "label": "FOUL given to BLUE",
+          "si": 20.0
+        }
+      ]
+    },
+    "rankingPointLines": {
+      "BLUE": [
+        {
+          "row": "award.auto-quest",
+          "term": "AUTO QUEST",
+          "label": "AUTO QUEST RP",
+          "si": 1.0
+        }
+      ],
+      "RED": [
+        {
+          "row": "award.win",
+          "term": "Win",
+          "label": "Win RP",
+          "si": 2.0
+        }
+      ]
+    }
+  }
+}

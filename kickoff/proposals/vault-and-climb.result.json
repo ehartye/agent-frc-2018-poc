@@ -117,18 +117,18 @@
         "finiteSupplyBound": 60,
         "recycledStock": false,
         "inventoryTurnovers": 0.15,
-        "requiredRobotS": 62.29,
+        "requiredRobotS": 59.79,
         "availableRobotS": 450.0,
-        "clockUtilization": 0.138
+        "clockUtilization": 0.133
       },
       "RED": {
         "proposedPieces": 3,
         "finiteSupplyBound": 60,
         "recycledStock": false,
         "inventoryTurnovers": 0.05,
-        "requiredRobotS": 32.43,
+        "requiredRobotS": 29.93,
         "availableRobotS": 450.0,
-        "clockUtilization": 0.072
+        "clockUtilization": 0.067
       }
     },
     "findings": []

@@ -1,8 +1,8 @@
 {
   "schema": "agent-frc/kickoff-motions-catalog@1",
   "season": "2018",
-  "kernelRevision": "543f8aff23030b3c039b6f323526640111797626",
-  "generatedAt": "2027-01-01T21:49:52.600605Z",
+  "kernelRevision": null,
+  "generatedAt": "2027-01-01T23:10:18.769425Z",
   "clock": {
     "autoS": 15.0,
     "teleopS": 135.0,
@@ -1841,6 +1841,151 @@
       "replayRunId": "cp1-score-vault-alliance-station"
     },
     {
+      "id": "endgame-scale",
+      "kind": "endgame",
+      "title": "SCALE",
+      "period": "auto+endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "During auto phase; Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-sec-auto",
+        "ach.scale-ownership-sec",
+        "4.2",
+        "Table 4-1",
+        "award.scale-sec-teleop"
+      ],
+      "summary": "SCALE (Auto: 2 pts \u00b7 Endgame: 1 pt).",
+      "pointsSummary": "Auto: 2 pts \u00b7 Endgame: 1 pt",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (SCALE)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'SCALE' (Auto: 2 pts \u00b7 Endgame: 1 pt). Window: During auto phase; Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (SCALE)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (SCALE)",
+          "3. Lifts to 1.62 m (SCALE)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale"
+    },
+    {
+      "id": "endgame-scale-est-auto",
+      "kind": "endgame",
+      "title": "scale-est-auto",
+      "period": "auto",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "During auto phase",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-est-auto",
+        "ach.scale-ownership-est",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "scale-est-auto (Auto: 2 pts).",
+      "pointsSummary": "Auto: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (scale-est-auto)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-auto' (Auto: 2 pts). Window: During auto phase.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (scale-est-auto)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (scale-est-auto)",
+          "3. Lifts to 1.62 m (scale-est-auto)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale-est-auto"
+    },
+    {
       "id": "endgame-alliance-s-switch",
       "kind": "endgame",
       "title": "ALLIANCE\u2019S SWITCH",
@@ -2016,15 +2161,15 @@
       "replayRunId": "cp1-endgame-switch-est-auto"
     },
     {
-      "id": "endgame-scale",
+      "id": "endgame-scale-est-teleop",
       "kind": "endgame",
-      "title": "SCALE",
-      "period": "auto+endgame",
+      "title": "scale-est-teleop",
+      "period": "endgame",
       "pieces": [],
       "targetKey": "scale",
-      "points": 2,
+      "points": 1,
       "rpContribution": null,
-      "windowNote": "During auto phase; Final 30.0s window",
+      "windowNote": "Final 30.0s window",
       "supplyCap": null,
       "clearanceHeightM": null,
       "estCycleRangeS": [
@@ -2032,89 +2177,16 @@
         8.0
       ],
       "ruleCitations": [
-        "award.scale-sec-auto",
-        "ach.scale-ownership-sec",
-        "4.2",
-        "Table 4-1",
-        "award.scale-sec-teleop"
-      ],
-      "summary": "SCALE (Auto: 2 pts \u00b7 Endgame: 1 pt).",
-      "pointsSummary": "Auto: 2 pts \u00b7 Endgame: 1 pt",
-      "fromLocation": "Field play -> Climb approach",
-      "toLocation": "SCALE (SCALE)",
-      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'SCALE' (Auto: 2 pts \u00b7 Endgame: 1 pt). Window: During auto phase; Final 30.0s window.",
-      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
-      "roughCut": {
-        "mode": "climb",
-        "botBoxM": [
-          0.74,
-          0.74,
-          0.52
-        ],
-        "start": {
-          "label": "Field play",
-          "xyz": [
-            2.04,
-            -0.31,
-            0.0
-          ]
-        },
-        "dock": {
-          "label": "SCALE (SCALE)",
-          "xyz": [
-            0.0,
-            -0.17,
-            0.0
-          ]
-        },
-        "path": [
-          [
-            2.04,
-            -0.31,
-            0.0
-          ],
-          [
-            0.0,
-            -0.17,
-            0.0
-          ]
-        ],
-        "climbZ": 1.62,
-        "steps": [
-          "1. Rough robot leaves field play",
-          "2. Aligns at SCALE (SCALE)",
-          "3. Lifts to 1.62 m (SCALE)"
-        ]
-      },
-      "replayRunId": "cp1-endgame-scale"
-    },
-    {
-      "id": "endgame-scale-est-auto",
-      "kind": "endgame",
-      "title": "scale-est-auto",
-      "period": "auto",
-      "pieces": [],
-      "targetKey": "scale",
-      "points": 2,
-      "rpContribution": null,
-      "windowNote": "During auto phase",
-      "supplyCap": null,
-      "clearanceHeightM": null,
-      "estCycleRangeS": [
-        2.0,
-        8.0
-      ],
-      "ruleCitations": [
-        "award.scale-est-auto",
+        "award.scale-est-teleop",
         "ach.scale-ownership-est",
         "4.2",
         "Table 4-1"
       ],
-      "summary": "scale-est-auto (Auto: 2 pts).",
-      "pointsSummary": "Auto: 2 pts",
+      "summary": "scale-est-teleop (Endgame: 1 pt).",
+      "pointsSummary": "Endgame: 1 pt",
       "fromLocation": "Field play -> Climb approach",
-      "toLocation": "SCALE (scale-est-auto)",
-      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-auto' (Auto: 2 pts). Window: During auto phase.",
+      "toLocation": "SCALE (scale-est-teleop)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-teleop' (Endgame: 1 pt). Window: Final 30.0s window.",
       "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
       "roughCut": {
         "mode": "climb",
@@ -2132,7 +2204,7 @@
           ]
         },
         "dock": {
-          "label": "SCALE (scale-est-auto)",
+          "label": "SCALE (scale-est-teleop)",
           "xyz": [
             0.0,
             -0.17,
@@ -2154,11 +2226,11 @@
         "climbZ": 1.62,
         "steps": [
           "1. Rough robot leaves field play",
-          "2. Aligns at SCALE (scale-est-auto)",
-          "3. Lifts to 1.62 m (scale-est-auto)"
+          "2. Aligns at SCALE (scale-est-teleop)",
+          "3. Lifts to 1.62 m (scale-est-teleop)"
         ]
       },
-      "replayRunId": "cp1-endgame-scale-est-auto"
+      "replayRunId": "cp1-endgame-scale-est-teleop"
     },
     {
       "id": "endgame-switch-est-teleop",
@@ -2248,13 +2320,13 @@
       "replayRunId": "cp1-endgame-switch-est-teleop"
     },
     {
-      "id": "endgame-scale-est-teleop",
+      "id": "endgame-scale-est-boost",
       "kind": "endgame",
-      "title": "scale-est-teleop",
+      "title": "scale-est-boost",
       "period": "endgame",
       "pieces": [],
       "targetKey": "scale",
-      "points": 1,
+      "points": 2,
       "rpContribution": null,
       "windowNote": "Final 30.0s window",
       "supplyCap": null,
@@ -2264,16 +2336,18 @@
         8.0
       ],
       "ruleCitations": [
-        "award.scale-est-teleop",
-        "ach.scale-ownership-est",
+        "award.scale-est-boost",
+        "ach.scale-ownership-est-boost",
         "4.2",
-        "Table 4-1"
+        "4.3",
+        "Table 4-1",
+        "Table 4-2"
       ],
-      "summary": "scale-est-teleop (Endgame: 1 pt).",
-      "pointsSummary": "Endgame: 1 pt",
+      "summary": "scale-est-boost (Endgame: 2 pts).",
+      "pointsSummary": "Endgame: 2 pts",
       "fromLocation": "Field play -> Climb approach",
-      "toLocation": "SCALE (scale-est-teleop)",
-      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-teleop' (Endgame: 1 pt). Window: Final 30.0s window.",
+      "toLocation": "SCALE (scale-est-boost)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
       "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
       "roughCut": {
         "mode": "climb",
@@ -2291,7 +2365,7 @@
           ]
         },
         "dock": {
-          "label": "SCALE (scale-est-teleop)",
+          "label": "SCALE (scale-est-boost)",
           "xyz": [
             0.0,
             -0.17,
@@ -2313,11 +2387,85 @@
         "climbZ": 1.62,
         "steps": [
           "1. Rough robot leaves field play",
-          "2. Aligns at SCALE (scale-est-teleop)",
-          "3. Lifts to 1.62 m (scale-est-teleop)"
+          "2. Aligns at SCALE (scale-est-boost)",
+          "3. Lifts to 1.62 m (scale-est-boost)"
         ]
       },
-      "replayRunId": "cp1-endgame-scale-est-teleop"
+      "replayRunId": "cp1-endgame-scale-est-boost"
+    },
+    {
+      "id": "endgame-scale-sec-boost",
+      "kind": "endgame",
+      "title": "scale-sec-boost",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-sec-boost",
+        "ach.scale-ownership-sec-boost",
+        "4.2",
+        "4.3",
+        "Table 4-1",
+        "Table 4-2"
+      ],
+      "summary": "scale-sec-boost (Endgame: 2 pts).",
+      "pointsSummary": "Endgame: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (scale-sec-boost)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-sec-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (scale-sec-boost)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (scale-sec-boost)",
+          "3. Lifts to 1.62 m (scale-sec-boost)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale-sec-boost"
     },
     {
       "id": "endgame-switch-est-boost",
@@ -2496,154 +2644,6 @@
         ]
       },
       "replayRunId": "cp1-endgame-switch-sec-boost"
-    },
-    {
-      "id": "endgame-scale-est-boost",
-      "kind": "endgame",
-      "title": "scale-est-boost",
-      "period": "endgame",
-      "pieces": [],
-      "targetKey": "scale",
-      "points": 2,
-      "rpContribution": null,
-      "windowNote": "Final 30.0s window",
-      "supplyCap": null,
-      "clearanceHeightM": null,
-      "estCycleRangeS": [
-        2.0,
-        8.0
-      ],
-      "ruleCitations": [
-        "award.scale-est-boost",
-        "ach.scale-ownership-est-boost",
-        "4.2",
-        "4.3",
-        "Table 4-1",
-        "Table 4-2"
-      ],
-      "summary": "scale-est-boost (Endgame: 2 pts).",
-      "pointsSummary": "Endgame: 2 pts",
-      "fromLocation": "Field play -> Climb approach",
-      "toLocation": "SCALE (scale-est-boost)",
-      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
-      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
-      "roughCut": {
-        "mode": "climb",
-        "botBoxM": [
-          0.74,
-          0.74,
-          0.52
-        ],
-        "start": {
-          "label": "Field play",
-          "xyz": [
-            2.04,
-            -0.31,
-            0.0
-          ]
-        },
-        "dock": {
-          "label": "SCALE (scale-est-boost)",
-          "xyz": [
-            0.0,
-            -0.17,
-            0.0
-          ]
-        },
-        "path": [
-          [
-            2.04,
-            -0.31,
-            0.0
-          ],
-          [
-            0.0,
-            -0.17,
-            0.0
-          ]
-        ],
-        "climbZ": 1.62,
-        "steps": [
-          "1. Rough robot leaves field play",
-          "2. Aligns at SCALE (scale-est-boost)",
-          "3. Lifts to 1.62 m (scale-est-boost)"
-        ]
-      },
-      "replayRunId": "cp1-endgame-scale-est-boost"
-    },
-    {
-      "id": "endgame-scale-sec-boost",
-      "kind": "endgame",
-      "title": "scale-sec-boost",
-      "period": "endgame",
-      "pieces": [],
-      "targetKey": "scale",
-      "points": 2,
-      "rpContribution": null,
-      "windowNote": "Final 30.0s window",
-      "supplyCap": null,
-      "clearanceHeightM": null,
-      "estCycleRangeS": [
-        2.0,
-        8.0
-      ],
-      "ruleCitations": [
-        "award.scale-sec-boost",
-        "ach.scale-ownership-sec-boost",
-        "4.2",
-        "4.3",
-        "Table 4-1",
-        "Table 4-2"
-      ],
-      "summary": "scale-sec-boost (Endgame: 2 pts).",
-      "pointsSummary": "Endgame: 2 pts",
-      "fromLocation": "Field play -> Climb approach",
-      "toLocation": "SCALE (scale-sec-boost)",
-      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-sec-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
-      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
-      "roughCut": {
-        "mode": "climb",
-        "botBoxM": [
-          0.74,
-          0.74,
-          0.52
-        ],
-        "start": {
-          "label": "Field play",
-          "xyz": [
-            2.04,
-            -0.31,
-            0.0
-          ]
-        },
-        "dock": {
-          "label": "SCALE (scale-sec-boost)",
-          "xyz": [
-            0.0,
-            -0.17,
-            0.0
-          ]
-        },
-        "path": [
-          [
-            2.04,
-            -0.31,
-            0.0
-          ],
-          [
-            0.0,
-            -0.17,
-            0.0
-          ]
-        ],
-        "climbZ": 1.62,
-        "steps": [
-          "1. Rough robot leaves field play",
-          "2. Aligns at SCALE (scale-sec-boost)",
-          "3. Lifts to 1.62 m (scale-sec-boost)"
-        ]
-      },
-      "replayRunId": "cp1-endgame-scale-sec-boost"
     },
     {
       "id": "endgame-auto-run",

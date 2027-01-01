@@ -136,82 +136,49 @@
     {
       "id": "out",
       "face": "front",
-      "kind": "ranged",
+      "kind": "place",
       "pieces": [
         "power-cube"
       ],
       "secondsPerPiece": {
-        "value": 0.18,
+        "value": 0.35,
         "unit": "s",
         "label": "assumed",
-        "basis": "Seeded ranged cadence"
+        "basis": "Seeded placement cadence"
       },
-      "requiresStop": false,
+      "requiresStop": true,
       "successFraction": {
         "value": 0.96,
         "unit": "1",
         "label": "assumed",
-        "basis": "Seeded stationary accuracy"
+        "basis": "Seeded placement reliability"
       },
-      "ranged": {
-        "releaseHeight": {
-          "value": 0.55,
+      "place": {
+        "standOff": {
+          "min": 0.05,
+          "max": 0.25,
           "unit": "m",
           "label": "assumed",
-          "basis": "Seeded release height within stowed envelope"
+          "basis": "Seeded placement standoff"
         },
-        "launchSpeed": {
-          "min": 5.0,
-          "max": 10.5,
+        "headingTolerance": {
+          "value": 12.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Seeded placement heading tolerance"
+        },
+        "releaseHeight": {
+          "min": 0.25,
+          "max": 2.347,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Seeded placement height band up to extended reach"
+        },
+        "liftRate": {
+          "value": 1.4,
           "unit": "m/s",
           "label": "assumed",
-          "basis": "Seeded mid-range launch envelope"
-        },
-        "elevation": {
-          "min": 45.0,
-          "max": 72.0,
-          "unit": "deg",
-          "label": "assumed",
-          "basis": "Seeded launch elevation band"
-        },
-        "elevationSlew": {
-          "value": 90.0,
-          "unit": "deg/s",
-          "label": "assumed",
-          "basis": "Seeded hood elevation slew rate"
-        },
-        "aimTolerance": {
-          "value": 6.0,
-          "unit": "deg",
-          "label": "assumed",
-          "basis": "Seeded aiming tolerance"
-        },
-        "turret": {
-          "min": -120.0,
-          "max": 120.0,
-          "unit": "deg",
-          "label": "assumed",
-          "basis": "Seeded turret sweep"
-        },
-        "turretSlew": {
-          "value": 360.0,
-          "unit": "deg/s",
-          "label": "assumed",
-          "basis": "Seeded turret slew rate"
-        },
-        "firesWhileMoving": {
-          "maxRobotSpeed": {
-            "value": 2.2,
-            "unit": "m/s",
-            "label": "assumed",
-            "basis": "Seeded moving-shot speed limit"
-          },
-          "successFraction": {
-            "value": 0.84,
-            "unit": "1",
-            "label": "assumed",
-            "basis": "Seeded moving-shot accuracy"
-          }
+          "basis": "Seeded vertical lift speed"
         }
       }
     }
@@ -227,7 +194,7 @@
       "basis": "Seeded endgame climb/latch duration"
     },
     "reachHeight": {
-      "value": 0.75,
+      "value": 2.162,
       "unit": "m",
       "label": "assumed",
       "basis": "Seeded endgame reach height"

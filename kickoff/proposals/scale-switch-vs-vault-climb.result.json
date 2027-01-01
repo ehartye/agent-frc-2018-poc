@@ -4,7 +4,7 @@
   "title": "Whiteboard: Switch/Scale ownership + Vault Power Ups vs Exchange/Vault focus",
   "season": "2018",
   "level": "QUALIFICATION",
-  "verdict": "FAIL",
+  "verdict": "PASS",
   "officialScore": {
     "RED": {
       "matchPoints": 200.0,
@@ -152,7 +152,7 @@
   "incompleteRules": [],
   "untoldTotals": [],
   "conservation": {
-    "verdict": "FAIL",
+    "verdict": "PASS",
     "robotsPerAlliance": 3,
     "activeClockS": 150.0,
     "defaultTripS": 4.98,
@@ -164,33 +164,20 @@
         "finiteSupplyBound": 60,
         "recycledStock": false,
         "inventoryTurnovers": 0.15,
-        "requiredRobotS": 599.79,
+        "requiredRobotS": 59.79,
         "availableRobotS": 450.0,
-        "clockUtilization": 1.333
+        "clockUtilization": 0.133
       },
       "RED": {
         "proposedPieces": 9,
         "finiteSupplyBound": 60,
         "recycledStock": false,
         "inventoryTurnovers": 0.15,
-        "requiredRobotS": 237.29,
+        "requiredRobotS": 59.79,
         "availableRobotS": 450.0,
-        "clockUtilization": 0.527
+        "clockUtilization": 0.133
       }
     },
-    "findings": [
-      {
-        "severity": "FAIL",
-        "code": "clock-exceeded",
-        "alliance": "BLUE",
-        "detail": "Proposed cycles require 599.8 robot-s across 450.0 available robot-s (133% utilization)."
-      },
-      {
-        "severity": "FAIL",
-        "code": "period-clock-exceeded",
-        "alliance": "BLUE",
-        "detail": "Period period.teleop requires 554.8 robot-s in 405.0 available robot-s."
-      }
-    ]
+    "findings": []
   }
 }
