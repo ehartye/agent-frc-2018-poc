@@ -1,0 +1,120 @@
+{
+  "schema": "agent-frc/kickoff-motion-scope@1",
+  "status": "approved",
+  "recordedAt": "2027-01-01T21:51:08.417Z",
+  "actor": {
+    "kind": "students",
+    "who": "2018 Design Pod"
+  },
+  "catalog": {
+    "file": "motions-catalog.json",
+    "sha256": "b294aaee2c790a9e4849f889bcd87a067a6cbca67b1a0641417a6a7f06d50992"
+  },
+  "rationale": "Analyze the nine core 2018 FIRST POWER UP circuits (Switch and Scale ownership, Vault delivery via Alliance Station and Portal, Exchange lower-opening banking route, LEVITATE Power Up, Auto-Line crossing, Platform Park, and 2.13 m Rung Climb) and exclude eight duplicate Switch/Scale ownership sub-rows plus the non-drivable game-piece Exchange tunnel.",
+  "decisions": [
+    {
+      "motionId": "endgame-alliance-s-switch",
+      "disposition": "analyze",
+      "reason": "Primary Switch ownership scoring motion across Auto (2 pts/s) and Teleop (1 pt/s); catalog emits ownership awards under kind=endgame, so CP2 analyzes Switch cube placement and ownership hold time directly."
+    },
+    {
+      "motionId": "endgame-scale",
+      "disposition": "analyze",
+      "reason": "Primary Scale ownership scoring motion across Auto (2 pts/s) and Teleop (1 pt/s); highest-leverage midfield cube-scoring target and main height/reach driver (~1.8 m raised plate)."
+    },
+    {
+      "motionId": "score-vault-alliance-station",
+      "disposition": "analyze",
+      "reason": "Primary Vault Power Cube delivery circuit (5 pts/cube plus FORCE, BOOST, and LEVITATE column fills) staged from the Alliance Station / Exchange."
+    },
+    {
+      "motionId": "score-vault-portal",
+      "disposition": "analyze",
+      "reason": "Secondary Vault Power Cube supply loop drawing cubes from the Portal corners when local Power Cube Zone and midfield cubes tighten."
+    },
+    {
+      "motionId": "feed-field-alliance-station-midfield-staging",
+      "disposition": "analyze",
+      "reason": "Core banking route transferring Power Cubes from Midfield Staging / Power Cube Zone through the Exchange lower opening into the Alliance Station / Vault."
+    },
+    {
+      "motionId": "endgame-levitate",
+      "disposition": "analyze",
+      "reason": "30-pt LEVITATE Power Up unlocked by 3 Vault LEVITATE cubes; pairs with two robot climbs to earn the FACE THE BOSS ranking point."
+    },
+    {
+      "motionId": "endgame-auto-run",
+      "disposition": "analyze",
+      "reason": "5-pt Auto Line crossing per robot; all three alliance robots crossing is required toward the AUTO QUEST ranking point."
+    },
+    {
+      "motionId": "endgame-parking",
+      "disposition": "analyze",
+      "reason": "Fast, low-complexity 5-pt Platform Park endgame fallback for robots without a Rung climber."
+    },
+    {
+      "motionId": "endgame-climbing",
+      "disposition": "analyze",
+      "reason": "High-reward 30-pt climb onto the 2.13 m Rung above the Platform; critical endgame and FACE THE BOSS ranking-point trade-off."
+    },
+    {
+      "motionId": "endgame-switch-est-auto",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for Switch Auto ownership establishment; covered by endgame-alliance-s-switch."
+    },
+    {
+      "motionId": "endgame-scale-est-auto",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for Scale Auto ownership establishment; covered by endgame-scale."
+    },
+    {
+      "motionId": "endgame-switch-est-teleop",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for Switch Teleop ownership establishment; covered by endgame-alliance-s-switch."
+    },
+    {
+      "motionId": "endgame-scale-est-teleop",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for Scale Teleop ownership establishment; covered by endgame-scale."
+    },
+    {
+      "motionId": "endgame-switch-est-boost",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for BOOSTed Switch ownership establishment; BOOST multiplier is evaluated as a match-level Power Up effect rather than a separate robot path."
+    },
+    {
+      "motionId": "endgame-switch-sec-boost",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for BOOSTed Switch ownership per second; covered by endgame-alliance-s-switch."
+    },
+    {
+      "motionId": "endgame-scale-est-boost",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for BOOSTed Scale ownership establishment; covered by endgame-scale."
+    },
+    {
+      "motionId": "endgame-scale-sec-boost",
+      "disposition": "exclude",
+      "reason": "Duplicate catalog entry for BOOSTed Scale ownership per second; covered by endgame-scale."
+    },
+    {
+      "motionId": "traverse-exchange-tunnel",
+      "disposition": "exclude",
+      "reason": "zone.exchange-tunnel is a game-piece transfer opening in the Exchange wall, not a drivable robot corridor; cube delivery is covered by feed-field-alliance-station-midfield-staging."
+    }
+  ],
+  "proposalChecks": [
+    {
+      "file": "proposals/vault-and-climb.result.json",
+      "sha256": "d474ce74edada008cdd0547a396b524a0fa098b9f4753fcadb225f31c9dd03ad"
+    },
+    {
+      "file": "proposals/auto-quest-face-boss.result.json",
+      "sha256": "df49e6a6fe470bc72cad1e6f8decc6b8a4c6a0c22f26561f35142c195ba10469"
+    },
+    {
+      "file": "proposals/scale-switch-vs-vault-climb.result.json",
+      "sha256": "5599d7a600c47941f0178604eddd22c66d315a4e433fa728d9ad7c57ed7116b5"
+    }
+  ]
+}

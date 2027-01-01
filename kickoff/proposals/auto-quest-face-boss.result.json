@@ -1,0 +1,131 @@
+{
+  "schema": "agent-frc/proposal-check-result@1",
+  "proposalId": "auto-quest-face-boss",
+  "title": "Whiteboard: RP threshold check (AUTO QUEST + FACE THE BOSS)",
+  "season": "2018",
+  "level": "QUALIFICATION",
+  "verdict": "TIGHT",
+  "officialScore": {
+    "RED": {
+      "matchPoints": 105.0,
+      "rankingPoints": 1.0,
+      "result": "LOSS",
+      "reached": [
+        "ach.three-auto-runs",
+        "ach.face-the-boss"
+      ],
+      "lines": [
+        {
+          "id": "award.auto-run",
+          "label": "AUTO-RUN",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.climbing",
+          "label": "CLIMBING",
+          "amount": "90 match points"
+        },
+        {
+          "id": "award.face-the-boss",
+          "label": "FACE THE BOSS RP",
+          "amount": "1 ranking points"
+        }
+      ],
+      "notes": []
+    },
+    "BLUE": {
+      "matchPoints": 132.0,
+      "rankingPoints": 4.0,
+      "result": "WIN",
+      "reached": [
+        "ach.three-auto-runs",
+        "ach.auto-quest",
+        "ach.face-the-boss",
+        "ach.win"
+      ],
+      "lines": [
+        {
+          "id": "award.auto-run",
+          "label": "AUTO-RUN",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.climbing",
+          "label": "CLIMBING",
+          "amount": "60 match points"
+        },
+        {
+          "id": "award.levitate",
+          "label": "LEVITATE free climb",
+          "amount": "30 match points"
+        },
+        {
+          "id": "award.switch-sec-auto",
+          "label": "SWITCH OWNERSHIP per second (AUTO)",
+          "amount": "12 match points"
+        },
+        {
+          "id": "award.vault-levitate",
+          "label": "VAULT POWER CUBE (LEVITATE)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.auto-quest",
+          "label": "AUTO QUEST RP",
+          "amount": "1 ranking points"
+        },
+        {
+          "id": "award.face-the-boss",
+          "label": "FACE THE BOSS RP",
+          "amount": "1 ranking points"
+        },
+        {
+          "id": "award.win",
+          "label": "Win RP",
+          "amount": "2 ranking points"
+        }
+      ],
+      "notes": [
+        "store.vault-levitate: 3 put in, 3 used"
+      ]
+    }
+  },
+  "incompleteRules": [],
+  "untoldTotals": [],
+  "conservation": {
+    "verdict": "TIGHT",
+    "robotsPerAlliance": 3,
+    "activeClockS": 150.0,
+    "defaultTripS": 4.98,
+    "defaultPiecesPerTrip": 1.0,
+    "defaultMinCycleS": 4.98,
+    "alliances": {
+      "BLUE": {
+        "proposedPieces": 3,
+        "finiteSupplyBound": 60,
+        "recycledStock": false,
+        "inventoryTurnovers": 0.05,
+        "requiredRobotS": 49.93,
+        "availableRobotS": 450.0,
+        "clockUtilization": 0.111
+      },
+      "RED": {
+        "proposedPieces": 0,
+        "finiteSupplyBound": 60,
+        "recycledStock": false,
+        "inventoryTurnovers": 0.0,
+        "requiredRobotS": 15.0,
+        "availableRobotS": 450.0,
+        "clockUtilization": 0.033
+      }
+    },
+    "findings": [
+      {
+        "severity": "WARN",
+        "code": "uncredited-count",
+        "alliance": "BLUE",
+        "detail": "Logged 1 x ach.switch-owned-auto-end in period.auto earns 0 points (no award pays this achievement in this period)."
+      }
+    ]
+  }
+}

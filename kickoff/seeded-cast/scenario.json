@@ -1,0 +1,209 @@
+{
+  "id": "starter-2018",
+  "title": "Starter Scenario (2018)",
+  "scope": "starter-seeded-cast",
+  "season": "2018",
+  "corridorGraph": "corridor-graph.json",
+  "nativeAreas": [
+    "zone.alliance-half blue 1",
+    "zone.alliance-half red 1",
+    "zone.alliance-station blue 1",
+    "zone.alliance-station red 1",
+    "zone.exchange-zone blue 1",
+    "zone.exchange-zone red 1",
+    "zone.null-territory blue 1",
+    "zone.null-territory red 1",
+    "zone.platform-zone blue 1",
+    "zone.platform-zone red 1",
+    "zone.portal blue 1",
+    "zone.portal blue 2",
+    "zone.portal red 1",
+    "zone.portal red 2",
+    "zone.power-cube-zone blue 1",
+    "zone.power-cube-zone red 1",
+    "zone.field none 1"
+  ],
+  "robots": [
+    {
+      "id": "B1",
+      "alliance": "BLUE",
+      "slot": 1,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        5.156,
+        -1.132
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "B2",
+      "alliance": "BLUE",
+      "slot": 2,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        5.156,
+        0.0
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "B3",
+      "alliance": "BLUE",
+      "slot": 3,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        5.156,
+        1.132
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "R1",
+      "alliance": "RED",
+      "slot": 1,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -5.156,
+        -1.132
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R2",
+      "alliance": "RED",
+      "slot": 2,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -5.156,
+        0.0
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R3",
+      "alliance": "RED",
+      "slot": 3,
+      "bot": "bots/median-cycler.json",
+      "behavior": "behaviors/independent-cycler.json",
+      "driver": "veteran",
+      "startXY": [
+        -5.156,
+        1.132
+      ],
+      "startYawRad": 0.0
+    }
+  ],
+  "stock": "season",
+  "staffedSupplies": "season",
+  "preload": "season",
+  "scoringTargets": {
+    "BLUE": {
+      "centerXYZ": [
+        11.107,
+        -0.058,
+        1.757
+      ],
+      "shootXY": [
+        10.387,
+        -0.058
+      ],
+      "priority": 5.0,
+      "mode": "place",
+      "supportKey": "thing.vault blue 1",
+      "afterScore": "rest",
+      "pieceKinds": [
+        "piece.power-cube"
+      ],
+      "ferryXY": [
+        5.199,
+        1.44
+      ]
+    },
+    "RED": {
+      "centerXYZ": [
+        -11.107,
+        0.058,
+        1.757
+      ],
+      "shootXY": [
+        -10.387,
+        0.058
+      ],
+      "priority": 5.0,
+      "mode": "place",
+      "supportKey": "thing.vault red 1",
+      "afterScore": "rest",
+      "pieceKinds": [
+        "piece.power-cube"
+      ],
+      "ferryXY": [
+        -5.199,
+        1.44
+      ]
+    }
+  },
+  "endgameTargets": {
+    "BLUE": [
+      {
+        "key": "thing.rung blue 1",
+        "approachXY": [
+          1.162,
+          0.0
+        ],
+        "targetXYZ": [
+          0.462,
+          0.0,
+          2.134
+        ],
+        "endsXYZ": [
+          [
+            0.462,
+            -0.35,
+            2.134
+          ],
+          [
+            0.462,
+            0.35,
+            2.134
+          ]
+        ]
+      }
+    ],
+    "RED": [
+      {
+        "key": "thing.rung red 1",
+        "approachXY": [
+          -1.162,
+          0.0
+        ],
+        "targetXYZ": [
+          -0.462,
+          0.0,
+          2.134
+        ],
+        "endsXYZ": [
+          [
+            -0.462,
+            -0.35,
+            2.134
+          ],
+          [
+            -0.462,
+            0.35,
+            2.134
+          ]
+        ]
+      }
+    ]
+  }
+}

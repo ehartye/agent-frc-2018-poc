@@ -1,0 +1,3561 @@
+{
+  "schema": "agent-frc/kickoff-motions-catalog@1",
+  "season": "2018",
+  "kernelRevision": "543f8aff23030b3c039b6f323526640111797626",
+  "generatedAt": "2027-01-01T21:49:52.600605Z",
+  "clock": {
+    "autoS": 15.0,
+    "teleopS": 135.0,
+    "endgameWindowS": 30.0,
+    "robotsPerAlliance": 3
+  },
+  "robotLimits": {
+    "maxMassKg": 54.431,
+    "massRule": "limit.r05-mass",
+    "maxPerimeterM": 3.048,
+    "startHeightM": 1.397,
+    "inPlayHeightM": null
+  },
+  "pieces": [
+    {
+      "id": "power-cube",
+      "term": "POWER CUBE",
+      "shape": "CUBE",
+      "narrowMm": 279.4,
+      "massKg": 1.4742
+    }
+  ],
+  "supplyContext": [
+    {
+      "id": "supply-alliance-station-field-2",
+      "actor": "Human Player",
+      "title": "Human Player: ALLIANCE STATION -> FIELD",
+      "fromLocation": "ALLIANCE STATION",
+      "toLocation": "FIELD",
+      "summary": "Return POWER CUBE through RETURN opening",
+      "ruleCitations": [
+        "route.return-out",
+        "3.6",
+        "H13"
+      ]
+    },
+    {
+      "id": "supply-portal-field-3",
+      "actor": "Human Player",
+      "title": "Human Player: PORTAL -> FIELD",
+      "fromLocation": "PORTAL",
+      "toLocation": "FIELD",
+      "summary": "Deliver POWER CUBE through PORTAL wall opening",
+      "ruleCitations": [
+        "route.portal-out",
+        "3.7",
+        "H13"
+      ]
+    }
+  ],
+  "fieldSketch": {
+    "bounds": {
+      "xMin": -8.22,
+      "xMax": 8.22,
+      "yMin": -4.09,
+      "yMax": 4.09
+    },
+    "structures": [
+      {
+        "of": "alliance-wall",
+        "label": "ALLIANCE WALL",
+        "alliance": "blue",
+        "z0": 0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            8.22,
+            -3.36
+          ],
+          [
+            8.24,
+            -3.42
+          ],
+          [
+            8.24,
+            -3.42
+          ],
+          [
+            8.25,
+            -3.43
+          ],
+          [
+            8.71,
+            -3.4
+          ],
+          [
+            8.78,
+            -3.37
+          ],
+          [
+            8.79,
+            -3.37
+          ],
+          [
+            8.79,
+            -3.36
+          ],
+          [
+            8.79,
+            3.36
+          ],
+          [
+            8.78,
+            3.37
+          ],
+          [
+            8.78,
+            3.38
+          ],
+          [
+            8.71,
+            3.4
+          ],
+          [
+            8.25,
+            3.43
+          ],
+          [
+            8.24,
+            3.42
+          ],
+          [
+            8.24,
+            3.42
+          ],
+          [
+            8.22,
+            3.36
+          ]
+        ]
+      },
+      {
+        "of": "alliance-wall",
+        "label": "ALLIANCE WALL",
+        "alliance": "red",
+        "z0": 0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            -8.79,
+            -3.36
+          ],
+          [
+            -8.78,
+            -3.37
+          ],
+          [
+            -8.78,
+            -3.38
+          ],
+          [
+            -8.71,
+            -3.4
+          ],
+          [
+            -8.25,
+            -3.43
+          ],
+          [
+            -8.24,
+            -3.42
+          ],
+          [
+            -8.24,
+            -3.42
+          ],
+          [
+            -8.22,
+            -3.36
+          ],
+          [
+            -8.22,
+            3.36
+          ],
+          [
+            -8.24,
+            3.42
+          ],
+          [
+            -8.24,
+            3.42
+          ],
+          [
+            -8.25,
+            3.43
+          ],
+          [
+            -8.71,
+            3.4
+          ],
+          [
+            -8.78,
+            3.37
+          ],
+          [
+            -8.79,
+            3.37
+          ],
+          [
+            -8.79,
+            3.36
+          ]
+        ]
+      },
+      {
+        "of": "cable-protector",
+        "label": "CABLE PROTECTOR",
+        "alliance": "neutral",
+        "z0": 0.0,
+        "z1": 0.02,
+        "plan": [
+          [
+            -3.3,
+            -0.03
+          ],
+          [
+            -0.3,
+            -0.03
+          ],
+          [
+            -0.3,
+            0.03
+          ],
+          [
+            -3.3,
+            0.03
+          ]
+        ]
+      },
+      {
+        "of": "exchange",
+        "label": "EXCHANGE",
+        "alliance": "blue",
+        "z0": -0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            8.06,
+            -1.05
+          ],
+          [
+            8.22,
+            -1.52
+          ],
+          [
+            8.27,
+            -1.52
+          ],
+          [
+            8.94,
+            -1.24
+          ],
+          [
+            8.94,
+            -0.4
+          ],
+          [
+            8.23,
+            -0.28
+          ],
+          [
+            8.06,
+            -0.44
+          ]
+        ]
+      },
+      {
+        "of": "exchange",
+        "label": "EXCHANGE",
+        "alliance": "red",
+        "z0": -0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            -8.94,
+            0.4
+          ],
+          [
+            -8.23,
+            0.28
+          ],
+          [
+            -8.06,
+            0.44
+          ],
+          [
+            -8.06,
+            1.05
+          ],
+          [
+            -8.22,
+            1.52
+          ],
+          [
+            -8.27,
+            1.52
+          ],
+          [
+            -8.94,
+            1.24
+          ]
+        ]
+      },
+      {
+        "of": "fence",
+        "label": "FENCE",
+        "alliance": "blue",
+        "z0": 0.0,
+        "z1": 0.48,
+        "plan": [
+          [
+            3.25,
+            -1.94
+          ],
+          [
+            3.26,
+            -1.95
+          ],
+          [
+            4.67,
+            -1.95
+          ],
+          [
+            4.67,
+            -1.94
+          ],
+          [
+            4.67,
+            1.94
+          ],
+          [
+            4.67,
+            1.95
+          ],
+          [
+            3.26,
+            1.95
+          ],
+          [
+            3.25,
+            1.94
+          ]
+        ]
+      },
+      {
+        "of": "fence",
+        "label": "FENCE",
+        "alliance": "red",
+        "z0": 0.0,
+        "z1": 0.48,
+        "plan": [
+          [
+            -4.67,
+            -1.94
+          ],
+          [
+            -4.67,
+            -1.95
+          ],
+          [
+            -3.26,
+            -1.95
+          ],
+          [
+            -3.25,
+            -1.94
+          ],
+          [
+            -3.25,
+            1.94
+          ],
+          [
+            -3.26,
+            1.95
+          ],
+          [
+            -4.67,
+            1.95
+          ],
+          [
+            -4.67,
+            1.94
+          ]
+        ]
+      },
+      {
+        "of": "outriggers",
+        "label": "OUTRIGGERS",
+        "alliance": "neutral",
+        "z0": 0.0,
+        "z1": 1.28,
+        "plan": [
+          [
+            -0.22,
+            -1.46
+          ],
+          [
+            -0.22,
+            -1.64
+          ],
+          [
+            0.22,
+            -1.64
+          ],
+          [
+            0.22,
+            -1.46
+          ],
+          [
+            0.22,
+            -0.15
+          ],
+          [
+            -0.22,
+            -0.15
+          ]
+        ]
+      },
+      {
+        "of": "platform",
+        "label": "PLATFORM",
+        "alliance": "blue",
+        "z0": 0.0,
+        "z1": 0.09,
+        "plan": [
+          [
+            0.22,
+            -1.65
+          ],
+          [
+            1.58,
+            -1.65
+          ],
+          [
+            1.59,
+            -1.64
+          ],
+          [
+            1.59,
+            1.64
+          ],
+          [
+            1.59,
+            1.65
+          ],
+          [
+            0.22,
+            1.65
+          ],
+          [
+            0.22,
+            0.66
+          ]
+        ]
+      },
+      {
+        "of": "platform",
+        "label": "PLATFORM",
+        "alliance": "red",
+        "z0": 0.0,
+        "z1": 0.09,
+        "plan": [
+          [
+            -1.59,
+            -1.64
+          ],
+          [
+            -1.59,
+            -1.65
+          ],
+          [
+            -0.22,
+            -1.65
+          ],
+          [
+            -0.22,
+            -0.66
+          ],
+          [
+            -0.22,
+            1.65
+          ],
+          [
+            -1.58,
+            1.65
+          ],
+          [
+            -1.59,
+            1.64
+          ]
+        ]
+      },
+      {
+        "of": "portal-wall",
+        "label": "PORTAL WALL",
+        "alliance": "blue",
+        "z0": 0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            7.34,
+            4.11
+          ],
+          [
+            7.35,
+            4.1
+          ],
+          [
+            7.39,
+            4.05
+          ],
+          [
+            8.19,
+            3.41
+          ],
+          [
+            8.25,
+            3.38
+          ],
+          [
+            8.26,
+            3.38
+          ],
+          [
+            8.27,
+            3.39
+          ],
+          [
+            8.28,
+            3.39
+          ],
+          [
+            8.28,
+            3.4
+          ],
+          [
+            8.23,
+            3.99
+          ],
+          [
+            7.94,
+            4.22
+          ],
+          [
+            7.36,
+            4.13
+          ],
+          [
+            7.35,
+            4.13
+          ],
+          [
+            7.35,
+            4.12
+          ]
+        ]
+      },
+      {
+        "of": "portal-wall",
+        "label": "PORTAL WALL",
+        "alliance": "blue",
+        "z0": 0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            7.34,
+            -4.11
+          ],
+          [
+            7.35,
+            -4.12
+          ],
+          [
+            7.35,
+            -4.13
+          ],
+          [
+            7.36,
+            -4.13
+          ],
+          [
+            7.94,
+            -4.22
+          ],
+          [
+            8.23,
+            -3.99
+          ],
+          [
+            8.28,
+            -3.4
+          ],
+          [
+            8.28,
+            -3.39
+          ],
+          [
+            8.27,
+            -3.39
+          ],
+          [
+            8.26,
+            -3.38
+          ],
+          [
+            8.25,
+            -3.38
+          ],
+          [
+            8.19,
+            -3.41
+          ],
+          [
+            7.39,
+            -4.05
+          ],
+          [
+            7.35,
+            -4.1
+          ]
+        ]
+      },
+      {
+        "of": "portal-wall",
+        "label": "PORTAL WALL",
+        "alliance": "red",
+        "z0": 0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            -8.28,
+            3.4
+          ],
+          [
+            -8.28,
+            3.39
+          ],
+          [
+            -8.27,
+            3.39
+          ],
+          [
+            -8.26,
+            3.38
+          ],
+          [
+            -8.25,
+            3.38
+          ],
+          [
+            -8.19,
+            3.41
+          ],
+          [
+            -7.39,
+            4.05
+          ],
+          [
+            -7.35,
+            4.1
+          ],
+          [
+            -7.34,
+            4.11
+          ],
+          [
+            -7.35,
+            4.12
+          ],
+          [
+            -7.35,
+            4.13
+          ],
+          [
+            -7.36,
+            4.13
+          ],
+          [
+            -7.94,
+            4.22
+          ],
+          [
+            -8.23,
+            3.99
+          ]
+        ]
+      },
+      {
+        "of": "portal-wall",
+        "label": "PORTAL WALL",
+        "alliance": "red",
+        "z0": 0.0,
+        "z1": 1.98,
+        "plan": [
+          [
+            -8.28,
+            -3.4
+          ],
+          [
+            -8.23,
+            -3.99
+          ],
+          [
+            -7.94,
+            -4.22
+          ],
+          [
+            -7.36,
+            -4.13
+          ],
+          [
+            -7.35,
+            -4.13
+          ],
+          [
+            -7.35,
+            -4.12
+          ],
+          [
+            -7.34,
+            -4.11
+          ],
+          [
+            -7.35,
+            -4.1
+          ],
+          [
+            -7.39,
+            -4.05
+          ],
+          [
+            -8.19,
+            -3.41
+          ],
+          [
+            -8.25,
+            -3.38
+          ],
+          [
+            -8.26,
+            -3.38
+          ],
+          [
+            -8.27,
+            -3.39
+          ],
+          [
+            -8.28,
+            -3.39
+          ]
+        ]
+      },
+      {
+        "of": "rung",
+        "label": "RUNG",
+        "alliance": "blue",
+        "z0": 2.09,
+        "z1": 2.13,
+        "plan": [
+          [
+            0.44,
+            -0.17
+          ],
+          [
+            0.48,
+            -0.17
+          ],
+          [
+            0.48,
+            0.17
+          ],
+          [
+            0.44,
+            0.17
+          ]
+        ]
+      },
+      {
+        "of": "rung",
+        "label": "RUNG",
+        "alliance": "red",
+        "z0": 2.09,
+        "z1": 2.13,
+        "plan": [
+          [
+            -0.48,
+            -0.17
+          ],
+          [
+            -0.44,
+            -0.17
+          ],
+          [
+            -0.44,
+            0.17
+          ],
+          [
+            -0.48,
+            0.17
+          ]
+        ]
+      },
+      {
+        "of": "scale-arm",
+        "label": "SCALE ARM",
+        "alliance": "neutral",
+        "z0": 1.47,
+        "z1": 1.77,
+        "plan": [
+          [
+            -0.16,
+            -0.0
+          ],
+          [
+            -0.15,
+            -1.35
+          ],
+          [
+            -0.15,
+            -1.36
+          ],
+          [
+            -0.14,
+            -1.37
+          ],
+          [
+            -0.13,
+            -1.37
+          ],
+          [
+            0.13,
+            -1.37
+          ],
+          [
+            0.14,
+            -1.37
+          ],
+          [
+            0.15,
+            -1.36
+          ],
+          [
+            0.15,
+            -1.35
+          ],
+          [
+            0.16,
+            -0.0
+          ],
+          [
+            0.15,
+            1.35
+          ],
+          [
+            0.15,
+            1.36
+          ],
+          [
+            0.14,
+            1.37
+          ],
+          [
+            -0.14,
+            1.37
+          ],
+          [
+            -0.15,
+            1.36
+          ],
+          [
+            -0.15,
+            1.35
+          ]
+        ]
+      },
+      {
+        "of": "scale-plate",
+        "label": "SCALE PLATE",
+        "alliance": "neutral",
+        "z0": 1.44,
+        "z1": 1.9,
+        "plan": [
+          [
+            -0.62,
+            1.6
+          ],
+          [
+            -0.62,
+            1.37
+          ],
+          [
+            -0.61,
+            1.36
+          ],
+          [
+            -0.13,
+            1.33
+          ],
+          [
+            0.13,
+            1.33
+          ],
+          [
+            0.61,
+            1.36
+          ],
+          [
+            0.62,
+            1.37
+          ],
+          [
+            0.62,
+            1.6
+          ],
+          [
+            0.62,
+            2.06
+          ],
+          [
+            0.62,
+            2.29
+          ],
+          [
+            0.61,
+            2.3
+          ],
+          [
+            0.46,
+            2.3
+          ],
+          [
+            -0.46,
+            2.3
+          ],
+          [
+            -0.61,
+            2.3
+          ],
+          [
+            -0.62,
+            2.29
+          ],
+          [
+            -0.62,
+            2.06
+          ]
+        ]
+      },
+      {
+        "of": "scale-plate",
+        "label": "SCALE PLATE",
+        "alliance": "neutral",
+        "z0": 1.44,
+        "z1": 1.9,
+        "plan": [
+          [
+            -0.62,
+            -2.06
+          ],
+          [
+            -0.62,
+            -2.29
+          ],
+          [
+            -0.61,
+            -2.3
+          ],
+          [
+            -0.46,
+            -2.3
+          ],
+          [
+            0.46,
+            -2.3
+          ],
+          [
+            0.61,
+            -2.3
+          ],
+          [
+            0.62,
+            -2.29
+          ],
+          [
+            0.62,
+            -2.06
+          ],
+          [
+            0.62,
+            -1.6
+          ],
+          [
+            0.62,
+            -1.37
+          ],
+          [
+            0.61,
+            -1.36
+          ],
+          [
+            0.13,
+            -1.33
+          ],
+          [
+            -0.13,
+            -1.33
+          ],
+          [
+            -0.61,
+            -1.36
+          ],
+          [
+            -0.62,
+            -1.37
+          ],
+          [
+            -0.62,
+            -1.6
+          ]
+        ]
+      },
+      {
+        "of": "switch-plate",
+        "label": "SWITCH PLATE",
+        "alliance": "blue",
+        "z0": 0.15,
+        "z1": 0.61,
+        "plan": [
+          [
+            3.34,
+            1.14
+          ],
+          [
+            3.34,
+            0.91
+          ],
+          [
+            3.35,
+            0.91
+          ],
+          [
+            3.83,
+            0.87
+          ],
+          [
+            4.09,
+            0.87
+          ],
+          [
+            4.57,
+            0.91
+          ],
+          [
+            4.58,
+            0.91
+          ],
+          [
+            4.58,
+            1.14
+          ],
+          [
+            4.58,
+            1.61
+          ],
+          [
+            4.58,
+            1.83
+          ],
+          [
+            4.57,
+            1.84
+          ],
+          [
+            4.43,
+            1.84
+          ],
+          [
+            3.5,
+            1.84
+          ],
+          [
+            3.35,
+            1.84
+          ],
+          [
+            3.34,
+            1.83
+          ],
+          [
+            3.34,
+            1.61
+          ]
+        ]
+      },
+      {
+        "of": "switch-plate",
+        "label": "SWITCH PLATE",
+        "alliance": "blue",
+        "z0": 0.15,
+        "z1": 0.61,
+        "plan": [
+          [
+            3.34,
+            -1.61
+          ],
+          [
+            3.34,
+            -1.83
+          ],
+          [
+            3.35,
+            -1.84
+          ],
+          [
+            3.5,
+            -1.84
+          ],
+          [
+            4.43,
+            -1.84
+          ],
+          [
+            4.57,
+            -1.84
+          ],
+          [
+            4.58,
+            -1.83
+          ],
+          [
+            4.58,
+            -1.61
+          ],
+          [
+            4.58,
+            -1.14
+          ],
+          [
+            4.58,
+            -0.91
+          ],
+          [
+            4.57,
+            -0.91
+          ],
+          [
+            4.1,
+            -0.87
+          ],
+          [
+            3.83,
+            -0.87
+          ],
+          [
+            3.35,
+            -0.91
+          ],
+          [
+            3.34,
+            -0.91
+          ],
+          [
+            3.34,
+            -1.14
+          ]
+        ]
+      },
+      {
+        "of": "switch-plate",
+        "label": "SWITCH PLATE",
+        "alliance": "red",
+        "z0": 0.15,
+        "z1": 0.61,
+        "plan": [
+          [
+            -4.58,
+            1.14
+          ],
+          [
+            -4.58,
+            0.91
+          ],
+          [
+            -4.57,
+            0.91
+          ],
+          [
+            -4.1,
+            0.87
+          ],
+          [
+            -3.83,
+            0.87
+          ],
+          [
+            -3.35,
+            0.91
+          ],
+          [
+            -3.34,
+            0.91
+          ],
+          [
+            -3.34,
+            1.14
+          ],
+          [
+            -3.34,
+            1.61
+          ],
+          [
+            -3.34,
+            1.83
+          ],
+          [
+            -3.35,
+            1.84
+          ],
+          [
+            -3.5,
+            1.84
+          ],
+          [
+            -4.43,
+            1.84
+          ],
+          [
+            -4.57,
+            1.84
+          ],
+          [
+            -4.58,
+            1.83
+          ],
+          [
+            -4.58,
+            1.61
+          ]
+        ]
+      },
+      {
+        "of": "switch-plate",
+        "label": "SWITCH PLATE",
+        "alliance": "red",
+        "z0": 0.15,
+        "z1": 0.61,
+        "plan": [
+          [
+            -4.58,
+            -1.61
+          ],
+          [
+            -4.58,
+            -1.83
+          ],
+          [
+            -4.57,
+            -1.84
+          ],
+          [
+            -4.43,
+            -1.84
+          ],
+          [
+            -3.5,
+            -1.84
+          ],
+          [
+            -3.35,
+            -1.84
+          ],
+          [
+            -3.34,
+            -1.83
+          ],
+          [
+            -3.34,
+            -1.61
+          ],
+          [
+            -3.34,
+            -1.14
+          ],
+          [
+            -3.34,
+            -0.91
+          ],
+          [
+            -3.35,
+            -0.91
+          ],
+          [
+            -3.83,
+            -0.87
+          ],
+          [
+            -4.09,
+            -0.87
+          ],
+          [
+            -4.57,
+            -0.91
+          ],
+          [
+            -4.58,
+            -0.91
+          ],
+          [
+            -4.58,
+            -1.14
+          ]
+        ]
+      },
+      {
+        "of": "tower",
+        "label": "TOWER",
+        "alliance": "neutral",
+        "z0": 0.0,
+        "z1": 2.13,
+        "plan": [
+          [
+            -0.48,
+            -0.22
+          ],
+          [
+            0.48,
+            -0.22
+          ],
+          [
+            0.48,
+            0.22
+          ],
+          [
+            -0.48,
+            0.22
+          ]
+        ]
+      },
+      {
+        "of": "vault",
+        "label": "VAULT",
+        "alliance": "blue",
+        "z0": 0.0,
+        "z1": 1.76,
+        "plan": [
+          [
+            10.9,
+            -0.42
+          ],
+          [
+            10.92,
+            -0.61
+          ],
+          [
+            10.93,
+            -0.64
+          ],
+          [
+            10.94,
+            -0.65
+          ],
+          [
+            11.25,
+            -0.65
+          ],
+          [
+            11.62,
+            -0.61
+          ],
+          [
+            11.62,
+            0.61
+          ],
+          [
+            11.25,
+            0.65
+          ],
+          [
+            10.94,
+            0.65
+          ],
+          [
+            10.92,
+            0.61
+          ],
+          [
+            10.9,
+            0.42
+          ]
+        ]
+      },
+      {
+        "of": "vault",
+        "label": "VAULT",
+        "alliance": "red",
+        "z0": 0.0,
+        "z1": 1.76,
+        "plan": [
+          [
+            -11.62,
+            -0.61
+          ],
+          [
+            -11.25,
+            -0.65
+          ],
+          [
+            -10.94,
+            -0.65
+          ],
+          [
+            -10.92,
+            -0.61
+          ],
+          [
+            -10.9,
+            -0.42
+          ],
+          [
+            -10.9,
+            0.42
+          ],
+          [
+            -10.92,
+            0.61
+          ],
+          [
+            -10.93,
+            0.64
+          ],
+          [
+            -10.94,
+            0.65
+          ],
+          [
+            -11.25,
+            0.65
+          ],
+          [
+            -11.62,
+            0.61
+          ]
+        ]
+      }
+    ]
+  },
+  "motions": [
+    {
+      "id": "endgame-levitate",
+      "kind": "endgame",
+      "title": "LEVITATE",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "vault",
+      "points": 30,
+      "rpContribution": "+1 RP via FACE THE BOSS (threshold 3)",
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.levitate",
+        "ach.levitate",
+        "4.3",
+        "Table 4-2"
+      ],
+      "summary": "LEVITATE (Endgame: 30 pts).",
+      "pointsSummary": "Endgame: 30 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "VAULT (LEVITATE)",
+      "plainDescription": "Break off from piece cycling, align on VAULT, and complete 'LEVITATE' (Endgame: 30 pts). Window: Final 30.0s window. Contributes toward +1 RP via FACE THE BOSS (threshold 3).",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            7.7,
+            -0.06,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "VAULT (LEVITATE)",
+          "xyz": [
+            7.76,
+            -0.06,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            7.76,
+            -0.06,
+            0.0
+          ]
+        ],
+        "climbZ": 0.88,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at VAULT (LEVITATE)",
+          "3. Lifts to 0.88 m (LEVITATE)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-levitate"
+    },
+    {
+      "id": "score-vault-portal",
+      "kind": "scoring",
+      "title": "VAULT (PORTAL <-> VAULT)",
+      "period": "teleop",
+      "pieces": [
+        "power-cube"
+      ],
+      "targetKey": "vault",
+      "points": 5,
+      "rpContribution": null,
+      "windowNote": null,
+      "supplyCap": 60,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.4,
+        4.6
+      ],
+      "ruleCitations": [
+        "award.vault-force",
+        "ach.vault-force-cube",
+        "4.3",
+        "Table 4-1",
+        "award.vault-boost",
+        "ach.vault-boost-cube",
+        "award.vault-levitate",
+        "ach.vault-levitate-cube"
+      ],
+      "summary": "Score POWER CUBE (279 mm cube) into VAULT (Teleop: 5 pts).",
+      "pointsSummary": "Teleop: 5 pts",
+      "fromLocation": "PORTAL",
+      "toLocation": "VAULT",
+      "plainDescription": "Closed-loop open-floor circuit: collect POWER CUBE at PORTAL, drive unobstructed to VAULT, deliver, and return to PORTAL (6.1 m round trip).",
+      "designQuestion": "On this unobstructed 6.1 m PORTAL <-> VAULT loop, where do intake cadence, onboard capacity, and scoring speed hit diminishing returns?",
+      "isCircuit": true,
+      "circuitDistanceM": 6.1,
+      "roughCut": {
+        "mode": "piece-cycle",
+        "isCircuit": true,
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.72
+        ],
+        "piece": {
+          "term": "POWER CUBE",
+          "shape": "CUBE",
+          "radiusM": 0.14
+        },
+        "pickup": {
+          "label": "PORTAL",
+          "xyz": [
+            9.31,
+            3.96,
+            0.14
+          ]
+        },
+        "path": [
+          [
+            7.66,
+            3.01,
+            0.0
+          ],
+          [
+            7.667,
+            2.791,
+            0.0
+          ],
+          [
+            7.674,
+            2.571,
+            0.0
+          ],
+          [
+            7.681,
+            2.352,
+            0.0
+          ],
+          [
+            7.689,
+            2.133,
+            0.0
+          ],
+          [
+            7.696,
+            1.914,
+            0.0
+          ],
+          [
+            7.703,
+            1.694,
+            0.0
+          ],
+          [
+            7.71,
+            1.475,
+            0.0
+          ],
+          [
+            7.717,
+            1.256,
+            0.0
+          ],
+          [
+            7.724,
+            1.036,
+            0.0
+          ],
+          [
+            7.731,
+            0.817,
+            0.0
+          ],
+          [
+            7.739,
+            0.598,
+            0.0
+          ],
+          [
+            7.746,
+            0.379,
+            0.0
+          ],
+          [
+            7.753,
+            0.159,
+            0.0
+          ],
+          [
+            7.76,
+            -0.06,
+            0.0
+          ]
+        ],
+        "returnPath": [
+          [
+            7.76,
+            -0.06,
+            0.0
+          ],
+          [
+            7.752,
+            0.147,
+            0.0
+          ],
+          [
+            7.745,
+            0.355,
+            0.0
+          ],
+          [
+            7.737,
+            0.562,
+            0.0
+          ],
+          [
+            7.73,
+            0.769,
+            0.0
+          ],
+          [
+            7.723,
+            0.977,
+            0.0
+          ],
+          [
+            7.715,
+            1.184,
+            0.0
+          ],
+          [
+            7.708,
+            1.391,
+            0.0
+          ],
+          [
+            7.7,
+            1.598,
+            0.0
+          ],
+          [
+            7.693,
+            1.806,
+            0.0
+          ],
+          [
+            7.685,
+            2.013,
+            0.0
+          ],
+          [
+            7.68,
+            2.212,
+            0.0
+          ],
+          [
+            7.675,
+            2.412,
+            0.0
+          ],
+          [
+            7.67,
+            2.611,
+            0.0
+          ],
+          [
+            7.665,
+            2.811,
+            0.0
+          ],
+          [
+            7.66,
+            3.01,
+            0.0
+          ]
+        ],
+        "goal": {
+          "label": "VAULT",
+          "xyz": [
+            11.11,
+            -0.06,
+            0.88
+          ],
+          "arcZ": 1.36
+        },
+        "steps": [
+          "1. Acquire POWER CUBE at PORTAL",
+          "2. Drive to VAULT",
+          "3. Deliver into VAULT",
+          "4. Return to PORTAL (closed loop)"
+        ]
+      },
+      "replayRunId": "cp1-score-vault-portal"
+    },
+    {
+      "id": "score-vault-alliance-station",
+      "kind": "scoring",
+      "title": "VAULT (ALLIANCE STATION <-> VAULT)",
+      "period": "teleop",
+      "pieces": [
+        "power-cube"
+      ],
+      "targetKey": "vault",
+      "points": 5,
+      "rpContribution": null,
+      "windowNote": null,
+      "supplyCap": 60,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        1.8,
+        3.3
+      ],
+      "ruleCitations": [
+        "award.vault-force",
+        "ach.vault-force-cube",
+        "4.3",
+        "Table 4-1",
+        "award.vault-boost",
+        "ach.vault-boost-cube",
+        "award.vault-levitate",
+        "ach.vault-levitate-cube"
+      ],
+      "summary": "Score POWER CUBE (279 mm cube) into VAULT (Teleop: 5 pts).",
+      "pointsSummary": "Teleop: 5 pts",
+      "fromLocation": "ALLIANCE STATION",
+      "toLocation": "VAULT",
+      "plainDescription": "Closed-loop open-floor circuit: collect POWER CUBE at ALLIANCE STATION, drive unobstructed to VAULT, deliver, and return to ALLIANCE STATION (0.0 m round trip).",
+      "designQuestion": "On this unobstructed 0.0 m ALLIANCE STATION <-> VAULT loop, where do intake cadence, onboard capacity, and scoring speed hit diminishing returns?",
+      "isCircuit": true,
+      "circuitDistanceM": 0.0,
+      "roughCut": {
+        "mode": "piece-cycle",
+        "isCircuit": true,
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.72
+        ],
+        "piece": {
+          "term": "POWER CUBE",
+          "shape": "CUBE",
+          "radiusM": 0.14
+        },
+        "pickup": {
+          "label": "ALLIANCE STATION",
+          "xyz": [
+            9.75,
+            0.0,
+            0.14
+          ]
+        },
+        "path": [
+          [
+            7.76,
+            -0.06,
+            0.0
+          ]
+        ],
+        "returnPath": [
+          [
+            7.66,
+            0.0,
+            0.0
+          ]
+        ],
+        "goal": {
+          "label": "VAULT",
+          "xyz": [
+            11.11,
+            -0.06,
+            0.88
+          ],
+          "arcZ": 1.36
+        },
+        "steps": [
+          "1. Acquire POWER CUBE at ALLIANCE STATION",
+          "2. Drive to VAULT",
+          "3. Deliver into VAULT",
+          "4. Return to ALLIANCE STATION (closed loop)"
+        ]
+      },
+      "replayRunId": "cp1-score-vault-alliance-station"
+    },
+    {
+      "id": "endgame-alliance-s-switch",
+      "kind": "endgame",
+      "title": "ALLIANCE\u2019S SWITCH",
+      "period": "auto+endgame",
+      "pieces": [],
+      "targetKey": "switch",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "During auto phase; Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.switch-sec-auto",
+        "ach.switch-ownership-sec",
+        "4.2",
+        "Table 4-1",
+        "award.switch-sec-teleop"
+      ],
+      "summary": "ALLIANCE\u2019S SWITCH (Auto: 2 pts \u00b7 Endgame: 1 pt).",
+      "pointsSummary": "Auto: 2 pts \u00b7 Endgame: 1 pt",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SWITCH (ALLIANCE\u2019S SWITCH)",
+      "plainDescription": "Break off from piece cycling, align on SWITCH, and complete 'ALLIANCE\u2019S SWITCH' (Auto: 2 pts \u00b7 Endgame: 1 pt). Window: During auto phase; Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.11,
+            1.37,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SWITCH (ALLIANCE\u2019S SWITCH)",
+          "xyz": [
+            2.78,
+            1.37,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.11,
+            1.37,
+            0.0
+          ],
+          [
+            2.277,
+            1.37,
+            0.0
+          ],
+          [
+            2.445,
+            1.37,
+            0.0
+          ],
+          [
+            2.612,
+            1.37,
+            0.0
+          ],
+          [
+            2.78,
+            1.37,
+            0.0
+          ]
+        ],
+        "climbZ": 0.38,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SWITCH (ALLIANCE\u2019S SWITCH)",
+          "3. Lifts to 0.38 m (ALLIANCE\u2019S SWITCH)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-alliance-s-switch"
+    },
+    {
+      "id": "endgame-switch-est-auto",
+      "kind": "endgame",
+      "title": "switch-est-auto",
+      "period": "auto",
+      "pieces": [],
+      "targetKey": "switch",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "During auto phase",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.switch-est-auto",
+        "ach.switch-ownership-est",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "switch-est-auto (Auto: 2 pts).",
+      "pointsSummary": "Auto: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SWITCH (switch-est-auto)",
+      "plainDescription": "Break off from piece cycling, align on SWITCH, and complete 'switch-est-auto' (Auto: 2 pts). Window: During auto phase.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.11,
+            1.37,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SWITCH (switch-est-auto)",
+          "xyz": [
+            2.78,
+            1.37,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.11,
+            1.37,
+            0.0
+          ],
+          [
+            2.277,
+            1.37,
+            0.0
+          ],
+          [
+            2.445,
+            1.37,
+            0.0
+          ],
+          [
+            2.612,
+            1.37,
+            0.0
+          ],
+          [
+            2.78,
+            1.37,
+            0.0
+          ]
+        ],
+        "climbZ": 0.38,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SWITCH (switch-est-auto)",
+          "3. Lifts to 0.38 m (switch-est-auto)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-switch-est-auto"
+    },
+    {
+      "id": "endgame-scale",
+      "kind": "endgame",
+      "title": "SCALE",
+      "period": "auto+endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "During auto phase; Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-sec-auto",
+        "ach.scale-ownership-sec",
+        "4.2",
+        "Table 4-1",
+        "award.scale-sec-teleop"
+      ],
+      "summary": "SCALE (Auto: 2 pts \u00b7 Endgame: 1 pt).",
+      "pointsSummary": "Auto: 2 pts \u00b7 Endgame: 1 pt",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (SCALE)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'SCALE' (Auto: 2 pts \u00b7 Endgame: 1 pt). Window: During auto phase; Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (SCALE)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (SCALE)",
+          "3. Lifts to 1.62 m (SCALE)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale"
+    },
+    {
+      "id": "endgame-scale-est-auto",
+      "kind": "endgame",
+      "title": "scale-est-auto",
+      "period": "auto",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "During auto phase",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-est-auto",
+        "ach.scale-ownership-est",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "scale-est-auto (Auto: 2 pts).",
+      "pointsSummary": "Auto: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (scale-est-auto)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-auto' (Auto: 2 pts). Window: During auto phase.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (scale-est-auto)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (scale-est-auto)",
+          "3. Lifts to 1.62 m (scale-est-auto)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale-est-auto"
+    },
+    {
+      "id": "endgame-switch-est-teleop",
+      "kind": "endgame",
+      "title": "switch-est-teleop",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "switch",
+      "points": 1,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.switch-est-teleop",
+        "ach.switch-ownership-est",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "switch-est-teleop (Endgame: 1 pt).",
+      "pointsSummary": "Endgame: 1 pt",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SWITCH (switch-est-teleop)",
+      "plainDescription": "Break off from piece cycling, align on SWITCH, and complete 'switch-est-teleop' (Endgame: 1 pt). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.11,
+            1.37,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SWITCH (switch-est-teleop)",
+          "xyz": [
+            2.78,
+            1.37,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.11,
+            1.37,
+            0.0
+          ],
+          [
+            2.277,
+            1.37,
+            0.0
+          ],
+          [
+            2.445,
+            1.37,
+            0.0
+          ],
+          [
+            2.612,
+            1.37,
+            0.0
+          ],
+          [
+            2.78,
+            1.37,
+            0.0
+          ]
+        ],
+        "climbZ": 0.38,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SWITCH (switch-est-teleop)",
+          "3. Lifts to 0.38 m (switch-est-teleop)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-switch-est-teleop"
+    },
+    {
+      "id": "endgame-scale-est-teleop",
+      "kind": "endgame",
+      "title": "scale-est-teleop",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 1,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-est-teleop",
+        "ach.scale-ownership-est",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "scale-est-teleop (Endgame: 1 pt).",
+      "pointsSummary": "Endgame: 1 pt",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (scale-est-teleop)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-teleop' (Endgame: 1 pt). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (scale-est-teleop)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (scale-est-teleop)",
+          "3. Lifts to 1.62 m (scale-est-teleop)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale-est-teleop"
+    },
+    {
+      "id": "endgame-switch-est-boost",
+      "kind": "endgame",
+      "title": "switch-est-boost",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "switch",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.switch-est-boost",
+        "ach.switch-ownership-est-boost",
+        "4.2",
+        "4.3",
+        "Table 4-1",
+        "Table 4-2"
+      ],
+      "summary": "switch-est-boost (Endgame: 2 pts).",
+      "pointsSummary": "Endgame: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SWITCH (switch-est-boost)",
+      "plainDescription": "Break off from piece cycling, align on SWITCH, and complete 'switch-est-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.11,
+            1.37,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SWITCH (switch-est-boost)",
+          "xyz": [
+            2.78,
+            1.37,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.11,
+            1.37,
+            0.0
+          ],
+          [
+            2.277,
+            1.37,
+            0.0
+          ],
+          [
+            2.445,
+            1.37,
+            0.0
+          ],
+          [
+            2.612,
+            1.37,
+            0.0
+          ],
+          [
+            2.78,
+            1.37,
+            0.0
+          ]
+        ],
+        "climbZ": 0.38,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SWITCH (switch-est-boost)",
+          "3. Lifts to 0.38 m (switch-est-boost)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-switch-est-boost"
+    },
+    {
+      "id": "endgame-switch-sec-boost",
+      "kind": "endgame",
+      "title": "switch-sec-boost",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "switch",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.switch-sec-boost",
+        "ach.switch-ownership-sec-boost",
+        "4.2",
+        "4.3",
+        "Table 4-1",
+        "Table 4-2"
+      ],
+      "summary": "switch-sec-boost (Endgame: 2 pts).",
+      "pointsSummary": "Endgame: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SWITCH (switch-sec-boost)",
+      "plainDescription": "Break off from piece cycling, align on SWITCH, and complete 'switch-sec-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.11,
+            1.37,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SWITCH (switch-sec-boost)",
+          "xyz": [
+            2.78,
+            1.37,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.11,
+            1.37,
+            0.0
+          ],
+          [
+            2.277,
+            1.37,
+            0.0
+          ],
+          [
+            2.445,
+            1.37,
+            0.0
+          ],
+          [
+            2.612,
+            1.37,
+            0.0
+          ],
+          [
+            2.78,
+            1.37,
+            0.0
+          ]
+        ],
+        "climbZ": 0.38,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SWITCH (switch-sec-boost)",
+          "3. Lifts to 0.38 m (switch-sec-boost)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-switch-sec-boost"
+    },
+    {
+      "id": "endgame-scale-est-boost",
+      "kind": "endgame",
+      "title": "scale-est-boost",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-est-boost",
+        "ach.scale-ownership-est-boost",
+        "4.2",
+        "4.3",
+        "Table 4-1",
+        "Table 4-2"
+      ],
+      "summary": "scale-est-boost (Endgame: 2 pts).",
+      "pointsSummary": "Endgame: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (scale-est-boost)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-est-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (scale-est-boost)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (scale-est-boost)",
+          "3. Lifts to 1.62 m (scale-est-boost)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale-est-boost"
+    },
+    {
+      "id": "endgame-scale-sec-boost",
+      "kind": "endgame",
+      "title": "scale-sec-boost",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 2,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.scale-sec-boost",
+        "ach.scale-ownership-sec-boost",
+        "4.2",
+        "4.3",
+        "Table 4-1",
+        "Table 4-2"
+      ],
+      "summary": "scale-sec-boost (Endgame: 2 pts).",
+      "pointsSummary": "Endgame: 2 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (scale-sec-boost)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'scale-sec-boost' (Endgame: 2 pts). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (scale-sec-boost)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (scale-sec-boost)",
+          "3. Lifts to 1.62 m (scale-sec-boost)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-scale-sec-boost"
+    },
+    {
+      "id": "endgame-auto-run",
+      "kind": "endgame",
+      "title": "AUTO-RUN",
+      "period": "auto",
+      "pieces": [],
+      "targetKey": "auto-line",
+      "points": 5,
+      "rpContribution": null,
+      "windowNote": "During auto phase",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.auto-run",
+        "ach.auto-run",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "AUTO-RUN (Auto: 5 pts).",
+      "pointsSummary": "Auto: 5 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "AUTO LINE (AUTO-RUN)",
+      "plainDescription": "Break off from piece cycling, align on AUTO LINE, and complete 'AUTO-RUN' (Auto: 5 pts). Window: During auto phase.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.82,
+            0.36,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "AUTO LINE (AUTO-RUN)",
+          "xyz": [
+            5.18,
+            0.46,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.82,
+            0.36,
+            0.0
+          ],
+          [
+            2.805,
+            0.566,
+            0.0
+          ],
+          [
+            2.79,
+            0.772,
+            0.0
+          ],
+          [
+            2.775,
+            0.978,
+            0.0
+          ],
+          [
+            2.76,
+            1.184,
+            0.0
+          ],
+          [
+            2.745,
+            1.389,
+            0.0
+          ],
+          [
+            2.73,
+            1.595,
+            0.0
+          ],
+          [
+            2.715,
+            1.801,
+            0.0
+          ],
+          [
+            2.7,
+            2.007,
+            0.0
+          ],
+          [
+            2.685,
+            2.213,
+            0.0
+          ],
+          [
+            2.885,
+            2.28,
+            0.0
+          ],
+          [
+            3.085,
+            2.346,
+            0.0
+          ],
+          [
+            3.285,
+            2.413,
+            0.0
+          ],
+          [
+            3.485,
+            2.413,
+            0.0
+          ],
+          [
+            3.685,
+            2.413,
+            0.0
+          ],
+          [
+            3.885,
+            2.413,
+            0.0
+          ],
+          [
+            4.085,
+            2.413,
+            0.0
+          ],
+          [
+            4.285,
+            2.413,
+            0.0
+          ],
+          [
+            4.485,
+            2.413,
+            0.0
+          ],
+          [
+            4.685,
+            2.413,
+            0.0
+          ],
+          [
+            4.885,
+            2.413,
+            0.0
+          ],
+          [
+            5.085,
+            2.413,
+            0.0
+          ],
+          [
+            5.096,
+            2.196,
+            0.0
+          ],
+          [
+            5.106,
+            1.979,
+            0.0
+          ],
+          [
+            5.117,
+            1.762,
+            0.0
+          ],
+          [
+            5.127,
+            1.545,
+            0.0
+          ],
+          [
+            5.138,
+            1.328,
+            0.0
+          ],
+          [
+            5.148,
+            1.111,
+            0.0
+          ],
+          [
+            5.159,
+            0.894,
+            0.0
+          ],
+          [
+            5.169,
+            0.677,
+            0.0
+          ],
+          [
+            5.18,
+            0.46,
+            0.0
+          ]
+        ],
+        "climbZ": 0.0,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at AUTO LINE (AUTO-RUN)",
+          "3. Completes AUTO-RUN"
+        ]
+      },
+      "replayRunId": "cp1-endgame-auto-run"
+    },
+    {
+      "id": "endgame-climbing",
+      "kind": "endgame",
+      "title": "CLIMBING",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 30,
+      "rpContribution": "+1 RP via FACE THE BOSS (threshold 3)",
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.climbing",
+        "ach.climbing",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "CLIMBING (Endgame: 30 pts).",
+      "pointsSummary": "Endgame: 30 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (CLIMBING)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'CLIMBING' (Endgame: 30 pts). Window: Final 30.0s window. Contributes toward +1 RP via FACE THE BOSS (threshold 3).",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (CLIMBING)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 1.62,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (CLIMBING)",
+          "3. Lifts to 1.62 m (CLIMBING)"
+        ]
+      },
+      "replayRunId": "cp1-endgame-climbing"
+    },
+    {
+      "id": "endgame-parking",
+      "kind": "endgame",
+      "title": "PARKING",
+      "period": "endgame",
+      "pieces": [],
+      "targetKey": "scale",
+      "points": 5,
+      "rpContribution": null,
+      "windowNote": "Final 30.0s window",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        2.0,
+        8.0
+      ],
+      "ruleCitations": [
+        "award.parking",
+        "ach.parking",
+        "4.2",
+        "Table 4-1"
+      ],
+      "summary": "PARKING (Endgame: 5 pts).",
+      "pointsSummary": "Endgame: 5 pts",
+      "fromLocation": "Field play -> Climb approach",
+      "toLocation": "SCALE (PARKING)",
+      "plainDescription": "Break off from piece cycling, align on SCALE, and complete 'PARKING' (Endgame: 5 pts). Window: Final 30.0s window.",
+      "designQuestion": "How many seconds of piece scoring can we trade for this climb, and how much mass and height budget does the mechanism take?",
+      "roughCut": {
+        "mode": "climb",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.52
+        ],
+        "start": {
+          "label": "Field play",
+          "xyz": [
+            2.04,
+            -0.31,
+            0.0
+          ]
+        },
+        "dock": {
+          "label": "SCALE (PARKING)",
+          "xyz": [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        },
+        "path": [
+          [
+            2.04,
+            -0.31,
+            0.0
+          ],
+          [
+            0.0,
+            -0.17,
+            0.0
+          ]
+        ],
+        "climbZ": 0.0,
+        "steps": [
+          "1. Rough robot leaves field play",
+          "2. Aligns at SCALE (PARKING)",
+          "3. Completes PARKING"
+        ]
+      },
+      "replayRunId": "cp1-endgame-parking"
+    },
+    {
+      "id": "feed-field-alliance-station-midfield-staging",
+      "kind": "feed_route",
+      "title": "Robot banking: Midfield Staging <-> ALLIANCE STATION",
+      "period": "teleop",
+      "pieces": [
+        "power-cube"
+      ],
+      "targetKey": "alliance-station",
+      "points": 0,
+      "pointsSummary": "0 direct pts (banks supply)",
+      "rpContribution": null,
+      "windowNote": "Deliver POWER CUBE through EXCHANGE lower opening",
+      "supplyCap": 60,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        4.8,
+        8.8
+      ],
+      "fromLocation": "Midfield Staging",
+      "toLocation": "ALLIANCE STATION",
+      "ruleCitations": [
+        "route.exchange-in",
+        "3.6",
+        "G21"
+      ],
+      "summary": "Transfer POWER CUBE from FIELD to ALLIANCE STATION (Deliver POWER CUBE through EXCHANGE lower opening).",
+      "plainDescription": "Closed-loop open-floor circuit: collect POWER CUBE at Midfield Staging, drive unobstructed to ALLIANCE STATION, deliver, and return to Midfield Staging (16.5 m round trip).",
+      "designQuestion": "On this unobstructed 16.5 m Midfield Staging <-> ALLIANCE STATION loop, where do intake cadence, onboard capacity, and scoring speed hit diminishing returns?",
+      "isCircuit": true,
+      "circuitDistanceM": 16.5,
+      "roughCut": {
+        "mode": "piece-cycle",
+        "isCircuit": true,
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.72
+        ],
+        "piece": {
+          "term": "POWER CUBE",
+          "shape": "CUBE",
+          "radiusM": 0.14
+        },
+        "pickup": {
+          "label": "Midfield Staging",
+          "xyz": [
+            0.0,
+            0.0,
+            0.14
+          ]
+        },
+        "path": [
+          [
+            2.09,
+            0.0,
+            0.0
+          ],
+          [
+            2.156,
+            -0.199,
+            0.0
+          ],
+          [
+            2.222,
+            -0.398,
+            0.0
+          ],
+          [
+            2.289,
+            -0.597,
+            0.0
+          ],
+          [
+            2.355,
+            -0.796,
+            0.0
+          ],
+          [
+            2.421,
+            -0.995,
+            0.0
+          ],
+          [
+            2.487,
+            -1.193,
+            0.0
+          ],
+          [
+            2.554,
+            -1.392,
+            0.0
+          ],
+          [
+            2.62,
+            -1.591,
+            0.0
+          ],
+          [
+            2.686,
+            -1.79,
+            0.0
+          ],
+          [
+            2.752,
+            -1.989,
+            0.0
+          ],
+          [
+            2.819,
+            -2.188,
+            0.0
+          ],
+          [
+            2.885,
+            -2.387,
+            0.0
+          ],
+          [
+            3.085,
+            -2.387,
+            0.0
+          ],
+          [
+            3.285,
+            -2.387,
+            0.0
+          ],
+          [
+            3.485,
+            -2.387,
+            0.0
+          ],
+          [
+            3.685,
+            -2.387,
+            0.0
+          ],
+          [
+            3.885,
+            -2.387,
+            0.0
+          ],
+          [
+            4.085,
+            -2.387,
+            0.0
+          ],
+          [
+            4.285,
+            -2.387,
+            0.0
+          ],
+          [
+            4.485,
+            -2.387,
+            0.0
+          ],
+          [
+            4.685,
+            -2.387,
+            0.0
+          ],
+          [
+            4.885,
+            -2.387,
+            0.0
+          ],
+          [
+            5.085,
+            -2.387,
+            0.0
+          ],
+          [
+            5.238,
+            -2.247,
+            0.0
+          ],
+          [
+            5.39,
+            -2.106,
+            0.0
+          ],
+          [
+            5.543,
+            -1.966,
+            0.0
+          ],
+          [
+            5.696,
+            -1.825,
+            0.0
+          ],
+          [
+            5.848,
+            -1.685,
+            0.0
+          ],
+          [
+            6.001,
+            -1.545,
+            0.0
+          ],
+          [
+            6.154,
+            -1.404,
+            0.0
+          ],
+          [
+            6.306,
+            -1.264,
+            0.0
+          ],
+          [
+            6.459,
+            -1.123,
+            0.0
+          ],
+          [
+            6.611,
+            -0.983,
+            0.0
+          ],
+          [
+            6.764,
+            -0.842,
+            0.0
+          ],
+          [
+            6.917,
+            -0.702,
+            0.0
+          ],
+          [
+            7.069,
+            -0.562,
+            0.0
+          ],
+          [
+            7.222,
+            -0.421,
+            0.0
+          ],
+          [
+            7.375,
+            -0.281,
+            0.0
+          ],
+          [
+            7.527,
+            -0.14,
+            0.0
+          ],
+          [
+            7.68,
+            0.0,
+            0.0
+          ]
+        ],
+        "returnPath": [
+          [
+            7.68,
+            0.0,
+            0.0
+          ],
+          [
+            7.527,
+            0.139,
+            0.0
+          ],
+          [
+            7.373,
+            0.279,
+            0.0
+          ],
+          [
+            7.22,
+            0.418,
+            0.0
+          ],
+          [
+            7.066,
+            0.558,
+            0.0
+          ],
+          [
+            6.913,
+            0.697,
+            0.0
+          ],
+          [
+            6.759,
+            0.837,
+            0.0
+          ],
+          [
+            6.606,
+            0.976,
+            0.0
+          ],
+          [
+            6.452,
+            1.116,
+            0.0
+          ],
+          [
+            6.299,
+            1.255,
+            0.0
+          ],
+          [
+            6.145,
+            1.395,
+            0.0
+          ],
+          [
+            5.992,
+            1.534,
+            0.0
+          ],
+          [
+            5.838,
+            1.674,
+            0.0
+          ],
+          [
+            5.685,
+            1.813,
+            0.0
+          ],
+          [
+            5.525,
+            1.933,
+            0.0
+          ],
+          [
+            5.365,
+            2.053,
+            0.0
+          ],
+          [
+            5.205,
+            2.173,
+            0.0
+          ],
+          [
+            5.045,
+            2.293,
+            0.0
+          ],
+          [
+            4.885,
+            2.413,
+            0.0
+          ],
+          [
+            4.685,
+            2.413,
+            0.0
+          ],
+          [
+            4.485,
+            2.413,
+            0.0
+          ],
+          [
+            4.285,
+            2.413,
+            0.0
+          ],
+          [
+            4.085,
+            2.413,
+            0.0
+          ],
+          [
+            3.885,
+            2.413,
+            0.0
+          ],
+          [
+            3.685,
+            2.413,
+            0.0
+          ],
+          [
+            3.485,
+            2.413,
+            0.0
+          ],
+          [
+            3.285,
+            2.413,
+            0.0
+          ],
+          [
+            3.085,
+            2.413,
+            0.0
+          ],
+          [
+            2.885,
+            2.413,
+            0.0
+          ],
+          [
+            2.805,
+            2.213,
+            0.0
+          ],
+          [
+            2.725,
+            2.013,
+            0.0
+          ],
+          [
+            2.645,
+            1.813,
+            0.0
+          ],
+          [
+            2.565,
+            1.613,
+            0.0
+          ],
+          [
+            2.485,
+            1.413,
+            0.0
+          ],
+          [
+            2.405,
+            1.213,
+            0.0
+          ],
+          [
+            2.325,
+            1.013,
+            0.0
+          ],
+          [
+            2.245,
+            0.813,
+            0.0
+          ],
+          [
+            2.165,
+            0.613,
+            0.0
+          ],
+          [
+            2.085,
+            0.413,
+            0.0
+          ],
+          [
+            2.088,
+            0.207,
+            0.0
+          ],
+          [
+            2.09,
+            0.0,
+            0.0
+          ]
+        ],
+        "goal": {
+          "label": "ALLIANCE STATION",
+          "xyz": [
+            9.75,
+            0.0,
+            1.52
+          ],
+          "arcZ": 2.0
+        },
+        "steps": [
+          "1. Acquire POWER CUBE at Midfield Staging",
+          "2. Drive to ALLIANCE STATION",
+          "3. Deliver into ALLIANCE STATION",
+          "4. Return to Midfield Staging (closed loop)"
+        ]
+      },
+      "replayRunId": "cp1-feed-field-alliance-station-midfield-staging"
+    },
+    {
+      "id": "traverse-exchange-tunnel",
+      "kind": "traversal",
+      "title": "Route regime: EXCHANGE tunnel",
+      "period": "match",
+      "pieces": [],
+      "targetKey": "exchange-tunnel",
+      "points": 0,
+      "pointsSummary": "Route / envelope choice",
+      "rpContribution": null,
+      "windowNote": "Obstacle / ramp crossing",
+      "supplyCap": null,
+      "clearanceHeightM": null,
+      "estCycleRangeS": [
+        0.8,
+        2.2
+      ],
+      "fromLocation": "Alliance Zone <-> Midfield",
+      "toLocation": "EXCHANGE tunnel",
+      "ruleCitations": [
+        "zone.exchange-tunnel",
+        "3.6",
+        "S06"
+      ],
+      "summary": "Field traversal regime 'EXCHANGE tunnel'.",
+      "plainDescription": "Cross EXCHANGE tunnel between field zones without an overhead height cap (full 1.40 m (55.0 in) robot height allowed).",
+      "designQuestion": "Does the cycle-time shortcut of a low-ceiling corridor beat the larger storage volume of a full-height ramp-crossing robot?",
+      "roughCut": {
+        "mode": "traversal",
+        "botBoxM": [
+          0.74,
+          0.74,
+          0.72
+        ],
+        "start": {
+          "label": "Alliance side",
+          "xyz": [
+            7.76,
+            -0.92,
+            0.0
+          ]
+        },
+        "crossing": {
+          "label": "EXCHANGE tunnel",
+          "xyz": [
+            8.39,
+            -0.92,
+            1.98
+          ],
+          "ceilingZ": null
+        },
+        "end": {
+          "label": "Midfield side",
+          "xyz": [
+            6.39,
+            -0.92,
+            0.0
+          ]
+        },
+        "steps": [
+          "1. Approach route from Alliance side",
+          "2. Drive over barrier (0.72 m full-height box)",
+          "3. Reach midfield pickup area"
+        ]
+      },
+      "replayRunId": "cp1-traverse-exchange-tunnel"
+    }
+  ]
+}

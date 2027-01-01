@@ -1,0 +1,205 @@
+{
+  "schema": "agent-frc/concept-replay-manifest@1",
+  "seasonLabel": "Season 2018",
+  "fieldCadSha256": "422bb5500094618b2b70a0e877b8918a8ef3434ffea78df57551064e0214db33",
+  "runs": [
+    {
+      "id": "cp1-endgame-levitate",
+      "title": "LEVITATE",
+      "mode": "sketch",
+      "trace": "cp1-endgame-levitate.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-score-vault-portal",
+      "title": "VAULT (PORTAL <-> VAULT)",
+      "mode": "sketch",
+      "trace": "cp1-score-vault-portal.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-score-vault-alliance-station",
+      "title": "VAULT (ALLIANCE STATION <-> VAULT)",
+      "mode": "sketch",
+      "trace": "cp1-score-vault-alliance-station.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-alliance-s-switch",
+      "title": "ALLIANCE\u2019S SWITCH",
+      "mode": "sketch",
+      "trace": "cp1-endgame-alliance-s-switch.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-est-auto",
+      "title": "switch-est-auto",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-est-auto.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale",
+      "title": "SCALE",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-est-auto",
+      "title": "scale-est-auto",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-est-auto.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-est-teleop",
+      "title": "switch-est-teleop",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-est-teleop.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-est-teleop",
+      "title": "scale-est-teleop",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-est-teleop.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-est-boost",
+      "title": "switch-est-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-est-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-sec-boost",
+      "title": "switch-sec-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-sec-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-est-boost",
+      "title": "scale-est-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-est-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-sec-boost",
+      "title": "scale-sec-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-sec-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-auto-run",
+      "title": "AUTO-RUN",
+      "mode": "sketch",
+      "trace": "cp1-endgame-auto-run.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-climbing",
+      "title": "CLIMBING",
+      "mode": "sketch",
+      "trace": "cp1-endgame-climbing.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-parking",
+      "title": "PARKING",
+      "mode": "sketch",
+      "trace": "cp1-endgame-parking.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-feed-field-alliance-station-midfield-staging",
+      "title": "Robot banking: Midfield Staging <-> ALLIANCE STATION",
+      "mode": "sketch",
+      "trace": "cp1-feed-field-alliance-station-midfield-staging.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-traverse-exchange-tunnel",
+      "title": "Route regime: EXCHANGE tunnel",
+      "mode": "sketch",
+      "trace": "cp1-traverse-exchange-tunnel.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    }
+  ]
+}

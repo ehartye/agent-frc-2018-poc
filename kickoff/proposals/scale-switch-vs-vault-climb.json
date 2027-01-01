@@ -1,0 +1,60 @@
+{
+  "schema": "agent-frc/kickoff-proposal@1",
+  "id": "scale-switch-vs-vault-climb",
+  "title": "Whiteboard: Switch/Scale ownership + Vault Power Ups vs Exchange/Vault focus",
+  "authors": [
+    "2018 Design Pod"
+  ],
+  "basis": "Generic 150 s FIRST POWER UP whiteboard box score using native 2018 rules (60 shared POWER CUBEs, 1 cube per robot per trip, 15 s Auto / 135 s Teleop). Compares an alliance prioritizing Switch + Scale ownership plus Vault LEVITATE and 2 climbs + 1 park (BLUE) against a Switch + Vault-first alliance with 1 climb + 2 parks (RED).",
+  "feasibilityAssumptions": {
+    "freeSpeedMps": 4.2,
+    "efficiencyFactor": 0.72,
+    "defaultRoundTripM": 9.0,
+    "defaultHandlingS": 2.0,
+    "piecesPerTrip": 1,
+    "recycledStock": false
+  },
+  "matchLog": {
+    "level": "QUALIFICATION",
+    "events": [],
+    "alliances": [
+      {
+        "alliance": "BLUE",
+        "happened": [
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 1, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 2, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 3, "count": 1 },
+          { "achievement": "ach.switch-ownership-sec", "period": "period.auto", "robot": null, "count": 10 },
+          { "achievement": "ach.scale-ownership-sec", "period": "period.auto", "robot": null, "count": 5 },
+          { "achievement": "ach.switch-ownership-sec", "period": "period.teleop", "robot": null, "count": 95 },
+          { "achievement": "ach.scale-ownership-sec", "period": "period.teleop", "robot": null, "count": 105 },
+          { "achievement": "ach.vault-force-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.vault-boost-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.vault-levitate-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.levitate", "period": "period.teleop", "robot": null, "count": 1 },
+          { "achievement": "ach.climbing", "period": "period.teleop", "robot": 1, "count": 1 },
+          { "achievement": "ach.climbing", "period": "period.teleop", "robot": 2, "count": 1 },
+          { "achievement": "ach.parking", "period": "period.teleop", "robot": 3, "count": 1 }
+        ]
+      },
+      {
+        "alliance": "RED",
+        "happened": [
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 1, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 2, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 3, "count": 1 },
+          { "achievement": "ach.switch-ownership-sec", "period": "period.auto", "robot": null, "count": 5 },
+          { "achievement": "ach.switch-ownership-sec", "period": "period.teleop", "robot": null, "count": 40 },
+          { "achievement": "ach.scale-ownership-sec", "period": "period.teleop", "robot": null, "count": 25 },
+          { "achievement": "ach.vault-force-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.vault-boost-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.vault-levitate-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.levitate", "period": "period.teleop", "robot": null, "count": 1 },
+          { "achievement": "ach.climbing", "period": "period.teleop", "robot": 1, "count": 1 },
+          { "achievement": "ach.parking", "period": "period.teleop", "robot": 2, "count": 1 },
+          { "achievement": "ach.parking", "period": "period.teleop", "robot": 3, "count": 1 }
+        ]
+      }
+    ]
+  }
+}
