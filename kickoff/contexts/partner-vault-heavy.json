@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partner-vault-heavy",
+  "name": "Vault-Heavy Partners (No Partner Climbs)",
+  "basis": "Both B2 and B3 focus on Exchange/Vault Power Ups and Switch with no climbing hardware, stressing B1's climb vs cycle value.",
+  "slots": {
+    "B2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "switch-vault-banker"
+    },
+    "B3": {
+      "bot": "../bots/vault-specialist.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "vault-specialist"
+    },
+    "R1": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-switch-cycler"
+    },
+    "R2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "switch-vault-banker"
+    },
+    "R3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-rung-climber"
+    }
+  }
+}

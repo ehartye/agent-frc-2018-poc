@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partner-weak",
+  "name": "Weak / Rookie Partners (Park + Denier)",
+  "basis": "B2 is a low-CG Switch+Vault rookie parker; B3 is a rookie zone denier. Tests B1's solo carry value for Scale + Rung climb.",
+  "slots": {
+    "B2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "rookie",
+      "archetypeId": "switch-vault-banker"
+    },
+    "B3": {
+      "bot": "../bots/vault-specialist.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "rookie",
+      "archetypeId": "vault-specialist"
+    },
+    "R1": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-switch-cycler"
+    },
+    "R2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "switch-vault-banker"
+    },
+    "R3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-rung-climber"
+    }
+  }
+}

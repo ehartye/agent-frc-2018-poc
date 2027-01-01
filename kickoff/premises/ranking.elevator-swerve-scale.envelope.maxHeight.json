@@ -1,0 +1,28 @@
+{
+  "id": "ranking.elevator-swerve-scale.envelope.maxHeight",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope max height 96.5 in (2451.1 mm), labelled assumed: 2.451 m extended height; no in-play height limit beyond starting configuration.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      2451.1
+    ]
+  },
+  "observes": "envelope.maxHeightMm",
+  "betterDirection": "lower",
+  "base": 2451.1,
+  "authored": {
+    "value": 96.5,
+    "unit": "in"
+  }
+}

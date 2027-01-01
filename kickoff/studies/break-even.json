@@ -1,0 +1,208 @@
+{
+  "schema": "agent-frc/concept-study@2",
+  "side": "blue",
+  "mode": "kinematic",
+  "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+  "seconds": 150,
+  "id": "break-even",
+  "basis": "One-at-a-time break-even sweeps across Scale lift rate, drive top speed, intake/release cadence, and climb time (regional base, seeds 1-2, Tier-1 kinematic).",
+  "seeds": [
+    1,
+    2
+  ],
+  "roles": [
+    {
+      "id": "elevator-swerve-scale",
+      "basis": "Linear-elevator swerve Scale + Switch cycler with 2.13 m Rung climb.",
+      "concept": {
+        "file": "../concepts/elevator-swerve-scale.json",
+        "sha256": "c2d600773151f5ccf9c4b597e3f51d41425103a10f8ea60c05edcb71a08d3bee"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-climb.json",
+        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+      }
+    },
+    {
+      "id": "elevator-tank-scale",
+      "basis": "Differential (tank) drivetrain baseline matching linear-elevator Scale reach and Rung climb.",
+      "concept": {
+        "file": "../concepts/elevator-tank-scale.json",
+        "sha256": "0723ac9827ff83bdc069d83b70bbffc366cf91d9bb4f5370edf8b0bf36de7ea1"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-climb.json",
+        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+      }
+    },
+    {
+      "id": "dualfaces-passthrough-cycler",
+      "basis": "Dual-face (front/back) pass-through elevator swerve cycler with 2.13 m Rung climb.",
+      "concept": {
+        "file": "../concepts/dualfaces-passthrough-cycler.json",
+        "sha256": "c35432d46bf0a2543b4ae57b628e6d067d75ffb02c4a5fe0248429ac13ca091d"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-climb.json",
+        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+      }
+    },
+    {
+      "id": "compact-switch-vault",
+      "basis": "Low-CG fast Switch + Exchange/Vault banker with Platform park endgame.",
+      "concept": {
+        "file": "../concepts/compact-switch-vault.json",
+        "sha256": "64c85d3fa87a3bb1f00ef7293630a5ac1c6817886883ed0459ac2327f56ef124"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-park.json",
+        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+      }
+    },
+    {
+      "id": "pivot-arm-contester",
+      "basis": "Dual-face pivoting-arm Scale + Switch contester with extended standoff reach and Rung climb.",
+      "concept": {
+        "file": "../concepts/pivot-arm-contester.json",
+        "sha256": "664b6a55fee8b2ecf13a972968d386de352cfeb31c065c625e5590fbc41fdea6"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-climb.json",
+        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+      }
+    },
+    {
+      "id": "sprinter-no-climb",
+      "basis": "Max-throughput lightweight swerve Scale/Switch/Vault sprinter omitting climb hardware.",
+      "concept": {
+        "file": "../concepts/sprinter-no-climb.json",
+        "sha256": "4d000f82ee6d74a5c354e9d38b03d5f9d2793a12fb1047e42d88d4c5e724a90b"
+      },
+      "behavior": {
+        "file": "../behaviors/cycler-park.json",
+        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "id": "emergent-champion-mirror",
+      "scenario": "../scenario.json",
+      "slot": "B1",
+      "ecosystem": {
+        "file": "../ecosystems/emergent-champion-mirror.json",
+        "sha256": "2ec15e495d515eb884aa5e4e264a51257348caa0c42e1596f6e0240e97d8e97d"
+      },
+      "basis": "Sweeps anchored inside the CP3a emergent champion mirror."
+    }
+  ],
+  "conceptSweeps": {
+    "defaults": false,
+    "axes": {
+      "elevator-swerve-scale": [
+        {
+          "pointer": "/outputs/0/place/liftRate/value",
+          "values": [
+            1.0,
+            1.4,
+            1.8,
+            2.3
+          ]
+        },
+        {
+          "pointer": "/drive/topSpeed/value",
+          "values": [
+            11.0,
+            12.8,
+            14.1,
+            15.5
+          ]
+        },
+        {
+          "pointer": "/endgame/climbTime/value",
+          "values": [
+            2.0,
+            3.2,
+            5.0,
+            7.2
+          ]
+        }
+      ],
+      "elevator-tank-scale": [
+        {
+          "pointer": "/drive/topSpeed/value",
+          "values": [
+            11.0,
+            12.5,
+            13.5,
+            15.5
+          ]
+        },
+        {
+          "pointer": "/outputs/0/place/liftRate/value",
+          "values": [
+            1.0,
+            1.4,
+            1.8,
+            2.3
+          ]
+        }
+      ],
+      "dualfaces-passthrough-cycler": [
+        {
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "values": [
+            0.25,
+            0.35,
+            0.55,
+            0.8
+          ]
+        },
+        {
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "values": [
+            0.35,
+            0.48,
+            0.8,
+            1.2
+          ]
+        }
+      ],
+      "compact-switch-vault": [
+        {
+          "pointer": "/drive/topSpeed/value",
+          "values": [
+            12.0,
+            14.0,
+            15.1,
+            16.5
+          ]
+        }
+      ],
+      "pivot-arm-contester": [
+        {
+          "pointer": "/outputs/0/place/liftRate/value",
+          "values": [
+            1.0,
+            1.4,
+            1.65,
+            2.2
+          ]
+        }
+      ],
+      "sprinter-no-climb": [
+        {
+          "pointer": "/drive/topSpeed/value",
+          "values": [
+            12.5,
+            14.2,
+            15.6,
+            16.8
+          ]
+        }
+      ]
+    }
+  },
+  "referenceCandidate": "elevator-tank-scale",
+  "strictQc": false
+}

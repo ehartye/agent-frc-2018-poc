@@ -1,0 +1,29 @@
+{
+  "id": "ranking.elevator-swerve-scale.massKg",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "mass",
+  "basis": "Mass range 97–113.5 lb (43.998–51.483 kg), labelled assumed, from the concept document: 44.0-51.5 kg target within 120 lb (54.43 kg) limit; pre-2018 range 110-115 lb. The drive and rate assumptions of elevator-swerve-scale were made for a robot at most 51.483 kg.",
+  "unit": "kg",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      51.483
+    ]
+  },
+  "observes": "mass.rangeKg",
+  "betterDirection": "lower",
+  "base": 51.483,
+  "authored": {
+    "min": 97,
+    "max": 113.5,
+    "unit": "lb"
+  }
+}

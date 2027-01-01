@@ -1,0 +1,25 @@
+{
+  "schema": "agent-frc/project-phases@1",
+  "title": "2018 FIRST POWER UP Robot Project",
+  "subtitle": "Conceptual Design (CP1-CP4) — Elevator Swerve Scale Selected",
+  "standalone": true,
+  "contracts": {
+    "conceptHandoff": true,
+    "preliminaryHandoff": false,
+    "openReturns": 0
+  },
+  "phases": [
+    {
+      "id": "concept",
+      "label": "Concept",
+      "title": "Conceptual Design",
+      "href": "concept/index.html",
+      "present": true,
+      "version": "CP4",
+      "status": "approved",
+      "statusLabel": "SELECTED",
+      "syncState": "Synced",
+      "summary": "Selected concept: elevator-swerve-scale."
+    }
+  ]
+}

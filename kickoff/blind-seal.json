@@ -1,0 +1,24 @@
+{
+  "schema": "agent-frc/kickoff-blind-seal@1",
+  "season": 2018,
+  "compendiumCutoffBefore": 2018,
+  "cutoffMode": "exclusive-before",
+  "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+  "pluginVersion": "0.235.0",
+  "sealedAtUtc": "2027-01-01T23:42:30.924Z",
+  "isolation": {
+    "verified": false,
+    "reason": "no-transcript-supplied"
+  },
+  "files": {
+    "concept-selection.json": "7abc9ccbf7870e69ea2bc3aab4b7e1d6e03a845123e2e9aeceea5b05c0b91070",
+    "morphological-coverage.json": "86625506f2869635b6de142c1b43832441f9fba02d86c6af498f24dc36c8f16e",
+    "concepts/compact-switch-vault.json": "64c85d3fa87a3bb1f00ef7293630a5ac1c6817886883ed0459ac2327f56ef124",
+    "concepts/dualfaces-passthrough-cycler.json": "c35432d46bf0a2543b4ae57b628e6d067d75ffb02c4a5fe0248429ac13ca091d",
+    "concepts/elevator-swerve-scale.json": "c2d600773151f5ccf9c4b597e3f51d41425103a10f8ea60c05edcb71a08d3bee",
+    "concepts/elevator-tank-scale.json": "0723ac9827ff83bdc069d83b70bbffc366cf91d9bb4f5370edf8b0bf36de7ea1",
+    "concepts/pivot-arm-contester.json": "664b6a55fee8b2ecf13a972968d386de352cfeb31c065c625e5590fbc41fdea6",
+    "concepts/sprinter-no-climb.json": "4d000f82ee6d74a5c354e9d38b03d5f9d2793a12fb1047e42d88d4c5e724a90b",
+    "handoffs/elevator-swerve-scale.concept-handoff.json": "c59377e1e181894b11fd9fb31d1c4d98a059d6695e4ae3df9eac7aa5fcea08ed"
+  }
+}

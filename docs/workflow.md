@@ -2,6 +2,10 @@
 
 | Stage | Project output | Supporting evidence |
 | --- | --- | --- |
-| Project setup | [README](../README.md), `project-layout.json`, `AGENTS.md` | `scan.mjs`, `site-check.mjs` |
-| Kickoff & Season Meta | Pending (`kickoff/game-selection.json`, `kickoff/proposals/`, `kickoff/seeded-cast/`) | Pending |
-| Conceptual Design (`CP1`–`CP4`) | Pending (`kickoff/motions-catalog.json`, `kickoff/motion-scope.json`, `docs/concept/`) | Pending |
+| Project setup | [README](../README.md), `project-layout.json`, `AGENTS.md` | `scripts/ci/scan.mjs`, `scripts/ci/site-check.mjs` |
+| Kickoff & CP1 | [`kickoff/game-selection.json`](../kickoff/game-selection.json), [`kickoff/motions-catalog.json`](../kickoff/motions-catalog.json), [`kickoff/motion-scope.json`](../kickoff/motion-scope.json), [`kickoff/proposals/`](../kickoff/proposals/) | `kickoff/evidence/proposal-checks.json`, `18` `cp1-*` sketch traces in `docs/concept/replays/` |
+| CP2 Capability & Archetypes | [`kickoff/motion-narratives.json`](../kickoff/motion-narratives.json), [`kickoff/archetype-approval.json`](../kickoff/archetype-approval.json), [`kickoff/sweeps/`](../kickoff/sweeps/) | `3` `cp2-combo-*` `physics3d` replays in `docs/concept/replays/` |
+| CP3a Alliance Meta & Role | [`kickoff/meta-matrix.json`](../kickoff/meta-matrix.json), [`kickoff/meta-matrix.md`](../kickoff/meta-matrix.md), [`kickoff/strategy.md`](../kickoff/strategy.md), [`kickoff/role-selection.json`](../kickoff/role-selection.json) | `135` Tier-1 `kinematic` matches, `3` `cp3a-*` `physics3d` replays, `3` exported ecosystems in `kickoff/ecosystems/` |
+| CP3b Candidate Pool | [`kickoff/concepts/`](../kickoff/concepts/) (`6` candidates), [`kickoff/conops.md`](../kickoff/conops.md), [`kickoff/morphological-coverage.json`](../kickoff/morphological-coverage.json), [`kickoff/candidate-pool.json`](../kickoff/candidate-pool.json) | `6/6` `concept-check` receipts in `kickoff/checks/`, `--before 2018` historical check |
+| CP4 Solo, Tournament & Selection | [`kickoff/solo-evaluation.md`](../kickoff/solo-evaluation.md), [`kickoff/conceptual-design.md`](../kickoff/conceptual-design.md), [`kickoff/concept-selection.json`](../kickoff/concept-selection.json), [`kickoff/premises/`](../kickoff/premises/), [`kickoff/handoffs/elevator-swerve-scale.concept-handoff.json`](../kickoff/handoffs/elevator-swerve-scale.concept-handoff.json), [`kickoff/blind-seal.json`](../kickoff/blind-seal.json) | Interactive [showcase](concept/index.html), [hub](index.html), `5` study HTML pages (`docs/concept/studies/`), `29` packed replays (`docs/concept/replays/`) |
+| Preliminary Design | *Not Started* (cleanly stopped at `concept-handoff@1` boundary) | Consume `kickoff/handoffs/elevator-swerve-scale.concept-handoff.json` |

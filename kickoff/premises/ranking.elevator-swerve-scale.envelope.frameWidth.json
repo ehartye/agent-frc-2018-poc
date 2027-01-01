@@ -1,0 +1,28 @@
+{
+  "id": "ranking.elevator-swerve-scale.envelope.frameWidth",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope frame width 28 in (711.2 mm), labelled assumed: 0.7112 m width leaving symmetric bumper clearance and elevator packaging.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      711.2
+    ]
+  },
+  "observes": "envelope.frameWidthMm",
+  "betterDirection": "lower",
+  "base": 711.2,
+  "authored": {
+    "value": 28,
+    "unit": "in"
+  }
+}
