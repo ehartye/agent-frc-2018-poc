@@ -1,0 +1,51 @@
+{
+  "schema": "agent-frc/kickoff-proposal@1",
+  "id": "vault-and-climb",
+  "title": "Whiteboard: Vault cubes, AUTO-RUN, and endgame climbs (conservation baseline)",
+  "authors": [
+    "2018 Design Pod"
+  ],
+  "basis": "Clean discrete-cycle conservation check covering only counted Power Cube placements (9 cubes per alliance into Vault FORCE/BOOST/LEVITATE), AUTO-RUN crossings, LEVITATE free climb, and robot climbs/parks — omitting passive per-second ownership lines that the proposal checker otherwise multiplies as robot cycles.",
+  "feasibilityAssumptions": {
+    "freeSpeedMps": 4.2,
+    "efficiencyFactor": 0.72,
+    "defaultRoundTripM": 9.0,
+    "defaultHandlingS": 2.0,
+    "piecesPerTrip": 1,
+    "recycledStock": false
+  },
+  "matchLog": {
+    "level": "QUALIFICATION",
+    "events": [],
+    "alliances": [
+      {
+        "alliance": "BLUE",
+        "happened": [
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 1, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 2, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 3, "count": 1 },
+          { "achievement": "ach.vault-force-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.vault-boost-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.vault-levitate-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.levitate", "period": "period.teleop", "robot": null, "count": 1 },
+          { "achievement": "ach.climbing", "period": "period.teleop", "robot": 1, "count": 1 },
+          { "achievement": "ach.climbing", "period": "period.teleop", "robot": 2, "count": 1 },
+          { "achievement": "ach.parking", "period": "period.teleop", "robot": 3, "count": 1 }
+        ]
+      },
+      {
+        "alliance": "RED",
+        "happened": [
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 1, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 2, "count": 1 },
+          { "achievement": "ach.auto-run", "period": "period.auto", "robot": 3, "count": 1 },
+          { "achievement": "ach.vault-levitate-cube", "period": "period.teleop", "robot": null, "count": 3 },
+          { "achievement": "ach.levitate", "period": "period.teleop", "robot": null, "count": 1 },
+          { "achievement": "ach.climbing", "period": "period.teleop", "robot": 1, "count": 1 },
+          { "achievement": "ach.parking", "period": "period.teleop", "robot": 2, "count": 1 },
+          { "achievement": "ach.parking", "period": "period.teleop", "robot": 3, "count": 1 }
+        ]
+      }
+    ]
+  }
+}

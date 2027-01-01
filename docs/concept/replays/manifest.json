@@ -1,0 +1,2638 @@
+{
+  "schema": "agent-frc/concept-replay-manifest@1",
+  "seasonLabel": "ranking",
+  "runs": [
+    {
+      "id": "cp1-endgame-levitate",
+      "title": "LEVITATE",
+      "mode": "sketch",
+      "trace": "cp1-endgame-levitate.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-score-vault-portal",
+      "title": "VAULT (PORTAL <-> VAULT)",
+      "mode": "sketch",
+      "trace": "cp1-score-vault-portal.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-score-vault-alliance-station",
+      "title": "VAULT (ALLIANCE STATION <-> VAULT)",
+      "mode": "sketch",
+      "trace": "cp1-score-vault-alliance-station.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale",
+      "title": "SCALE",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-est-auto",
+      "title": "scale-est-auto",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-est-auto.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-alliance-s-switch",
+      "title": "ALLIANCE\u2019S SWITCH",
+      "mode": "sketch",
+      "trace": "cp1-endgame-alliance-s-switch.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-est-auto",
+      "title": "switch-est-auto",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-est-auto.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-est-teleop",
+      "title": "scale-est-teleop",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-est-teleop.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-est-teleop",
+      "title": "switch-est-teleop",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-est-teleop.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-est-boost",
+      "title": "scale-est-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-est-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-scale-sec-boost",
+      "title": "scale-sec-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-scale-sec-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-est-boost",
+      "title": "switch-est-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-est-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-switch-sec-boost",
+      "title": "switch-sec-boost",
+      "mode": "sketch",
+      "trace": "cp1-endgame-switch-sec-boost.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-auto-run",
+      "title": "AUTO-RUN",
+      "mode": "sketch",
+      "trace": "cp1-endgame-auto-run.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-climbing",
+      "title": "CLIMBING",
+      "mode": "sketch",
+      "trace": "cp1-endgame-climbing.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-endgame-parking",
+      "title": "PARKING",
+      "mode": "sketch",
+      "trace": "cp1-endgame-parking.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-feed-field-alliance-station-midfield-staging",
+      "title": "Robot banking: Midfield Staging <-> ALLIANCE STATION",
+      "mode": "sketch",
+      "trace": "cp1-feed-field-alliance-station-midfield-staging.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp1-traverse-exchange-tunnel",
+      "title": "Route regime: EXCHANGE tunnel",
+      "mode": "sketch",
+      "trace": "cp1-traverse-exchange-tunnel.trace.json.gz",
+      "solo": true,
+      "score": {
+        "blue": null,
+        "red": null
+      }
+    },
+    {
+      "id": "cp2-combo-balanced",
+      "title": "CP2 Combo: Balanced Scale + Switch + Vault",
+      "mode": "physics3d",
+      "trace": "cp2-combo-balanced.trace.json.gz",
+      "native": "cp2-combo-balanced.native.json",
+      "score": {
+        "blue": 328.0,
+        "red": 359.0
+      },
+      "candidates": [
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B1",
+            "R1"
+          ]
+        },
+        {
+          "id": "switch-vault-banker",
+          "name": "Fast Switch + Vault Banker",
+          "slots": [
+            "B2",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Whole-match 3D physics baseline combining Scale ownership, Switch tipping, Exchange/Vault banking, and Rung climbs.",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 15,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 13,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 90.3
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 3,
+          "points": 0.0,
+          "firstTimeS": 29.2
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 34.7
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 4,
+          "points": 0.0,
+          "firstTimeS": 16.3
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 43.12,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 2.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 139.9,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 140.0,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "cp2-combo-scale-focus",
+      "title": "CP2 Combo: Scale-Focused Schedule",
+      "mode": "physics3d",
+      "trace": "cp2-combo-scale-focus.trace.json.gz",
+      "native": "cp2-combo-scale-focus.native.json",
+      "score": {
+        "blue": 328.0,
+        "red": 359.0
+      },
+      "candidates": [
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B1",
+            "R1"
+          ]
+        },
+        {
+          "id": "switch-vault-banker",
+          "name": "Fast Switch + Vault Banker",
+          "slots": [
+            "B2",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Whole-match 3D physics run prioritizing Scale ownership (6.0) over Switch (2.5) and Exchange/Vault (1.5).",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 15,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 13,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 90.3
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 3,
+          "points": 0.0,
+          "firstTimeS": 29.2
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 34.7
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 4,
+          "points": 0.0,
+          "firstTimeS": 16.3
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 43.12,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 2.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 139.9,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 140.0,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "cp2-combo-switch-vault",
+      "title": "CP2 Combo: Switch + Vault Rush",
+      "mode": "physics3d",
+      "trace": "cp2-combo-switch-vault.trace.json.gz",
+      "native": "cp2-combo-switch-vault.native.json",
+      "score": {
+        "blue": 301.0,
+        "red": 401.0
+      },
+      "candidates": [
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B1",
+            "R1"
+          ]
+        },
+        {
+          "id": "switch-vault-banker",
+          "name": "Fast Switch + Vault Banker",
+          "slots": [
+            "B2",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Whole-match 3D physics run prioritizing Switch (4.5) and Exchange/Vault Power-Up banking (5.0) over Scale (1.0).",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 16,
+      "focalViolationCount": 7,
+      "offFocalViolationCount": 9,
+      "focalQcPassed": false,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 6,
+          "points": 0.0,
+          "firstTimeS": 3.1
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 23.1
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 39.1
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 2,
+          "points": 0.0,
+          "firstTimeS": 34.1
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 40.16,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 2.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 141.6,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 142.4,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "cp3a-driver-rookie-scale-dominance-vs-vault-switch-rush",
+      "title": "CP3a Meta (driver=rookie): scale-dominance (BLUE) vs vault-switch-rush (RED)",
+      "mode": "physics3d",
+      "trace": "cp3a-driver-rookie-scale-dominance-vs-vault-switch-rush.trace.json.gz",
+      "native": "cp3a-driver-rookie-scale-dominance-vs-vault-switch-rush.native.json",
+      "score": {
+        "blue": 317.0,
+        "red": 432.0
+      },
+      "candidates": [
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B1",
+            "B2",
+            "R1"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3"
+          ]
+        },
+        {
+          "id": "switch-vault-banker",
+          "name": "Fast Switch + Vault Banker",
+          "slots": [
+            "R2"
+          ]
+        },
+        {
+          "id": "vault-specialist",
+          "name": "Exchange / Vault Specialist",
+          "slots": [
+            "R3"
+          ]
+        }
+      ],
+      "phase": "cp3a",
+      "qcPassed": false,
+      "violationCount": 17,
+      "focalViolationCount": 3,
+      "offFocalViolationCount": 14,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 2,
+          "points": 0.0,
+          "firstTimeS": 19.1
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 6,
+          "points": 0.0,
+          "firstTimeS": 12.1
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 122.9
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 10.1
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 5.1
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 43.44,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 3.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": [
+          "award.auto-quest"
+        ]
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 143.2,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 141.9,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "cp3a-driver-veteran-scale-dominance-vs-scale-switch-core",
+      "title": "CP3a Meta (driver=veteran): scale-dominance (BLUE) vs scale-switch-core (RED)",
+      "mode": "physics3d",
+      "trace": "cp3a-driver-veteran-scale-dominance-vs-scale-switch-core.trace.json.gz",
+      "native": "cp3a-driver-veteran-scale-dominance-vs-scale-switch-core.native.json",
+      "score": {
+        "blue": 383.0,
+        "red": 245.0
+      },
+      "candidates": [
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B1",
+            "B2",
+            "R1"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        },
+        {
+          "id": "switch-vault-banker",
+          "name": "Fast Switch + Vault Banker",
+          "slots": [
+            "R2"
+          ]
+        }
+      ],
+      "phase": "cp3a",
+      "qcPassed": false,
+      "violationCount": 18,
+      "focalViolationCount": 4,
+      "offFocalViolationCount": 14,
+      "focalQcPassed": false,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 3,
+          "points": 0.0,
+          "firstTimeS": 92.2
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 3,
+          "points": 0.0,
+          "firstTimeS": 12.1
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 4,
+          "points": 0.0,
+          "firstTimeS": 76.4
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 83.2
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 33.5
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 44.41,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 2.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 148.8,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 147.8,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "cp3a-driver-elite-scale-dominance-vs-vault-switch-rush",
+      "title": "CP3a Meta (driver=elite): scale-dominance (BLUE) vs vault-switch-rush (RED)",
+      "mode": "physics3d",
+      "trace": "cp3a-driver-elite-scale-dominance-vs-vault-switch-rush.trace.json.gz",
+      "native": "cp3a-driver-elite-scale-dominance-vs-vault-switch-rush.native.json",
+      "score": {
+        "blue": 211.0,
+        "red": 371.0
+      },
+      "candidates": [
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B1",
+            "B2",
+            "R1"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3"
+          ]
+        },
+        {
+          "id": "switch-vault-banker",
+          "name": "Fast Switch + Vault Banker",
+          "slots": [
+            "R2"
+          ]
+        },
+        {
+          "id": "vault-specialist",
+          "name": "Exchange / Vault Specialist",
+          "slots": [
+            "R3"
+          ]
+        }
+      ],
+      "phase": "cp3a",
+      "qcPassed": false,
+      "violationCount": 9,
+      "focalViolationCount": 1,
+      "offFocalViolationCount": 8,
+      "focalQcPassed": false,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 11.2
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 11.5
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 4.1
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 44.52,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 0.0,
+        "red": 3.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": [
+          "award.auto-quest"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 136.0,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "rank-sprinter-no-climb-s3",
+      "title": "#2 sprinter-no-climb (seed 3, 356-280)",
+      "mode": "physics3d",
+      "trace": "rank-sprinter-no-climb-s3.trace.json.gz",
+      "native": "rank-sprinter-no-climb-s3.native.json",
+      "score": {
+        "blue": 290.0,
+        "red": 325.0
+      },
+      "candidates": [
+        {
+          "id": "sprinter-no-climb",
+          "name": "Max-Throughput Non-Climbing Scale Sprinter",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B2",
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #2 (sprinter-no-climb) neighboring-seed trial on emergent-champion-mirror (seed 3, margin +76 pts; fallback after QC failure on median seed 4).",
+      "roleId": "sprinter-no-climb",
+      "contextId": "emergent-champion-mirror",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 10,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 8,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 79.2
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 26.2
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 22.2
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 8.2
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 46.5,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 2.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 140.4,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B3": [],
+        "R1": [],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "rank-pivot-arm-contester-s3",
+      "title": "#3 pivot-arm-contester (seed 3, 253-306)",
+      "mode": "physics3d",
+      "trace": "rank-pivot-arm-contester-s3.trace.json.gz",
+      "native": "rank-pivot-arm-contester-s3.native.json",
+      "score": {
+        "blue": 344.0,
+        "red": 284.0
+      },
+      "candidates": [
+        {
+          "id": "pivot-arm-contester",
+          "name": "Pivoting-Arm Scale + Switch Contester",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B2",
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #3 (pivot-arm-contester) neighboring-seed trial on emergent-champion-mirror (seed 3, margin -53 pts; fallback after QC failure on median seed 4).",
+      "roleId": "pivot-arm-contester",
+      "contextId": "emergent-champion-mirror",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 17,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 15,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 13.1
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 42.4
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 7,
+          "points": 0.0,
+          "firstTimeS": 26.8
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 2,
+          "points": 0.0,
+          "firstTimeS": 11.1
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 44.29,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 3.0,
+        "red": 0.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 138.7,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [],
+        "R2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 148.5,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "rank-dualfaces-passthrough-cycler-s1",
+      "title": "#4 dualfaces-passthrough-cycler (seed 1, 247-354)",
+      "mode": "physics3d",
+      "trace": "rank-dualfaces-passthrough-cycler-s1.trace.json.gz",
+      "native": "rank-dualfaces-passthrough-cycler-s1.native.json",
+      "score": {
+        "blue": 298.0,
+        "red": 359.0
+      },
+      "candidates": [
+        {
+          "id": "dualfaces-passthrough-cycler",
+          "name": "Dual-Face Pass-Through Scale + Switch Cycler",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B2",
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #4 (dualfaces-passthrough-cycler) median-margin trial on emergent-champion-mirror (seed 1, margin -107 pts).",
+      "roleId": "dualfaces-passthrough-cycler",
+      "contextId": "emergent-champion-mirror",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 18,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 16,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 133.1
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 37.1
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 6,
+          "points": 0.0,
+          "firstTimeS": 29.1
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 20.1
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 3,
+          "points": 0.0,
+          "firstTimeS": 15.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 43.76,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 0.0,
+        "red": 2.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 141.9,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 143.3,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "rank-elevator-tank-scale-s1",
+      "title": "#5 elevator-tank-scale (seed 1, 228-307)",
+      "mode": "physics3d",
+      "trace": "rank-elevator-tank-scale-s1.trace.json.gz",
+      "native": "rank-elevator-tank-scale-s1.native.json",
+      "score": {
+        "blue": 250.0,
+        "red": 457.0
+      },
+      "candidates": [
+        {
+          "id": "elevator-tank-scale",
+          "name": "Linear-Elevator Tank Scale + Rung Climber",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B2",
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #5 (elevator-tank-scale) median-margin trial on emergent-champion-mirror (seed 1, margin -79 pts).",
+      "roleId": "elevator-tank-scale",
+      "contextId": "emergent-champion-mirror",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 17,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 15,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 18.0
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 4,
+          "points": 0.0,
+          "firstTimeS": 78.4
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 4,
+          "points": 0.0,
+          "firstTimeS": 51.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 54.1
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 18.7
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 44.08,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 3.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": [
+          "award.auto-quest"
+        ]
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 146.8,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    },
+    {
+      "id": "rank-compact-switch-vault-s4",
+      "title": "#6 compact-switch-vault (seed 4, 214-333)",
+      "mode": "physics3d",
+      "trace": "rank-compact-switch-vault-s4.trace.json.gz",
+      "native": "rank-compact-switch-vault-s4.native.json",
+      "score": {
+        "blue": 231.0,
+        "red": 405.0
+      },
+      "candidates": [
+        {
+          "id": "compact-switch-vault",
+          "name": "Low-CG Fast Switch + Vault Banker (Park)",
+          "slots": [
+            "B1"
+          ]
+        },
+        {
+          "id": "scale-switch-cycler",
+          "name": "Scale + Switch High-Reach Cycler",
+          "slots": [
+            "B2",
+            "R1",
+            "R2"
+          ]
+        },
+        {
+          "id": "scale-rung-climber",
+          "name": "Scale + Rung Climber (Differential)",
+          "slots": [
+            "B3",
+            "R3"
+          ]
+        }
+      ],
+      "why": "Rank #6 (compact-switch-vault) neighboring-seed trial on emergent-champion-mirror (seed 4, margin -119 pts; fallback after QC failure on median seed 1).",
+      "roleId": "compact-switch-vault",
+      "contextId": "emergent-champion-mirror",
+      "studyId": "ranking",
+      "focalSlot": "B1",
+      "qcPassed": false,
+      "violationCount": 14,
+      "focalViolationCount": 2,
+      "offFocalViolationCount": 12,
+      "focalQcPassed": true,
+      "fleetQcPassed": false,
+      "foulMarkers": [
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 9.1
+        },
+        {
+          "robotId": "B1",
+          "side": "blue",
+          "isFocal": true,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B2",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "B3",
+          "side": "blue",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 21.1
+        },
+        {
+          "robotId": "R1",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 4,
+          "points": 0.0,
+          "firstTimeS": 18.1
+        },
+        {
+          "robotId": "R2",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "limit.g22",
+          "count": 2,
+          "points": 0.0,
+          "firstTimeS": 33.9
+        },
+        {
+          "robotId": "R3",
+          "side": "red",
+          "isFocal": false,
+          "rule": "req.g01-start",
+          "count": 1,
+          "points": 0.0,
+          "firstTimeS": 0.0
+        }
+      ],
+      "peakPitchDeg": 44.09,
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "B3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R2": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        },
+        "R3": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "rankingPoints": {
+        "blue": 1.0,
+        "red": 2.0
+      },
+      "bonusRankingPoints": {
+        "BLUE": [
+          "award.auto-quest"
+        ],
+        "RED": []
+      },
+      "climbs": {
+        "B1": [],
+        "B2": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung blue 1",
+            "levelRank": 1,
+            "latchedAtS": 138.6,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "B3": [],
+        "R1": [
+          {
+            "period": "TELEOP",
+            "targetKey": "thing.rung red 1",
+            "levelRank": 1,
+            "latchedAtS": 138.7,
+            "unlatchedAtS": null,
+            "awardId": "award.climbing"
+          }
+        ],
+        "R2": [],
+        "R3": []
+      },
+      "bankedCounts": {
+        "B1": 0,
+        "B2": 0,
+        "B3": 0,
+        "R1": 0,
+        "R2": 0,
+        "R3": 0
+      },
+      "deliveryRoutes": {
+        "ALLOWED": {},
+        "UNRESOLVED": {},
+        "VIOLATION": {}
+      }
+    }
+  ],
+  "fieldCadSha256": "422bb5500094618b2b70a0e877b8918a8ef3434ffea78df57551064e0214db33"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ranking.elevator-swerve-scale.storage.capacity.power-cube",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "storage",
+  "basis": "Conceptual storage capacity 1 pieces of power-cube, labelled required: In-play per-robot possession limit (1 POWER CUBE).",
+  "unit": "pieces",
+  "interfaces": [
+    "storage"
+  ],
+  "criterion": {
+    "range": [
+      1,
+      200
+    ]
+  },
+  "observes": "storage.capacity.power-cube",
+  "pointer": "/storage/capacity/power-cube/value",
+  "betterDirection": "higher",
+  "base": 1,
+  "authored": {
+    "value": 1,
+    "unit": "pieces"
+  }
+}

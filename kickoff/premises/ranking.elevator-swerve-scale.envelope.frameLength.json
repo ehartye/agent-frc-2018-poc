@@ -1,0 +1,28 @@
+{
+  "id": "ranking.elevator-swerve-scale.envelope.frameLength",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope frame length 28 in (711.2 mm), labelled assumed: 0.7112 m square-enclosing rear-chamfer frame well within 120 in (3.048 m) perimeter limit.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      711.2
+    ]
+  },
+  "observes": "envelope.frameLengthMm",
+  "betterDirection": "lower",
+  "base": 711.2,
+  "authored": {
+    "value": 28,
+    "unit": "in"
+  }
+}

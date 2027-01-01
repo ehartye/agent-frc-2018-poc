@@ -1,0 +1,436 @@
+{
+  "schema": "agent-frc/concept-handoff@1",
+  "handoffId": "ch-elevator-swerve-scale-89d05bcba1",
+  "createdAt": "2027-01-01T23:42:03.362Z",
+  "origin": {
+    "mode": "promoted",
+    "selectionFile": "kickoff/concept-selection.json",
+    "studyId": "ranking",
+    "candidateId": "elevator-swerve-scale",
+    "architectureName": "Elevator Swerve Scale 1.0",
+    "basis": "Unanimous #1 across all 5 studies on agent-frc v0.235.0 / kernel a699226: Tier-1 kinematic ranking (+68.88 mean margin, +17.50 worst margin, 2.875 RP, maximumRegret 16.5 — the only candidate positive in all 4 contexts), Tier-2 physics3d solo-scoring (192.0 pts, matchQc PASS, 18-21 cubes, Rung latch 138.7-140.5 s), partners (+14.25 vs -47.62 for non-climbing sprinter-no-climb when partners cannot climb), break-even (#1 with drive.topSpeed >= 12.8 ft/s and liftRate >= 1.4 m/s), and scale-vs-vault (#1, Scale-led beats Switch+Vault-led by +83.5 pts). Statistical status on ranking: pareto-co-leaders (leaderSeparatedFromRunnerUp: false; co-leader sprinter-no-climb at +50.38, pairedGap 18.5 +/- 13.5, collapses to -47.62 in partners). Selected elevator-swerve-scale for full-context robustness and self-sufficient 2.13 m Rung climbing.",
+    "actor": {
+      "kind": "students",
+      "who": "2018 Design Pod"
+    }
+  },
+  "gameRef": {
+    "selectionFile": "kickoff/game-selection.json",
+    "season": "2018",
+    "snapshot": null
+  },
+  "conceptSnapshot": {
+    "schema": "frc-design-kernel/concept@1",
+    "id": "elevator-swerve-scale",
+    "name": "Linear-Elevator Swerve Scale + Rung Climber",
+    "basis": "Primary CP3b candidate implementing the CP3a-selected scale-switch-cycler role: four-module swerve, two-stage linear elevator reaching the ~1.90 m Scale plate, Switch placement, Exchange banking, and 2.13 m Rung winch climb.",
+    "body": {
+      "frameLength": {
+        "value": 28,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "0.7112 m square-enclosing rear-chamfer frame well within 120 in (3.048 m) perimeter limit"
+      },
+      "frameWidth": {
+        "value": 28,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "0.7112 m width leaving symmetric bumper clearance and elevator packaging"
+      },
+      "bumper": {
+        "value": 3.15,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "0.080 m standard bumper depth with mitered rear-chamfer backing/cover"
+      },
+      "stowedHeight": {
+        "value": 48,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "1.219 m stowed height inside 55 in (1.397 m) starting height limit"
+      },
+      "maxHeight": {
+        "value": 96.5,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "2.451 m extended height; no in-play height limit beyond starting configuration"
+      },
+      "maxReach": {
+        "value": 12,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "0.305 m horizontal extension clearing bumpers and plate lip"
+      },
+      "groundClearance": {
+        "value": 2,
+        "unit": "in",
+        "label": "assumed",
+        "basis": "0.051 m carpet clearance including cable-protector traversal"
+      },
+      "frameProfile": {
+        "kind": "rear-chamfer",
+        "shortSideFractions": [
+          0.1,
+          0.1
+        ]
+      }
+    },
+    "mass": {
+      "min": 97,
+      "max": 113.5,
+      "unit": "lb",
+      "label": "assumed",
+      "basis": "44.0-51.5 kg target within 120 lb (54.43 kg) limit; pre-2018 range 110-115 lb"
+    },
+    "drive": {
+      "type": "swerve",
+      "topSpeed": {
+        "value": 14.1,
+        "unit": "ft/s",
+        "label": "assumed",
+        "basis": "4.30 m/s loaded top speed within pre-2018 6-19.6 ft/s envelope"
+      },
+      "accel": {
+        "value": 4.3,
+        "unit": "m/s2",
+        "label": "assumed",
+        "basis": "Carpet traction limited swerve acceleration"
+      },
+      "rotation": {
+        "value": 295,
+        "unit": "deg/s",
+        "label": "assumed",
+        "basis": "Loaded yaw rate for Switch/Scale/Exchange alignments"
+      }
+    },
+    "inputs": [
+      {
+        "id": "cube-intake",
+        "face": "front",
+        "pieces": [
+          "power-cube"
+        ],
+        "width": {
+          "value": 0.5,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Roller-contact intake aperture for 0.33 m fabric-covered cube"
+        },
+        "extension": {
+          "value": 0.16,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Deploying intake arm beyond front bumper"
+        },
+        "headingTolerance": {
+          "value": 35,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Roller centering tolerance on angled floor cubes"
+        },
+        "secondsPerPiece": {
+          "value": 0.5,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Within pre-2018 box pickup envelope (0.4-1.7 s)"
+        },
+        "requiresStop": false,
+        "acquireHeight": {
+          "min": 0,
+          "max": 0.41,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Floor cube acquisition band"
+        }
+      }
+    ],
+    "storage": {
+      "capacity": {
+        "power-cube": {
+          "value": 1,
+          "unit": "pieces",
+          "label": "required",
+          "basis": "In-play per-robot possession limit (1 POWER CUBE)"
+        }
+      },
+      "transferTime": {
+        "value": 0.18,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Intake-to-elevator carriage handoff"
+      }
+    },
+    "outputs": [
+      {
+        "id": "elevator-place",
+        "face": "front",
+        "kind": "place",
+        "pieces": [
+          "power-cube"
+        ],
+        "secondsPerPiece": {
+          "value": 0.4,
+          "unit": "s",
+          "label": "assumed",
+          "basis": "Within pre-2018 box release envelope (0.3-0.7 s)"
+        },
+        "requiresStop": true,
+        "successFraction": {
+          "value": 0.96,
+          "unit": "1",
+          "label": "assumed",
+          "basis": "Guided linear-carriage placement reliability"
+        },
+        "place": {
+          "standOff": {
+            "min": 0.05,
+            "max": 0.28,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Plate-lip standoff clearance"
+          },
+          "headingTolerance": {
+            "value": 15,
+            "unit": "deg",
+            "label": "assumed",
+            "basis": "Front-face plate alignment tolerance"
+          },
+          "releaseHeight": {
+            "min": 0.2,
+            "max": 2.35,
+            "unit": "m",
+            "label": "assumed",
+            "basis": "Covers Exchange (0.25 m), Switch (0.61 m), and Scale (~1.90 m + margin)"
+          },
+          "liftRate": {
+            "value": 1.8,
+            "unit": "m/s",
+            "label": "assumed",
+            "basis": "Two-stage elevator speed matching pre-2018 0.46-1.7 s lift envelope"
+          }
+        }
+      }
+    ],
+    "concurrency": {
+      "intakeWhileScoring": false
+    },
+    "endgame": {
+      "climbTime": {
+        "value": 3.2,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Within pre-2018 winch climb envelope (1.67-7.6 s, median 3.32 s)"
+      },
+      "reachHeight": {
+        "value": 2.2,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Hook deployment reaching 2.134 m Rung with margin"
+      }
+    }
+  },
+  "premises": [
+    {
+      "id": "ranking.elevator-swerve-scale.envelope.stowedHeight",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope stowed height 48 in (1219.2 mm), labelled assumed: 1.219 m stowed height inside 55 in (1.397 m) starting height limit.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          1219.2
+        ]
+      },
+      "observes": "envelope.stowedHeightMm",
+      "betterDirection": "lower",
+      "base": 1219.2,
+      "authored": {
+        "value": 48,
+        "unit": "in"
+      }
+    },
+    {
+      "id": "ranking.elevator-swerve-scale.envelope.maxHeight",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max height 96.5 in (2451.1 mm), labelled assumed: 2.451 m extended height; no in-play height limit beyond starting configuration.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          2451.1
+        ]
+      },
+      "observes": "envelope.maxHeightMm",
+      "betterDirection": "lower",
+      "base": 2451.1,
+      "authored": {
+        "value": 96.5,
+        "unit": "in"
+      }
+    },
+    {
+      "id": "ranking.elevator-swerve-scale.envelope.frameLength",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame length 28 in (711.2 mm), labelled assumed: 0.7112 m square-enclosing rear-chamfer frame well within 120 in (3.048 m) perimeter limit.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          711.2
+        ]
+      },
+      "observes": "envelope.frameLengthMm",
+      "betterDirection": "lower",
+      "base": 711.2,
+      "authored": {
+        "value": 28,
+        "unit": "in"
+      }
+    },
+    {
+      "id": "ranking.elevator-swerve-scale.envelope.frameWidth",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope frame width 28 in (711.2 mm), labelled assumed: 0.7112 m width leaving symmetric bumper clearance and elevator packaging.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          711.2
+        ]
+      },
+      "observes": "envelope.frameWidthMm",
+      "betterDirection": "lower",
+      "base": 711.2,
+      "authored": {
+        "value": 28,
+        "unit": "in"
+      }
+    },
+    {
+      "id": "ranking.elevator-swerve-scale.envelope.maxReach",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "geometry",
+      "basis": "Conceptual envelope max horizontal reach 12 in (304.8 mm), labelled assumed: 0.305 m horizontal extension clearing bumpers and plate lip.",
+      "unit": "mm",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          304.8
+        ]
+      },
+      "observes": "envelope.maxReachMm",
+      "betterDirection": "lower",
+      "base": 304.8,
+      "authored": {
+        "value": 12,
+        "unit": "in"
+      }
+    },
+    {
+      "id": "ranking.elevator-swerve-scale.storage.capacity.power-cube",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "storage",
+      "basis": "Conceptual storage capacity 1 pieces of power-cube, labelled required: In-play per-robot possession limit (1 POWER CUBE).",
+      "unit": "pieces",
+      "interfaces": [
+        "storage"
+      ],
+      "criterion": {
+        "range": [
+          1,
+          200
+        ]
+      },
+      "observes": "storage.capacity.power-cube",
+      "pointer": "/storage/capacity/power-cube/value",
+      "betterDirection": "higher",
+      "base": 1,
+      "authored": {
+        "value": 1,
+        "unit": "pieces"
+      }
+    },
+    {
+      "id": "ranking.elevator-swerve-scale.massKg",
+      "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+      "scenarioId": "ranking",
+      "phase": "conceptual-design",
+      "source": {
+        "file": "kickoff/concept-selection.json"
+      },
+      "category": "mass",
+      "basis": "Mass range 97–113.5 lb (43.998–51.483 kg), labelled assumed, from the concept document: 44.0-51.5 kg target within 120 lb (54.43 kg) limit; pre-2018 range 110-115 lb. The drive and rate assumptions of elevator-swerve-scale were made for a robot at most 51.483 kg.",
+      "unit": "kg",
+      "interfaces": [
+        "robot"
+      ],
+      "criterion": {
+        "range": [
+          0,
+          51.483
+        ]
+      },
+      "observes": "mass.rangeKg",
+      "betterDirection": "lower",
+      "base": 51.483,
+      "authored": {
+        "min": 97,
+        "max": 113.5,
+        "unit": "lb"
+      }
+    }
+  ],
+  "designCriteriaDefaults": {
+    "minBusV": 9,
+    "massAccountingHints": {}
+  }
+}

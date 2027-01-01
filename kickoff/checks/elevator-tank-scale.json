@@ -1,0 +1,2713 @@
+{
+  "valid": true,
+  "feasible": true,
+  "concept": "elevator-tank-scale",
+  "digest": "56753423a2153857129d955f0ec75e88331a0808fc0515e6a05d2da6911e3df6",
+  "labels": {
+    "required": 1,
+    "assumed": 25,
+    "observed": 0
+  },
+  "drivetrainAdvisories": [],
+  "limits": {
+    "basis": {
+      "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+      "season": "2018",
+      "edition": [
+        {
+          "kind": "DRAWING",
+          "edition": "FE-00041 rev 1 (plus FE-00041-02, FE-00041-03)",
+          "issued": "2018-02-12",
+          "location": "https://firstfrc.blob.core.windows.net/frc2018/Drawings/LayoutandMarkingDiagram.pdf",
+          "sha256": "931831d3b28f5086845529f37c701bd31a31623bf5bf669af8522d1933b17da9",
+          "trace": {
+            "rows": [
+              "doc.fe-00041"
+            ],
+            "labels": [
+              "2018 Field Layout and Marking (FE-00041 rev 1)"
+            ],
+            "sources": []
+          }
+        },
+        {
+          "kind": "MANUAL",
+          "edition": "S1 V1, S2 V0, S3 V8, S4 V4, S5 V0, S6 V2, S7 V8, S8 V11, S10 V9, S11 V2",
+          "issued": {
+            "not_stated": "the document prints no issue date; its sha256 identifies the edition"
+          },
+          "location": "https://firstfrc.blob.core.windows.net/frc2018/Manual/2018FRCGameSeasonManual.pdf",
+          "sha256": "e1dac45e5d2277f0e88222330458ebb3fdf2579700444218279e4a56235035c7",
+          "trace": {
+            "rows": [
+              "doc.manual-2018"
+            ],
+            "labels": [
+              "2018 FIRST POWER UP Game & Season Manual"
+            ],
+            "sources": []
+          }
+        }
+      ],
+      "events": [],
+      "reading": null
+    },
+    "claims": [],
+    "reply": {
+      "format": "game_model robot",
+      "model_version": 34,
+      "statuses": {
+        "PASS": "The claimed value obeys the limit (one of its ways, if it has several); margin is how far inside it.",
+        "FAIL": "Every way to obey the limit has a claim, and each breaks it; margin is negative (or zero at a bound that breaks).",
+        "CANNOT_TELL": "No claim gives this subject and measure, measured the same way (basis, per, reference, excludes), at these times (or a measured condition's value).",
+        "DOES_NOT_APPLY": "A claim shows that one of the rule's measured conditions does not hold for this design, or the rule holds only at kinds of event other than those given (--event).",
+        "NEEDS_JUDGMENT": "Only people (inspectors or referees) can judge this rule.",
+        "INCOMPLETE": "A gap or unresolved dispute touches this rule."
+      },
+      "disputed": [],
+      "readings": [
+        {
+          "reading": null,
+          "findings": [
+            {
+              "rule": "limit.g01-h",
+              "label": "ROBOT supports at most 1 preloaded POWER CUBE at MATCH start",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for piece.power-cube COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when MATCH_START",
+              "answers": []
+            },
+            {
+              "rule": "limit.g05",
+              "label": "ROBOT extension beyond FRAME PERIMETER at most 16 in. (outside ENDGAME PLATFORM ZONE)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot EXTENSION (MEASURED; per EACH_ROBOT, from thing.frame-perimeter:OWN, excluding []); when WHOLE_MATCH",
+              "answers": [
+                "extension beyond the perimeter in play"
+              ]
+            },
+            {
+              "rule": "limit.g14-pin-duration",
+              "label": "ROBOT may not pin an opponent ROBOT for more than 5 seconds",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for ach.pinning DURATION (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.g14-separation",
+              "label": "Pinning ROBOT must separate at least 6 ft. to end pin",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot DISTANCE (MEASURED; per EACH_ROBOT, from thing.robot:OPPONENT, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.g14-repin-wait",
+              "label": "Pinning ROBOT must wait at least 3 s before pinning same ROBOT again",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot DURATION (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.g15-block-duration",
+              "label": "ROBOT may not block opponent's EXCHANGE ZONE for more than 5 seconds",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for ach.blocking-exchange DURATION (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.g15-clear-distance",
+              "label": "Blocking ROBOT must move at least 6 ft. from EXCHANGE ZONE to clear block",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot DISTANCE (MEASURED; per EACH_ROBOT, from zone.exchange-zone:OPPONENT, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.g22",
+              "label": "ROBOTS may not control more than 1 POWER CUBE at a time",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for piece.power-cube COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r01-minor-protrusion",
+              "label": "Minor protrusions excluded from FRAME PERIMETER at most 1/4 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.minor-protrusion EXTENSION (MEASURED; per EACH_ROBOT, from thing.frame-perimeter:OWN, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r02",
+              "label": "No part of ROBOT extends outside FRAME PERIMETER at MATCH start (except BUMPERS & minor protrusions)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot EXTENSION (MEASURED; per EACH_ROBOT, from thing.frame-perimeter:OWN, excluding [thing.bumpers:OWN, thing.minor-protrusion:OWN]); when MATCH_START",
+              "answers": [
+                "extension beyond the perimeter at the start"
+              ]
+            },
+            {
+              "rule": "limit.r03-width",
+              "label": "STARTING CONFIGURATION ROBOT width (excluding BUMPERS) at most 33 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot-excluding-bumpers WIDTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.minor-protrusion:OWN]); when MATCH_START",
+              "answers": []
+            },
+            {
+              "rule": "limit.r03-depth",
+              "label": "STARTING CONFIGURATION ROBOT depth (excluding BUMPERS) at most 28 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot-excluding-bumpers DEPTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.minor-protrusion:OWN]); when MATCH_START",
+              "answers": []
+            },
+            {
+              "rule": "limit.r03-height",
+              "label": "STARTING CONFIGURATION ROBOT height (excluding BUMPERS) at most 55 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot HEIGHT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.bumpers:OWN]); when MATCH_START",
+              "answers": [
+                "starting height"
+              ]
+            },
+            {
+              "rule": "limit.r05-mass",
+              "label": "ROBOT weight must not exceed 120 lbs (excluding BUMPERS and battery/connector)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot MASS (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.bumpers:OWN, thing.battery:OWN]); when INSPECTION",
+              "answers": [
+                "robot mass"
+              ]
+            },
+            {
+              "rule": "limit.r05-b-cable",
+              "label": "Excluded battery connector cable at most 12 in. per leg",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.battery-connector LENGTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r11-total-cost",
+              "label": "Total cost of all non-KOP items on ROBOT ($5+ each) must not exceed $4000 USD",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot COST (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r12-item-cost",
+              "label": "No individual non-KOP item shall have a value exceeding $500 USD",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.component COST (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r23-corner-coverage",
+              "label": "At least 6 in. of BUMPER on each side of each outside corner",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumpers LENGTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r23-corner-gap",
+              "label": "BUMPER must extend to within 1/4 in. of each FRAME PERIMETER corner",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumpers DISTANCE (MEASURED; per EACH_ITEM, from thing.frame-perimeter:OWN, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r24-top",
+              "label": "BUMPERS top height within BUMPER ZONE (at most 7 1/2 in. above floor)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumpers TOP_ABOVE (MEASURED; per EACH_ROBOT, from thing.carpet, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": [
+                "bumper top height in play"
+              ]
+            },
+            {
+              "rule": "limit.r24-bottom",
+              "label": "BUMPERS bottom height within BUMPER ZONE (at least 0 in. above floor)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumpers BOTTOM_ABOVE (MEASURED; per EACH_ROBOT, from thing.carpet, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": [
+                "bumper bottom height in play"
+              ]
+            },
+            {
+              "rule": "limit.r28-height",
+              "label": "Team number numerals at least 4 in. high",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.team-number HEIGHT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r28-stroke",
+              "label": "Team number stroke width at least 1/2 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.team-number WIDTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r29-bumper-mass",
+              "label": "Each set of BUMPERS must weigh no more than 20 lbs",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumpers MASS (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r30-a-height",
+              "label": "BUMPER wood backing height 5 in. +/- 1/2 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumper-backing HEIGHT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r30-b-hard-ext",
+              "label": "Hard BUMPER parts extend at most 1 in. beyond FRAME PERIMETER",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumper-backing EXTENSION (MEASURED; per EACH_ITEM, from thing.frame-perimeter:OWN, excluding [thing.minor-protrusion:OWN]); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r30-c-noodle-ext",
+              "label": "Pool noodle cushion extends at most 2 1/2 in. beyond plywood",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumper-noodle EXTENSION (MEASURED; per EACH_ITEM, from thing.bumper-backing:OWN, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r32-end-backing",
+              "label": "At least 1/2 in. at each end of BUMPER wood segment backed by FRAME PERIMETER",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumper-backing LENGTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r32-gap",
+              "label": "Gap between BUMPER backing and frame at most 1/4 in. deep when >8 in. wide",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.bumper-backing DISTANCE (MEASURED; per EACH_ITEM, from thing.frame-perimeter:OWN, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r33-servo-cost",
+              "label": "PWM COTS servo retail cost less than $75 USD",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.motor-16-pwm-cots-servo COST (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r36-default",
+              "label": "Each power regulating device controls at most 1 electrical load unless Table 8-2 notes otherwise",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.actuator COUNT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r38-voltage",
+              "label": "ROBOT battery nominal voltage 12V",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.battery VOLTAGE (STATED_BY_MAKER; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r38-mass",
+              "label": "ROBOT battery nominal weight 11 lb to 14.5 lb",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.battery MASS (STATED_BY_MAKER; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r39-current",
+              "label": "COTS USB battery pack max output 2.5A per port",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.usb-battery-pack CURRENT (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r41-charge-current",
+              "label": "Battery charger may not exceed 6A peak charge current",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.battery-charger CURRENT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when ALWAYS",
+              "answers": []
+            },
+            {
+              "rule": "limit.r46-battery-count",
+              "label": "Exactly 1 ROBOT battery",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.battery COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r46-pdp-count",
+              "label": "Exactly 1 CTR Electronics PDP",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.pdp COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r49-main-breaker-count",
+              "label": "Only 1 120A circuit breaker allowed on the ROBOT",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.main-breaker COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r51-voltage",
+              "label": "CUSTOM CIRCUITS shall not produce voltages exceeding 24V",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.custom-circuit VOLTAGE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r58-breaker-max",
+              "label": "PDP branch circuit breakers up to 40A per Table 8-3",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.pdp-breaker CURRENT (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r63-roborio",
+              "label": "Exactly 1 programmable NI roboRIO (image FRC_2018_v16 or later)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.roborio COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r64-radio",
+              "label": "Exactly 1 OpenMesh Wireless Bridge (OM5P-AN or OM5P-AC)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.radio COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r66-bandwidth",
+              "label": "ROBOT-to-OPERATOR CONSOLE bandwidth no more than 7 Mbits/second",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.robot DATA_RATE (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r71-rsl-count",
+              "label": "At least 1 and no more than 2 Robot Signal Lights (RSL)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.rsl COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r81-pressure-rating",
+              "label": "Pneumatic items rated >=125 psi (or >=70 psi downstream of regulator)",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.pneumatic-item PRESSURE (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r85-compressor-count",
+              "label": "At most 1 compressor providing compressed air on ROBOT",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.compressor COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r85-compressor-flow",
+              "label": "Compressor flow rate at most 1.10 cfm at 12VDC",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.compressor FLOW (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r87-stored-pressure",
+              "label": "Stored air pressure on ROBOT no greater than 120 psi",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.pneumatic-item PRESSURE (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r88-working-pressure",
+              "label": "Working air pressure on ROBOT no greater than 60 psi via primary regulator",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.pneumatic-item PRESSURE (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r93-relief-valve",
+              "label": "Relief valve adjusted to release air at 125 psi",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.pneumatic-item PRESSURE (SETTING; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "limit.r100-a-length",
+              "label": "OPERATOR CONSOLE length at most 60 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.operator-console LENGTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r100-b-depth",
+              "label": "OPERATOR CONSOLE depth at most 14 in.",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.operator-console DEPTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "limit.r100-c-height",
+              "label": "OPERATOR CONSOLE height at most 6 ft. 6 in. above floor",
+              "status": "CANNOT_TELL",
+              "margin": null,
+              "detail": "no claim for thing.operator-console TOP_ABOVE (MEASURED; per EACH_ROBOT, from thing.carpet, excluding []); when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.s01",
+              "label": "ROBOTS whose operation or design is dangerous or unsafe are not permitted",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.s05",
+              "label": "ROBOTS may not contact anything outside the FIELD",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.c07",
+              "label": "Strategies clearly aimed at forcing opponent to violate a rule are not allowed",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.c09",
+              "label": "OPERATOR CONSOLE must be used in the Team's assigned PLAYER STATION",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g01-start",
+              "label": "ROBOT starts on FIELD carpet contacting ALLIANCE WALL diamond plate, outside EXCHANGE ZONE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START",
+              "answers": []
+            },
+            {
+              "rule": "req.g01-setup",
+              "label": "ROBOT complies with all ROBOT rules, is only item left, and is in STARTING CONFIGURATION",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START",
+              "answers": []
+            },
+            {
+              "rule": "req.g06",
+              "label": "ROBOTS may not intentionally detach or leave parts on the FIELD",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g07",
+              "label": "ROBOTS must remain in compliance with BUMPER rules throughout the MATCH",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g09",
+              "label": "ROBOT may not launch POWER CUBES outside designated zones/fence contact",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g10",
+              "label": "Strategies aimed at destruction/inhibition via attachment, damage, tipping, or entanglement",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g11",
+              "label": "No deliberate or damaging contact inside opponent FRAME PERIMETER",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g12",
+              "label": "Two or more ROBOTS may not collude to shut down major parts of game play",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g13",
+              "label": "Fallen opponent ROBOT attempting to right itself may not be contacted during 10 s grace",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g16",
+              "label": "ROBOT may not contact opponent protected in its NULL TERRITORY",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g17",
+              "label": "ROBOTS may not strategically support partner ROBOTS before ENDGAME",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when period.auto, period.teleop",
+              "answers": []
+            },
+            {
+              "rule": "req.g18",
+              "label": "During ENDGAME ROBOTS may not contact opponent completely inside its PLATFORM ZONE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when period.endgame",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-a",
+              "label": "Prohibited from grabbing ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-b",
+              "label": "Prohibited from grasping ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-c",
+              "label": "Prohibited from attaching to ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-d",
+              "label": "Prohibited from hanging from ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-e",
+              "label": "Prohibited from deforming ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-f",
+              "label": "Prohibited from becoming entangled with ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g19-g",
+              "label": "Prohibited from damaging ARCADE elements",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r102",
+              "label": "OPERATOR CONSOLES shall not be hazardous, unsafe, or interfere with others",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g20",
+              "label": "ROBOTS may not use POWER CUBES to ease or amplify FIELD element challenges",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g21",
+              "label": "ROBOTS may not intentionally eject POWER CUBES from the FIELD except via EXCHANGE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g23",
+              "label": "ROBOTS may not remove POWER CUBES from opponent's POWER CUBE ZONE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g24",
+              "label": "Strategies aimed at removing POWER CUBES from PLATES are prohibited",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.g25",
+              "label": "ROBOTS may not directly or transitively cause or prevent movement of PLATES",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.a04",
+              "label": "During AUTO no part of a ROBOT's BUMPERS may cross into opponent's side of FIELD",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when period.auto",
+              "answers": []
+            },
+            {
+              "rule": "req.h01",
+              "label": "ROBOT shall be operated solely by DRIVERS and/or HUMAN PLAYERS of that Team",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "OFFICIALS judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r01",
+              "label": "ROBOT (excluding BUMPERS) must have a fixed, non-articulated FRAME PERIMETER in BUMPER ZONE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r06",
+              "label": "Traction devices must not have surface features that could damage ARCADE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r07",
+              "label": "Protrusions and exposed surfaces shall not pose hazards to ARCADE or people",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r08",
+              "label": "ROBOT parts shall not be hazardous, unsafe, or interfere with other ROBOTS",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r09",
+              "label": "ROBOTS must allow removal of POWER CUBES and ROBOT from FIELD while DISABLED",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r10",
+              "label": "Lubricants may be used only inside ROBOT and must not contaminate ARCADE or ROBOTS",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r13",
+              "label": "CAW cost of each non-KOP item must be calculated using fair market value",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "req.r14",
+              "label": "Physical ROBOT elements created before Kickoff are not permitted (with exceptions A-D)",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "req.r15",
+              "label": "Pre-Kickoff software and designs only permitted if publicly available before Kickoff",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "req.r25",
+              "label": "BUMPERS must not be articulated relative to FRAME PERIMETER",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r26",
+              "label": "BUMPERS must be designed for quick and easy installation and removal",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION",
+              "answers": []
+            },
+            {
+              "rule": "req.r27",
+              "label": "ROBOT must display Red or Blue BUMPERS with only permitted markings",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r28",
+              "label": "Team numbers clearly visible on BUMPERS, not wrapping <160 deg corners, no icons",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r30",
+              "label": "BUMPER construction: 3/4 in. wood, pair of 2.5 in. noodles, rugged solid cloth, rigid mount",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r31",
+              "label": "Corner joints between BUMPERS must be filled with pool noodle material",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r33",
+              "label": "Only motors and actuators listed in Table 8-1 are permitted on 2018 ROBOTS",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r34",
+              "label": "Motors, servos, and electric solenoids shall not be modified except per R34 A-F",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r35",
+              "label": "Only listed motor controllers, relay modules, and PCMs permitted as power regulating devices",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r36",
+              "label": "Each power regulating device may control electrical loads only per Table 8-2",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r37",
+              "label": "Servos must be connected only to roboRIO PWM, WCP Spartan Sensor Board PWM, or REV Servo Power Modul",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.i01",
+              "label": "ROBOT must be built by the Team to play FIRST POWER UP with all basic systems",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r38",
+              "label": "ROBOT battery must be 12V 17-18.2Ah rectangular SLA battery with nut-and-bolt terminals",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r39",
+              "label": "COTS USB battery pack <=100Wh or integral COTS battery securely fastened with unmodified cables",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r40",
+              "label": "Battery charger must have corresponding Anderson SB connector installed",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when ALWAYS",
+              "answers": []
+            },
+            {
+              "rule": "req.r42",
+              "label": "No batteries other than R38 and R39 allowed on the ROBOT",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r43",
+              "label": "ROBOT battery must be secured so it will not dislodge in any orientation",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r44",
+              "label": "Electrical terminals on battery, main breaker, and connections must be fully insulated",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when ALWAYS",
+              "answers": []
+            },
+            {
+              "rule": "req.r45",
+              "label": "Non-electrical stored energy may come only from R45 A-E sources",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when MATCH_START, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r46",
+              "label": "Battery, APP SB connector, 120A main breaker, and PDP connected with >=6 AWG copper wire",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r47",
+              "label": "All circuits (except R52/R54) must connect to a single protected 12VDC WAGO pair on PDP",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r48",
+              "label": "All wiring and electrical devices shall be electrically isolated from ROBOT frame",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r50",
+              "label": "PDP, associated wiring, and all circuit breakers must be easily visible for Inspection",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r52",
+              "label": "roboRIO power input must connect solely to dedicated PDP supply terminals",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r53",
+              "label": "Wireless Bridge power must be supplied solely by 12V 2A output of VRM",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r54",
+              "label": "Radio VRM must connect to dedicated PDP end terminals (only 1 PCM may share)",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r55",
+              "label": "Only one wire shall be connected to each WAGO connector on the PDP",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r56",
+              "label": "Only Snap Action VB3-A (F57) or MX5-A/MX5-L (<=40A) breakers permitted in PDP",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r57",
+              "label": "PDP fuses shall only be replaced with functionally identical mini automotive blade fuses",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r60",
+              "label": "Branch circuit intermediate elements must be appropriately gauged/rated",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r61",
+              "label": "Non-SIGNAL LEVEL constant-polarity wiring must follow R61 color coding",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r62",
+              "label": "CUSTOM CIRCUITS shall not directly alter power pathways between core electrical devices",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r49",
+              "label": "120A circuit breaker must be quickly and safely accessible from exterior",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r58",
+              "label": "Each branch circuit protected by one PDP circuit breaker per Table 8-3",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r59",
+              "label": "All circuits wired with appropriately sized insulated copper wire per Table 8-4",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r66",
+              "label": "Communication restricted to listed network ports and <=7 Mbit/s",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "FIELD_SYSTEM judge; when WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r71",
+              "label": "RSL visible from 3 ft. in front, connected to roboRIO RSL port, jumpered La-Lb",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r65",
+              "label": "roboRIO Ethernet port must connect to Wireless Bridge 18-24 vPOE port",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r67",
+              "label": "roboRIO, Driver Station, and Wireless Bridge configured to correct Team number",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r68",
+              "label": "All signals must originate from OPERATOR CONSOLE via ARCADE Ethernet network",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r69",
+              "label": "No wireless communication to/from/within ROBOT except R64 and R68",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r70",
+              "label": "Wireless Bridge mounted so diagnostic lights are visible to ARCADE personnel",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r72",
+              "label": "Core control system components and batteries shall not be tampered with or modified (except A-N)",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r73",
+              "label": "Neither 12VDC power nor relay/motor controller outputs connected directly to roboRIO",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r74",
+              "label": "Relay modules, servo controllers, and PWM motor controllers connected to roboRIO/MXP ports",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r75",
+              "label": "MXP motor control connected directly, via passive conductors, or approved active device",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r76",
+              "label": "CAN motor controllers controlled via PWM or CAN-bus from roboRIO, not both simultaneously",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r77",
+              "label": "Each PCM controlled via CAN-bus from roboRIO",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r78",
+              "label": "PDP CAN interface connected to roboRIO CAN-bus",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r79",
+              "label": "CAN-bus connected to roboRIO CAN port with no interfering devices",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r92",
+              "label": "With off-board stored gauge, only <=60 psi working air stored on ROBOT and working gauge on-board",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r93",
+              "label": "Relief valve attached directly to compressor via hard fittings; additional on-board if off-board",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r80",
+              "label": "No pneumatic parts other than those explicitly permitted in Section 8.9",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r82",
+              "label": "Pneumatic COMPONENTS must be used in original unaltered condition (except A-E)",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r83",
+              "label": "Only pneumatic system items listed in R83 A-L are permitted",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r84",
+              "label": "Required pneumatic circuit components when pneumatics are used (A-G)",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r86",
+              "label": "Off-board compressor must still be controlled and powered by ROBOT when used",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r89",
+              "label": "Only listed high-pressure components permitted upstream of regulator",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r90",
+              "label": "Pressure gauges must be easily visible upstream and downstream of regulator",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r91",
+              "label": "With off-board compressor, stored gauge and pressure switch must be together",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r94",
+              "label": "Pressure switch must be Nason SM-2B-115R/443 on high-pressure side wired to PCM/roboRIO",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r95",
+              "label": "Pressure vent plug must manually vent all stored pressure and be visible/accessible",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r96",
+              "label": "Outputs from multiple solenoid valves must not be plumbed together",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r100-d",
+              "label": "OPERATOR CONSOLE must not attach to ARCADE except per G19",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r97",
+              "label": "Only NI Driver Station software (rev 18.0+) permitted to communicate mode/state",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r98",
+              "label": "OPERATOR CONSOLE must include clearly visible graphic display for DS diagnostics",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r99",
+              "label": "DS device must interface with FMS only via PLAYER STATION Ethernet cable",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            },
+            {
+              "rule": "req.r101",
+              "label": "No wireless communications to/from/within OPERATOR CONSOLE other than ARCADE",
+              "status": "NEEDS_JUDGMENT",
+              "margin": null,
+              "detail": "INSPECTORS judge; when INSPECTION, WHOLE_MATCH",
+              "answers": []
+            }
+          ]
+        }
+      ]
+    },
+    "coverage": [
+      {
+        "reading": null,
+        "findings": [
+          {
+            "rule": "limit.g01-h",
+            "status": "open",
+            "reasons": [
+              "no claim for piece.power-cube COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when MATCH_START"
+            ]
+          },
+          {
+            "rule": "limit.g05",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot EXTENSION (MEASURED; per EACH_ROBOT, from thing.frame-perimeter:OWN, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.g14-pin-duration",
+            "status": "open",
+            "reasons": [
+              "no claim for ach.pinning DURATION (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.g14-separation",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot DISTANCE (MEASURED; per EACH_ROBOT, from thing.robot:OPPONENT, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.g14-repin-wait",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot DURATION (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.g15-block-duration",
+            "status": "open",
+            "reasons": [
+              "no claim for ach.blocking-exchange DURATION (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.g15-clear-distance",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot DISTANCE (MEASURED; per EACH_ROBOT, from zone.exchange-zone:OPPONENT, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.g22",
+            "status": "open",
+            "reasons": [
+              "no claim for piece.power-cube COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r01-minor-protrusion",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.minor-protrusion EXTENSION (MEASURED; per EACH_ROBOT, from thing.frame-perimeter:OWN, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r02",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot EXTENSION (MEASURED; per EACH_ROBOT, from thing.frame-perimeter:OWN, excluding [thing.bumpers:OWN, thing.minor-protrusion:OWN]); when MATCH_START"
+            ]
+          },
+          {
+            "rule": "limit.r03-width",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot-excluding-bumpers WIDTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.minor-protrusion:OWN]); when MATCH_START"
+            ]
+          },
+          {
+            "rule": "limit.r03-depth",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot-excluding-bumpers DEPTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.minor-protrusion:OWN]); when MATCH_START"
+            ]
+          },
+          {
+            "rule": "limit.r03-height",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot HEIGHT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.bumpers:OWN]); when MATCH_START"
+            ]
+          },
+          {
+            "rule": "limit.r05-mass",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot MASS (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.bumpers:OWN, thing.battery:OWN]); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r05-b-cable",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.battery-connector LENGTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r11-total-cost",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot COST (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r12-item-cost",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.component COST (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r23-corner-coverage",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumpers LENGTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r23-corner-gap",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumpers DISTANCE (MEASURED; per EACH_ITEM, from thing.frame-perimeter:OWN, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r24-top",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumpers TOP_ABOVE (MEASURED; per EACH_ROBOT, from thing.carpet, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r24-bottom",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumpers BOTTOM_ABOVE (MEASURED; per EACH_ROBOT, from thing.carpet, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r28-height",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.team-number HEIGHT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r28-stroke",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.team-number WIDTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r29-bumper-mass",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumpers MASS (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r30-a-height",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumper-backing HEIGHT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r30-b-hard-ext",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumper-backing EXTENSION (MEASURED; per EACH_ITEM, from thing.frame-perimeter:OWN, excluding [thing.minor-protrusion:OWN]); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r30-c-noodle-ext",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumper-noodle EXTENSION (MEASURED; per EACH_ITEM, from thing.bumper-backing:OWN, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r32-end-backing",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumper-backing LENGTH (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r32-gap",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.bumper-backing DISTANCE (MEASURED; per EACH_ITEM, from thing.frame-perimeter:OWN, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r33-servo-cost",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.motor-16-pwm-cots-servo COST (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r36-default",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.actuator COUNT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r38-voltage",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.battery VOLTAGE (STATED_BY_MAKER; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r38-mass",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.battery MASS (STATED_BY_MAKER; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r39-current",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.usb-battery-pack CURRENT (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r41-charge-current",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.battery-charger CURRENT (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when ALWAYS"
+            ]
+          },
+          {
+            "rule": "limit.r46-battery-count",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.battery COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r46-pdp-count",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.pdp COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r49-main-breaker-count",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.main-breaker COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r51-voltage",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.custom-circuit VOLTAGE (MEASURED; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r58-breaker-max",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.pdp-breaker CURRENT (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r63-roborio",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.roborio COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r64-radio",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.radio COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r66-bandwidth",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.robot DATA_RATE (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r71-rsl-count",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.rsl COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r81-pressure-rating",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.pneumatic-item PRESSURE (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r85-compressor-count",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.compressor COUNT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r85-compressor-flow",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.compressor FLOW (STATED_BY_MAKER; per EACH_ITEM, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r87-stored-pressure",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.pneumatic-item PRESSURE (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r88-working-pressure",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.pneumatic-item PRESSURE (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r93-relief-valve",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.pneumatic-item PRESSURE (SETTING; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION"
+            ]
+          },
+          {
+            "rule": "limit.r100-a-length",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.operator-console LENGTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r100-b-depth",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.operator-console DEPTH (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "limit.r100-c-height",
+            "status": "open",
+            "reasons": [
+              "no claim for thing.operator-console TOP_ABOVE (MEASURED; per EACH_ROBOT, from thing.carpet, excluding []); when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.s01",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.s05",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.c07",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.c09",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g01-start",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START"
+            ]
+          },
+          {
+            "rule": "req.g01-setup",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START"
+            ]
+          },
+          {
+            "rule": "req.g06",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g07",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g09",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g10",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g11",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g12",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g13",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g16",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g17",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when period.auto, period.teleop"
+            ]
+          },
+          {
+            "rule": "req.g18",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when period.endgame"
+            ]
+          },
+          {
+            "rule": "req.g19-a",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g19-b",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g19-c",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g19-d",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g19-e",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g19-f",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g19-g",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r102",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g20",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g21",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g23",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g24",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.g25",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.a04",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when period.auto"
+            ]
+          },
+          {
+            "rule": "req.h01",
+            "status": "open",
+            "reasons": [
+              "OFFICIALS judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r01",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r06",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r07",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r08",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r09",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r10",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r13",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION"
+            ]
+          },
+          {
+            "rule": "req.r14",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION"
+            ]
+          },
+          {
+            "rule": "req.r15",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION"
+            ]
+          },
+          {
+            "rule": "req.r25",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r26",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION"
+            ]
+          },
+          {
+            "rule": "req.r27",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r28",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r30",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r31",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r33",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r34",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r35",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r36",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r37",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.i01",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r38",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r39",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r40",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when ALWAYS"
+            ]
+          },
+          {
+            "rule": "req.r42",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r43",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r44",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when ALWAYS"
+            ]
+          },
+          {
+            "rule": "req.r45",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when MATCH_START, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r46",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r47",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r48",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r50",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r52",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r53",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r54",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r55",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r56",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r57",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r60",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r61",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r62",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r49",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r58",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r59",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r66",
+            "status": "open",
+            "reasons": [
+              "FIELD_SYSTEM judge; when WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r71",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r65",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r67",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r68",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r69",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r70",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r72",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r73",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r74",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r75",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r76",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r77",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r78",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r79",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r92",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r93",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r80",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r82",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r83",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r84",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r86",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r89",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r90",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r91",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r94",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r95",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r96",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r100-d",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r97",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r98",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r99",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          },
+          {
+            "rule": "req.r101",
+            "status": "open",
+            "reasons": [
+              "INSPECTORS judge; when INSPECTION, WHOLE_MATCH"
+            ]
+          }
+        ]
+      }
+    ],
+    "designIntent": [
+      {
+        "reading": null,
+        "findings": [
+          {
+            "rule": "limit.g05",
+            "status": "PASS",
+            "margin": {
+              "q": "Length",
+              "si": 0.1016,
+              "num": 127,
+              "den": 1250,
+              "base": "m",
+              "shown": "in"
+            },
+            "detail": "when WHOLE_MATCH; if always"
+          },
+          {
+            "rule": "limit.r03-height",
+            "status": "CANNOT_TELL",
+            "margin": null,
+            "detail": "no claim for thing.robot HEIGHT (MEASURED; per EACH_ROBOT, from NOT_APPLICABLE, excluding [thing.bumpers:OWN]); when MATCH_START"
+          },
+          {
+            "rule": "limit.r05-mass",
+            "status": "PASS",
+            "margin": {
+              "q": "Mass",
+              "si": 2.4947584,
+              "num": 194903,
+              "den": 78125,
+              "base": "kg",
+              "shown": "lb"
+            },
+            "detail": "when INSPECTION; if always"
+          }
+        ],
+        "summary": {
+          "pass": 2,
+          "fail": 0,
+          "unresolved": 1
+        }
+      }
+    ],
+    "capacityChecks": [
+      {
+        "piece": "power-cube",
+        "claimed": 1,
+        "stowedTheoreticalMax": 16,
+        "stowedRealisticMax": 4,
+        "theoreticalMax": 16,
+        "realisticMax": 4,
+        "expanded": false,
+        "bellyPackaging": "standard",
+        "bumperContainment": false,
+        "envelopeVolumeM3": 0.585073,
+        "pieceVolumeM3": 0.03600238,
+        "narrowMm": 330.2,
+        "clearHeightMm": 1168.4,
+        "status": "pass",
+        "reason": null
+      }
+    ],
+    "launcherClearance": {
+      "ok": true,
+      "applicable": false,
+      "pieceRadiusM": 0.1651,
+      "turretRotationClearOk": true,
+      "minTurretClearanceM": 1,
+      "turretObstructingStructures": [],
+      "launchClearanceOk": true,
+      "minLaunchClearanceM": 1,
+      "blockedYawRangesDeg": [],
+      "launchObstructingStructures": [],
+      "obstructingStructures": [],
+      "unobstructedCapacityOk": true,
+      "isExpandable": false,
+      "stowedSlotCount": 1,
+      "packedSlotCount": 1,
+      "requiredCapacity": 1,
+      "hopperBoundsM": {
+        "fromM": [
+          -0.3376,
+          -0.3376,
+          0.12
+        ],
+        "toM": [
+          0.3376,
+          0.3376,
+          1.2112
+        ],
+        "wallThicknessM": 0.018,
+        "wallTopsM": {
+          "pos_x": 1.2111999999999998,
+          "neg_x": 1.2111999999999998,
+          "pos_y": 1.2111999999999998,
+          "neg_y": 1.2111999999999998
+        },
+        "keepOutPocket": null
+      },
+      "hopperPanelsM": [
+        {
+          "name": "hopper_floor",
+          "centerM": [
+            0,
+            0,
+            0.111
+          ],
+          "halfSizeM": [
+            0.3556,
+            0.3556,
+            0.009
+          ]
+        },
+        {
+          "name": "hopper_wall_pos_x",
+          "centerM": [
+            0.3466,
+            0,
+            0.6656
+          ],
+          "halfSizeM": [
+            0.009,
+            0.3556,
+            0.5456
+          ]
+        },
+        {
+          "name": "hopper_wall_neg_x",
+          "centerM": [
+            -0.3466,
+            0,
+            0.6656
+          ],
+          "halfSizeM": [
+            0.009,
+            0.3556,
+            0.5456
+          ]
+        },
+        {
+          "name": "hopper_wall_pos_y",
+          "centerM": [
+            0,
+            0.3466,
+            0.6656
+          ],
+          "halfSizeM": [
+            0.3376,
+            0.009,
+            0.5456
+          ]
+        },
+        {
+          "name": "hopper_wall_neg_y",
+          "centerM": [
+            0,
+            -0.3466,
+            0.6656
+          ],
+          "halfSizeM": [
+            0.3376,
+            0.009,
+            0.5456
+          ]
+        }
+      ],
+      "turretMountM": null,
+      "climberMastM": {
+        "name": "climber_mast",
+        "centerM": [
+          0.19,
+          0,
+          0.5463
+        ],
+        "halfSizeM": [
+          0.068,
+          0.14,
+          0.025
+        ],
+        "mastPosLocalM": [
+          0.18,
+          0,
+          0.5
+        ],
+        "reachTravelM": 0.35
+      },
+      "failures": []
+    },
+    "drivetrainAdvisories": [],
+    "massBudget": {
+      "min": 97,
+      "max": 114.5,
+      "minKg": 43.99846,
+      "maxKg": 51.936326,
+      "authoredUnit": "lb",
+      "authoredMin": 97,
+      "authoredMax": 114.5,
+      "label": "assumed",
+      "basis": "44.0-51.9 kg target within 120 lb (54.43 kg) limit; pre-2018 tank range 110-115 lb",
+      "default": false
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "studies": [
+    {
+      "motionId": "endgame-scale",
+      "title": "Scale Ownership Scoring (Elevated ~1.90 m Plate)",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-reach-height-kin.json",
+          "sha256": "30801c80a0dc21f05093844874f4ca4560d923f1c399b80954b50f2b2966cfb6"
+        },
+        {
+          "file": "sweeps/cp2-lift-rate-kin.json",
+          "sha256": "feda21cc07b03e5c803120f5cf0842799a5cfdfa4964969ae76a1b7bb3c32161"
+        },
+        {
+          "file": "sweeps/cp2-drive-speed-kin.json",
+          "sha256": "7ee81d2af0baefd6b42d71798ab58fad3fb4ef37c419bc26461733adcf356771"
+        },
+        {
+          "file": "sweeps/cp2-reach-height-p3d.json",
+          "sha256": "0a4b70f0172e66978fd7b5ccc706828a30422ba4e5ebdf8df1a29ed7ffa24a6b"
+        }
+      ],
+      "replayRunId": "cp2-combo-scale-focus",
+      "curves": [
+        {
+          "id": "scale-reach-height",
+          "pointer": "/outputs/0/place/releaseHeight/max",
+          "label": "Max Placement Release Height",
+          "unit": "m",
+          "betterDirection": "higher",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 0.75,
+              "meanPts": 283,
+              "sePts": 14.364,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.5
+            },
+            {
+              "value": 1.15,
+              "meanPts": 283,
+              "sePts": 14.364,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.5
+            },
+            {
+              "value": 1.65,
+              "meanPts": 283,
+              "sePts": 14.364,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.5
+            },
+            {
+              "value": 2,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            },
+            {
+              "value": 2.35,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            }
+          ],
+          "kneeValue": 0.75,
+          "kneeIndex": 0,
+          "kneeBand": [
+            0.75,
+            1.15
+          ],
+          "kneeStatus": "flat_within_noise",
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 24.33,
+          "dominantBottleneckAtKnee": "travelLoaded",
+          "dominantBottleneckShare": 0.5
+        },
+        {
+          "id": "lift-rate",
+          "pointer": "/outputs/0/place/liftRate/value",
+          "label": "Elevator Lift Rate",
+          "unit": "m/s",
+          "betterDirection": "higher",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 0.6,
+              "meanPts": 298,
+              "sePts": 48.045,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.387
+            },
+            {
+              "value": 1,
+              "meanPts": 337.67,
+              "sePts": 36.306,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.423
+            },
+            {
+              "value": 1.4,
+              "meanPts": 308,
+              "sePts": 21.127,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.428
+            },
+            {
+              "value": 1.8,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            },
+            {
+              "value": 2.4,
+              "meanPts": 281,
+              "sePts": 40.361,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.432
+            }
+          ],
+          "kneeValue": 0.6,
+          "kneeIndex": 0,
+          "kneeBand": [
+            0.6,
+            1
+          ],
+          "kneeStatus": "flat_within_noise",
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 39.67,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.387
+        },
+        {
+          "id": "drive-speed",
+          "pointer": "/drive/topSpeed/value",
+          "label": "Drive Top Speed",
+          "unit": "m/s",
+          "betterDirection": "higher",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 2.6,
+              "meanPts": 334.33,
+              "sePts": 16.586,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.517
+            },
+            {
+              "value": 3.2,
+              "meanPts": 248,
+              "sePts": 19.088,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.51
+            },
+            {
+              "value": 3.8,
+              "meanPts": 343.67,
+              "sePts": 31.125,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.446
+            },
+            {
+              "value": 4.4,
+              "meanPts": 305,
+              "sePts": 42.579,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.421
+            },
+            {
+              "value": 5,
+              "meanPts": 303,
+              "sePts": 18.93,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.472
+            }
+          ],
+          "kneeValue": 2.6,
+          "kneeIndex": 0,
+          "kneeBand": [
+            2.6,
+            3.2
+          ],
+          "kneeStatus": "flat_within_noise",
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 9.34,
+          "dominantBottleneckAtKnee": "travelLoaded",
+          "dominantBottleneckShare": 0.517
+        }
+      ],
+      "narrative": {
+        "summary": "In Tier-1 kinematic 3v3 sweeps (n=3 seeds), placement height shows a flat plateau from 0.75-1.65 m (283.0 pts) followed by a +24.3 pt step-jump at 2.00 m (307.3 pts) matching the 1.902 m Scale plate lip, with zero further gain at 2.35 m. Separate Tier-2 physics3d spot-check confirms the same direction (+28.0 pts: 300.0 at 0.95 m vs 328.0 at 2.35 m). Lift rate and top speed exhibit tug-of-war variance in 3v3 traffic (travelLoaded dominates cycle time), with diminishing returns above moderate speed/lift.",
+        "archetypeImplications": "Keep Scale-capable archetypes at 2.00-2.35 m max release height (guided elevator at 1.4-1.8 m/s) and 3.8-4.4 m/s cruise; low-CG non-Scale specialists cap height at <=0.95 m to save CG and cycle speed on Switch/Vault.",
+        "diminishingReturns": [
+          {
+            "curveId": "scale-reach-height",
+            "pointer": "/outputs/0/place/releaseHeight/max",
+            "thresholdValue": 0.75,
+            "reason": "No scoring gain above the 1.902 m Scale plate lip once 2.00 m release height is cleared (2.00 vs 2.35 m both 307.3 pts in Tier-1 kinematic)."
+          },
+          {
+            "curveId": "lift-rate",
+            "pointer": "/outputs/0/place/liftRate/value",
+            "thresholdValue": 0.6,
+            "reason": "Within 3v3 noise across 0.6-2.4 m/s; faster lift saves <0.5 s per trip relative to loaded transit time."
+          },
+          {
+            "curveId": "drive-speed",
+            "pointer": "/drive/topSpeed/value",
+            "thresholdValue": 2.6,
+            "reason": "Above 3.8 m/s, 3v3 congestion and target switching cap marginal point gain."
+          }
+        ]
+      }
+    },
+    {
+      "motionId": "endgame-alliance-s-switch",
+      "title": "Switch Ownership Tipping & Drivetrain Maneuverability",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-intake-cadence-kin.json",
+          "sha256": "35bc292e4ac729b2a466f91205d467c58fca53291ace4b1b9425441bd2c17010"
+        },
+        {
+          "file": "sweeps/cp2-drivetrain-kin.json",
+          "sha256": "59ab9c9bd5b37782b806ff18efee103a3e89c905d396b31bd607633f5a5ac49d"
+        },
+        {
+          "file": "sweeps/cp2-drivetrain-p3d.json",
+          "sha256": "c882a7db94210f56dd7c31adc985e89de1273340429e089e7ddb0e7666ac36ab"
+        }
+      ],
+      "replayRunId": "cp2-combo-balanced",
+      "curves": [
+        {
+          "id": "intake-cadence",
+          "pointer": "/inputs/0/secondsPerPiece/value",
+          "label": "Cube Intake Cadence",
+          "unit": "s",
+          "betterDirection": "lower",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 1.5,
+              "meanPts": 301,
+              "sePts": 31.628,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.382
+            },
+            {
+              "value": 1.05,
+              "meanPts": 362.33,
+              "sePts": 9.615,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.387
+            },
+            {
+              "value": 0.7,
+              "meanPts": 332.33,
+              "sePts": 8.667,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.418
+            },
+            {
+              "value": 0.45,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            },
+            {
+              "value": 0.25,
+              "meanPts": 350.33,
+              "sePts": 23.674,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.455
+            }
+          ],
+          "kneeValue": 1.05,
+          "kneeIndex": 1,
+          "kneeBand": [
+            0.7,
+            1.5
+          ],
+          "kneeStatus": "resolved",
+          "gainToKneePts": 61.33,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelLoaded",
+          "dominantBottleneckShare": 0.387
+        }
+      ],
+      "narrative": {
+        "summary": "At matched 3.9 m/s top speed, swerve strongly outperforms differential drive in both engines kept strictly separate: +78.7 pts in Tier-1 kinematic (337.0 +/- 12.1 vs 258.3 +/- 42.6, n=3) and +51.0 pts in Tier-2 physics3d confirmation (366.0 vs 315.0, n=1). Cube intake cadence (0.25-1.50 s) varies inside 3v3 traffic noise while remaining dominated by transit time (acquire is <4% of active robot time).",
+        "archetypeImplications": "Favor swerve for primary Switch/Scale cyclers; include differential-drive archetypes explicitly as a lower-cost/lower-complexity trade-off for climbing workhorses and defenders.",
+        "diminishingReturns": [
+          {
+            "curveId": "intake-cadence",
+            "pointer": "/inputs/0/secondsPerPiece/value",
+            "thresholdValue": 1.05,
+            "reason": "Acquire accounts for under 4% of active cycle time; pushing below 0.45-0.70 s yields minimal whole-match gain vs drivetrain maneuverability."
+          }
+        ]
+      }
+    },
+    {
+      "motionId": "score-vault-alliance-station",
+      "title": "Exchange / Vault Power Cube Delivery Cadence",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-release-cadence-kin.json",
+          "sha256": "ebc83b3677d2bed13e23897eb5fca959eea491b05631f1eb83327151ccfa5683"
+        }
+      ],
+      "replayRunId": "cp2-combo-switch-vault",
+      "curves": [
+        {
+          "id": "release-cadence",
+          "pointer": "/outputs/0/secondsPerPiece/value",
+          "label": "Cube Release Cadence",
+          "unit": "s",
+          "betterDirection": "lower",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 1.2,
+              "meanPts": 329.67,
+              "sePts": 44.76,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.426
+            },
+            {
+              "value": 0.8,
+              "meanPts": 301.67,
+              "sePts": 22.879,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.522
+            },
+            {
+              "value": 0.55,
+              "meanPts": 285.67,
+              "sePts": 29.633,
+              "dominantBucket": "travelLoaded",
+              "dominantShare": 0.442
+            },
+            {
+              "value": 0.35,
+              "meanPts": 281,
+              "sePts": 40.361,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.432
+            },
+            {
+              "value": 0.2,
+              "meanPts": 324.67,
+              "sePts": 6.333,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.469
+            }
+          ],
+          "kneeValue": 1.2,
+          "kneeIndex": 0,
+          "kneeBand": [
+            0.8,
+            1.2
+          ],
+          "kneeStatus": "flat_within_noise",
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 0,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.426
+        }
+      ],
+      "narrative": {
+        "summary": "In Tier-1 kinematic 3v3 sweeps (n=3), output release dwell (0.20-1.20 s) is secondary to travel time (deliver is ~3-4% of active robot time) and flat within tug-of-war variance. In Tier-2 physics3d combo replays, rushing Switch+Vault without Scale control dropped BLUE from 328.0 to 301.0 pts while RED climbed from 359.0 to 401.0 pts.",
+        "archetypeImplications": "Vault/Exchange banking is high-value as a complementary role (unlocking LEVITATE +30 pts and FORCE/BOOST Power Ups) rather than abandoning Scale ownership.",
+        "diminishingReturns": [
+          {
+            "curveId": "release-cadence",
+            "pointer": "/outputs/0/secondsPerPiece/value",
+            "thresholdValue": 1.2,
+            "reason": "Release dwell consumes ~3-4% of cycle time; sub-0.35 s ejection gives negligible advantage over transit speed."
+          }
+        ]
+      }
+    },
+    {
+      "motionId": "endgame-climbing",
+      "title": "Endgame 2.13 m Rung Climb vs Platform Park",
+      "evidenceFiles": [
+        {
+          "file": "sweeps/cp2-climb-time-kin.json",
+          "sha256": "3758d5293ddbd672debd849d55804c660f833467db5188df85b6ac0cf1a20c2c"
+        },
+        {
+          "file": "sweeps/cp2-endgame-mode-kin.json",
+          "sha256": "eb2a849cdeec8df2bddba7fe37cac6d50db65160a4dfe22656676814dacd9f6c"
+        },
+        {
+          "file": "sweeps/cp2-endgame-mode-p3d.json",
+          "sha256": "45d5e5ba1fa4556c673fd3bd1281848358a8ea7b37b0bfe4f615abdadcc28c34"
+        }
+      ],
+      "replayRunId": "cp2-combo-balanced",
+      "curves": [
+        {
+          "id": "climb-time",
+          "pointer": "/endgame/climbTime/value",
+          "label": "Rung Climb Time",
+          "unit": "s",
+          "betterDirection": "lower",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 7.2,
+              "meanPts": 295.67,
+              "sePts": 24.251,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.413
+            },
+            {
+              "value": 5.5,
+              "meanPts": 305.67,
+              "sePts": 22.281,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            },
+            {
+              "value": 4,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            },
+            {
+              "value": 2.8,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            },
+            {
+              "value": 1.8,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            }
+          ],
+          "kneeValue": 7.2,
+          "kneeIndex": 0,
+          "kneeBand": [
+            5.5,
+            7.2
+          ],
+          "kneeStatus": "flat_within_noise",
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 11.66,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.413
+        },
+        {
+          "id": "endgame-reach-height",
+          "pointer": "/endgame/reachHeight/value",
+          "label": "Endgame Reach Height (Park vs Rung)",
+          "unit": "m",
+          "betterDirection": "higher",
+          "mode": "kinematic",
+          "points": [
+            {
+              "value": 0.5,
+              "meanPts": 279,
+              "sePts": 20.664,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.401
+            },
+            {
+              "value": 2.2,
+              "meanPts": 307.33,
+              "sePts": 21.866,
+              "dominantBucket": "travelEmpty",
+              "dominantShare": 0.399
+            }
+          ],
+          "kneeValue": 0.5,
+          "kneeIndex": 0,
+          "kneeBand": [
+            0.5,
+            2.2
+          ],
+          "kneeStatus": "flat_within_noise",
+          "gainToKneePts": 0,
+          "marginalGainBeyondKneePts": 28.33,
+          "dominantBottleneckAtKnee": "travelEmpty",
+          "dominantBottleneckShare": 0.401
+        }
+      ],
+      "narrative": {
+        "summary": "Reaching the 2.13 m Rung (2.20 m reach) vs Platform Park (0.50 m reach) adds +28.3 pts in Tier-1 kinematic (307.3 +/- 21.9 vs 279.0 +/- 20.7, n=3) and +73.0 pts in Tier-2 physics3d spot-check (328.0 vs 255.0, n=1). Climb duration from 1.8 s to 4.0 s is completely flat at 307.3 pts, tapering at 5.5 s (305.7) and 7.2 s (295.7).",
+        "archetypeImplications": "Target <=4.0 s winch climb time (aligned with pre-2018 median 3.32 s) on climbing archetypes; do not over-invest motor power chasing sub-2 s climbs.",
+        "diminishingReturns": [
+          {
+            "curveId": "climb-time",
+            "pointer": "/endgame/climbTime/value",
+            "thresholdValue": 7.2,
+            "reason": "Climb durations from 1.8-4.0 s earn identical match score (307.3 pts); losses begin past 4.0-5.5 s."
+          },
+          {
+            "curveId": "endgame-reach-height",
+            "pointer": "/endgame/reachHeight/value",
+            "thresholdValue": 0.5,
+            "reason": "Enabling 2.13 m Rung reach unlocks the full +25 pt climb-over-park differential plus FACE THE BOSS RP progression."
+          }
+        ]
+      }
+    }
+  ]
+}

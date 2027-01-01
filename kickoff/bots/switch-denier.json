@@ -1,0 +1,203 @@
+{
+  "schema": "frc-design-kernel/concept@1",
+  "id": "switch-denier",
+  "name": "Counter-Defense Switch Denier",
+  "basis": "Heavy low-CG differential defender disrupting opponent Switch and Exchange lanes; falls back to Platform park in endgame.",
+  "body": {
+    "frameLength": {
+      "value": 0.71,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within 3.048 m (120 in) frame perimeter limit"
+    },
+    "frameWidth": {
+      "value": 0.71,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within 3.048 m (120 in) frame perimeter limit"
+    },
+    "bumper": {
+      "value": 0.08,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard bumper depth"
+    },
+    "stowedHeight": {
+      "value": 0.7,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within 1.397 m (55 in) starting height limit"
+    },
+    "maxHeight": {
+      "value": 0.95,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "No in-play height limit in 2018; starting limit 1.397 m"
+    },
+    "maxReach": {
+      "value": 0.3,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Within horizontal extension limit"
+    },
+    "groundClearance": {
+      "value": 0.05,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Standard carpet clearance"
+    }
+  },
+  "mass": {
+    "min": 49.0,
+    "max": 54.0,
+    "unit": "kg",
+    "label": "assumed",
+    "basis": "Within 54.43 kg (120 lb) limit; pre-2018 range 110-115 lb"
+  },
+  "drive": {
+    "type": "differential",
+    "topSpeed": {
+      "value": 3.8,
+      "unit": "m/s",
+      "label": "assumed",
+      "basis": "Within pre-2018 1.83-5.97 m/s envelope"
+    },
+    "accel": {
+      "value": 4.0,
+      "unit": "m/s2",
+      "label": "assumed",
+      "basis": "Carpet traction limited acceleration"
+    },
+    "rotation": {
+      "value": 230.0,
+      "unit": "deg/s",
+      "label": "assumed",
+      "basis": "Loaded yaw rate"
+    }
+  },
+  "inputs": [
+    {
+      "id": "cube-in",
+      "face": "front",
+      "pieces": [
+        "power-cube"
+      ],
+      "width": {
+        "value": 0.5,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Roller-contact intake aperture for 0.33 m cube"
+      },
+      "extension": {
+        "value": 0.16,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Intake deployment reach"
+      },
+      "headingTolerance": {
+        "value": 35.0,
+        "unit": "deg",
+        "label": "assumed",
+        "basis": "Acquisition heading tolerance"
+      },
+      "secondsPerPiece": {
+        "value": 0.65,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Within pre-2018 box pickup envelope (0.4-1.7 s)"
+      },
+      "requiresStop": false,
+      "acquireHeight": {
+        "min": 0.0,
+        "max": 0.41,
+        "unit": "m",
+        "label": "assumed",
+        "basis": "Floor cube acquisition band"
+      }
+    }
+  ],
+  "storage": {
+    "capacity": {
+      "power-cube": {
+        "value": 1.0,
+        "unit": "pieces",
+        "label": "assumed",
+        "basis": "In-play per-robot possession limit (1 POWER CUBE)"
+      }
+    },
+    "transferTime": {
+      "value": 0.18,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Internal handoff latency"
+    }
+  },
+  "outputs": [
+    {
+      "id": "cube-place",
+      "face": "front",
+      "kind": "place",
+      "pieces": [
+        "power-cube"
+      ],
+      "secondsPerPiece": {
+        "value": 0.45,
+        "unit": "s",
+        "label": "assumed",
+        "basis": "Within pre-2018 box release envelope (0.3-0.7 s)"
+      },
+      "requiresStop": true,
+      "successFraction": {
+        "value": 0.94,
+        "unit": "1",
+        "label": "assumed",
+        "basis": "Placement reliability"
+      },
+      "place": {
+        "standOff": {
+          "min": 0.05,
+          "max": 0.28,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Placement standoff clearance"
+        },
+        "headingTolerance": {
+          "value": 15.0,
+          "unit": "deg",
+          "label": "assumed",
+          "basis": "Placement heading tolerance"
+        },
+        "releaseHeight": {
+          "min": 0.18,
+          "max": 0.85,
+          "unit": "m",
+          "label": "assumed",
+          "basis": "Vertical placement envelope"
+        },
+        "liftRate": {
+          "value": 1.1,
+          "unit": "m/s",
+          "label": "assumed",
+          "basis": "Guided elevator speed (pre-2018 0.46-1.7 s lift envelope)"
+        }
+      }
+    }
+  ],
+  "concurrency": {
+    "intakeWhileScoring": false
+  },
+  "endgame": {
+    "climbTime": {
+      "value": 2.0,
+      "unit": "s",
+      "label": "assumed",
+      "basis": "Within pre-2018 winch climb envelope (1.67-7.6 s, median 3.32 s)"
+    },
+    "reachHeight": {
+      "value": 0.5,
+      "unit": "m",
+      "label": "assumed",
+      "basis": "Endgame vertical reach height"
+    }
+  }
+}

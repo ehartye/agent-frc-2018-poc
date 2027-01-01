@@ -1,0 +1,33 @@
+{
+  "season": "2018",
+  "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+  "proposals": [
+    {
+      "id": "vault-and-climb",
+      "file": "../proposals/vault-and-climb.json",
+      "result": "../proposals/vault-and-climb.result.json",
+      "verdict": "PASS",
+      "scores": { "BLUE": 150.0, "RED": 95.0 },
+      "rankingPoints": { "BLUE": 3.0, "RED": 0.0 },
+      "note": "Discrete Power Cube placements (9 BLUE, 3 RED), AUTO-RUN, LEVITATE, climbs, and parks pass supply and clock conservation (13% BLUE / 7% RED clock)."
+    },
+    {
+      "id": "auto-quest-face-boss",
+      "file": "../proposals/auto-quest-face-boss.json",
+      "result": "../proposals/auto-quest-face-boss.result.json",
+      "verdict": "TIGHT",
+      "scores": { "BLUE": 132.0, "RED": 105.0 },
+      "rankingPoints": { "BLUE": 4.0, "RED": 1.0 },
+      "note": "Verifies both AUTO QUEST and FACE THE BOSS RPs (7% BLUE / 3% RED clock). WARN uncredited-count is expected for ach.switch-owned-auto-end because it is an RP prerequisite rather than a directly paid line."
+    },
+    {
+      "id": "scale-switch-vs-vault-climb",
+      "file": "../proposals/scale-switch-vs-vault-climb.json",
+      "result": "../proposals/scale-switch-vs-vault-climb.result.json",
+      "verdict": "PASS",
+      "scores": { "BLUE": 380.0, "RED": 200.0 },
+      "rankingPoints": { "BLUE": 3.0, "RED": 0.0 },
+      "note": "Passive ownership-second rows and FMS activation states require 0.0 active robot-s under agent-frc v0.235.0; discrete Vault cubes (9 each) plus climb/auto-run pass supply and clock conservation (13% clock)."
+    }
+  ]
+}

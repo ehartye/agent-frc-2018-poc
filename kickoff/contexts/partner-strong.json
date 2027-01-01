@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partner-strong",
+  "name": "Strong Scale + Climb Partners (Elite)",
+  "basis": "B2 and B3 are both strong climbing Scale robots (elite drivers). Tests endgame/LEVITATE cap saturation and Scale diminishing returns.",
+  "slots": {
+    "B2": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "elite",
+      "archetypeId": "scale-switch-cycler"
+    },
+    "B3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "elite",
+      "archetypeId": "scale-rung-climber"
+    },
+    "R1": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-switch-cycler"
+    },
+    "R2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "switch-vault-banker"
+    },
+    "R3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-rung-climber"
+    }
+  }
+}

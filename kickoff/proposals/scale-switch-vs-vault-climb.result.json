@@ -1,0 +1,183 @@
+{
+  "schema": "agent-frc/proposal-check-result@1",
+  "proposalId": "scale-switch-vs-vault-climb",
+  "title": "Whiteboard: Switch/Scale ownership + Vault Power Ups vs Exchange/Vault focus",
+  "season": "2018",
+  "level": "QUALIFICATION",
+  "verdict": "PASS",
+  "officialScore": {
+    "RED": {
+      "matchPoints": 200.0,
+      "rankingPoints": 0.0,
+      "result": "LOSS",
+      "reached": [
+        "ach.three-auto-runs"
+      ],
+      "lines": [
+        {
+          "id": "award.auto-run",
+          "label": "AUTO-RUN",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.climbing",
+          "label": "CLIMBING",
+          "amount": "30 match points"
+        },
+        {
+          "id": "award.levitate",
+          "label": "LEVITATE free climb",
+          "amount": "30 match points"
+        },
+        {
+          "id": "award.switch-sec-auto",
+          "label": "SWITCH OWNERSHIP per second (AUTO)",
+          "amount": "10 match points"
+        },
+        {
+          "id": "award.switch-sec-teleop",
+          "label": "SWITCH OWNERSHIP per second (TELEOP)",
+          "amount": "40 match points"
+        },
+        {
+          "id": "award.scale-sec-teleop",
+          "label": "SCALE OWNERSHIP per second (TELEOP)",
+          "amount": "25 match points"
+        },
+        {
+          "id": "award.vault-force",
+          "label": "VAULT POWER CUBE (FORCE)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.vault-boost",
+          "label": "VAULT POWER CUBE (BOOST)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.vault-levitate",
+          "label": "VAULT POWER CUBE (LEVITATE)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.parking",
+          "label": "PARKING",
+          "amount": "5 match points"
+        }
+      ],
+      "notes": [
+        "store.vault-force: 3 put in, 0 used",
+        "store.vault-boost: 3 put in, 0 used",
+        "store.vault-levitate: 3 put in, 3 used"
+      ]
+    },
+    "BLUE": {
+      "matchPoints": 380.0,
+      "rankingPoints": 3.0,
+      "result": "WIN",
+      "reached": [
+        "ach.three-auto-runs",
+        "ach.face-the-boss",
+        "ach.win"
+      ],
+      "lines": [
+        {
+          "id": "award.auto-run",
+          "label": "AUTO-RUN",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.climbing",
+          "label": "CLIMBING",
+          "amount": "60 match points"
+        },
+        {
+          "id": "award.levitate",
+          "label": "LEVITATE free climb",
+          "amount": "30 match points"
+        },
+        {
+          "id": "award.switch-sec-auto",
+          "label": "SWITCH OWNERSHIP per second (AUTO)",
+          "amount": "20 match points"
+        },
+        {
+          "id": "award.switch-sec-teleop",
+          "label": "SWITCH OWNERSHIP per second (TELEOP)",
+          "amount": "95 match points"
+        },
+        {
+          "id": "award.scale-sec-auto",
+          "label": "SCALE OWNERSHIP per second (AUTO)",
+          "amount": "10 match points"
+        },
+        {
+          "id": "award.scale-sec-teleop",
+          "label": "SCALE OWNERSHIP per second (TELEOP)",
+          "amount": "105 match points"
+        },
+        {
+          "id": "award.vault-force",
+          "label": "VAULT POWER CUBE (FORCE)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.vault-boost",
+          "label": "VAULT POWER CUBE (BOOST)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.vault-levitate",
+          "label": "VAULT POWER CUBE (LEVITATE)",
+          "amount": "15 match points"
+        },
+        {
+          "id": "award.face-the-boss",
+          "label": "FACE THE BOSS RP",
+          "amount": "1 ranking points"
+        },
+        {
+          "id": "award.win",
+          "label": "Win RP",
+          "amount": "2 ranking points"
+        }
+      ],
+      "notes": [
+        "store.vault-force: 3 put in, 0 used",
+        "store.vault-boost: 3 put in, 0 used",
+        "store.vault-levitate: 3 put in, 3 used"
+      ]
+    }
+  },
+  "incompleteRules": [],
+  "untoldTotals": [],
+  "conservation": {
+    "verdict": "PASS",
+    "robotsPerAlliance": 3,
+    "activeClockS": 150.0,
+    "defaultTripS": 4.98,
+    "defaultPiecesPerTrip": 1.0,
+    "defaultMinCycleS": 4.98,
+    "alliances": {
+      "BLUE": {
+        "proposedPieces": 9,
+        "finiteSupplyBound": 60,
+        "recycledStock": false,
+        "inventoryTurnovers": 0.15,
+        "requiredRobotS": 59.79,
+        "availableRobotS": 450.0,
+        "clockUtilization": 0.133
+      },
+      "RED": {
+        "proposedPieces": 9,
+        "finiteSupplyBound": 60,
+        "recycledStock": false,
+        "inventoryTurnovers": 0.15,
+        "requiredRobotS": 59.79,
+        "availableRobotS": 450.0,
+        "clockUtilization": 0.133
+      }
+    },
+    "findings": []
+  }
+}

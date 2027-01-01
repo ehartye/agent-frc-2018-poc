@@ -1,0 +1,517 @@
+{
+  "scenarioId": "power-up-2018",
+  "mode": "physics3d",
+  "summary": {
+    "mode": "physics3d",
+    "elapsedSolverS": 11.702,
+    "blueMatchPoints": 192.0,
+    "redMatchPoints": 0.0,
+    "blueRankingPoints": 2.0,
+    "redRankingPoints": 0.0,
+    "creditCounts": {
+      "ach.auto-run": 1,
+      "ach.climbing": 1,
+      "ach.scale-ownership-est": 1,
+      "ach.scale-ownership-sec": 145
+    },
+    "placedCounts": {
+      "B1": 22
+    },
+    "capturedCounts": {
+      "B1": 22
+    },
+    "shotCounts": {
+      "B1": 22
+    },
+    "climbs": {
+      "B1": [
+        {
+          "period": "TELEOP",
+          "targetKey": "thing.rung blue 1",
+          "levelRank": 1,
+          "latchedAtS": 141.7,
+          "unlatchedAtS": null,
+          "awardId": "award.climbing"
+        }
+      ]
+    },
+    "latchedAtS": {
+      "B1": 141.7
+    },
+    "violationCount": 1,
+    "peakPitchDeg": {
+      "B1": 10.48
+    },
+    "sustainedPitchSec": {
+      "B1": 0.0
+    },
+    "peakUprightHeightM": {
+      "B1": 2.0722
+    },
+    "selfHitCount": {
+      "B1": 0
+    },
+    "shotObstructedBySelf": {
+      "B1": false
+    },
+    "timeBuckets": {
+      "B1": {
+        "travelEmptyS": 66.6,
+        "acquireS": 2.4,
+        "travelLoadedS": 59.4,
+        "windowWaitS": 0.0,
+        "deliverS": 6.6,
+        "defendS": 0.0,
+        "endgameS": 15.0,
+        "idleOrDisabledS": 0.1,
+        "travelEmptyPct": 44.4,
+        "acquirePct": 1.6,
+        "travelLoadedPct": 39.6,
+        "windowWaitPct": 0.0,
+        "deliverPct": 4.4,
+        "defendPct": 0.0,
+        "endgamePct": 10.0,
+        "trafficEscapes": 0,
+        "confirmTimeouts": 0,
+        "doubleCommits": 0,
+        "hesitations": 0,
+        "pinResets": 0,
+        "corridorBlocks": 0,
+        "noSolutions": 0,
+        "launchZoneRefusals": 0,
+        "obstacleOverlapFrames": 0,
+        "robotOverlapFrames": 0,
+        "ceilingEscapes": 0,
+        "routeLimitBlocks": 0,
+        "avgSecPerDeliveredPiece": 6.82
+      }
+    },
+    "matchQc": {
+      "passed": false,
+      "status": "FAIL",
+      "failureCount": 1,
+      "warningCount": 0,
+      "failures": [
+        {
+          "code": "solo_expectation_audit_failed",
+          "robot": "B1",
+          "detail": "FAIL (expected_vs_actual_unexplained): actual 192.0 pts vs expected 83.9 [58.7, 109.1] (ramp 100% (2/2))."
+        }
+      ],
+      "warnings": [],
+      "areaCoverage": {
+        "BLUE": {
+          "zone.alliance-half blue 1": {
+            "pieces": 9,
+            "share": 0.45,
+            "policyBots": [
+              "B1"
+            ],
+            "captured": 4,
+            "visited": true
+          },
+          "zone.power-cube-zone blue 1": {
+            "pieces": 10,
+            "share": 0.5,
+            "policyBots": [
+              "B1"
+            ],
+            "captured": 9,
+            "visited": true
+          }
+        }
+      },
+      "pathOscillation": {
+        "B1": {
+          "sharpReversals": 14,
+          "uncommandedReversals": 3,
+          "oscillationDetected": false,
+          "worst4sPathM": 0.0,
+          "worst4sNetM": 0.0
+        }
+      },
+      "retrievalSweep": {
+        "B1": {
+          "collectExits": 22,
+          "meanFillAtExit": 0.955
+        }
+      },
+      "humanPlayers": {
+        "mannequinAlliances": [
+          "BLUE"
+        ],
+        "activatedHumanIds": [
+          "hp-blue-1"
+        ],
+        "minInwardFacingDot": 0.626
+      },
+      "peakPitchDeg": {
+        "B1": 10.48
+      },
+      "missedShots": {
+        "B1": {
+          "total": 0,
+          "accuracyRollMiss": 0,
+          "rimOrWallCollision": 0
+        }
+      },
+      "selfHitCount": {
+        "B1": 0
+      },
+      "shotObstructedBySelf": {
+        "B1": false
+      },
+      "soloCycleReport": {
+        "botId": "B1",
+        "mode": "physics3d",
+        "durationS": 150.0,
+        "passed": true,
+        "stages": [
+          {
+            "stage": "acquire",
+            "status": "ok",
+            "count": 4,
+            "timeS": 2.4,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": [
+              72.6,
+              91.8,
+              106.5,
+              114.0
+            ]
+          },
+          {
+            "stage": "transit_out",
+            "status": "ok",
+            "count": 22,
+            "timeS": 66.6,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": [
+              4.5,
+              8.7,
+              11.4,
+              15.3,
+              19.5,
+              25.5,
+              33.3,
+              41.1,
+              48.6,
+              57.3,
+              67.2,
+              78.0,
+              86.4,
+              91.5,
+              93.3,
+              103.5,
+              112.2,
+              112.8,
+              115.8,
+              118.8,
+              124.2,
+              130.2
+            ]
+          },
+          {
+            "stage": "window_wait",
+            "status": "ok",
+            "count": 0,
+            "timeS": 0.0,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": []
+          },
+          {
+            "stage": "aim_solve",
+            "status": "ok",
+            "count": 22,
+            "timeS": 0.0,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": [
+              4.2,
+              8.4,
+              11.1,
+              15.0,
+              19.2,
+              25.2,
+              33.0,
+              40.8,
+              48.3,
+              57.0,
+              66.9,
+              77.7,
+              86.1,
+              91.2,
+              93.0,
+              103.2,
+              111.9,
+              112.5,
+              115.5,
+              118.5,
+              123.9,
+              129.9
+            ]
+          },
+          {
+            "stage": "deliver",
+            "status": "ok",
+            "count": 22,
+            "timeS": 6.6,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": [
+              4.2,
+              8.4,
+              11.1,
+              15.0,
+              19.2,
+              25.2,
+              33.0,
+              40.8,
+              48.3,
+              57.0,
+              66.9,
+              77.7,
+              86.1,
+              91.2,
+              93.0,
+              103.2,
+              111.9,
+              112.5,
+              115.5,
+              118.5,
+              123.9,
+              129.9
+            ]
+          },
+          {
+            "stage": "transit_back",
+            "status": "ok",
+            "count": 22,
+            "timeS": 59.4,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": [
+              0.0,
+              6.9,
+              9.9,
+              13.2,
+              17.4,
+              22.5,
+              29.7,
+              37.8,
+              44.7,
+              53.4,
+              62.4,
+              73.2,
+              81.6,
+              89.4,
+              92.4,
+              99.6,
+              107.4,
+              114.3,
+              117.0,
+              121.5,
+              127.2,
+              134.1
+            ]
+          },
+          {
+            "stage": "endgame",
+            "status": "ok",
+            "count": 1,
+            "timeS": 15.0,
+            "failureCodes": [],
+            "rootHints": [],
+            "sampleTimestampsS": [
+              135.0
+            ]
+          }
+        ],
+        "failureCodes": [],
+        "rootHints": [],
+        "pathOscillation": {
+          "sharpReversals": 14,
+          "uncommandedReversals": 3,
+          "oscillationDetected": false,
+          "worst4sPathM": 0.0,
+          "worst4sNetM": 0.0
+        },
+        "summary": {
+          "blueMatchPoints": 192.0,
+          "redMatchPoints": 0.0,
+          "captured": 22,
+          "shots": 22,
+          "openingPassages": 0,
+          "missedShots": {
+            "total": 0,
+            "accuracyRollMiss": 0,
+            "rimOrWallCollision": 0
+          },
+          "peakPitchDeg": 10.48,
+          "matchQcPassed": true
+        },
+        "expectedSolo": {
+          "botId": "B1",
+          "expectedTotalPts": 83.9,
+          "expectedRangePts": [
+            58.7,
+            109.1
+          ],
+          "expectedAutoPiecePts": 7.7,
+          "expectedTeleopPiecePts": 46.2,
+          "expectedHumanDirectPts": 0,
+          "expectedClimbPts": 30.0,
+          "expectedCycles": 13.03,
+          "primaryCorridorTag": "direct",
+          "roundTripTravelS": 4.44,
+          "minPhysicalAcquireSPerPiece": 0.5,
+          "effectiveFireSPerPiece": 0.8011
+        },
+        "soloAudit": {
+          "runId": null,
+          "studyId": null,
+          "contextId": null,
+          "candidateId": "B1",
+          "botId": "B1",
+          "expectedTotalPts": 83.9,
+          "expectedRangePts": [
+            58.7,
+            109.1
+          ],
+          "actualTotalPts": 192.0,
+          "deltaPts": 108.1,
+          "autoPts": 27.0,
+          "teleopPts": 165.0,
+          "climbPts": 30.0,
+          "humanPts": 0,
+          "captured": 22,
+          "shots": 22,
+          "placed": 22,
+          "banked": 0,
+          "primaryLane": "direct",
+          "laneSummary": "ramp 100% (2/2)",
+          "sharpReversals": 14,
+          "uncommandedReversals": 3,
+          "minInwardFacingDot": 0.626,
+          "mannequinAlliances": [
+            "BLUE"
+          ],
+          "serialIntakeOk": true,
+          "pathSmoothnessOk": true,
+          "laneFidelityOk": true,
+          "climbDockingOk": true,
+          "routeExercisedOk": true,
+          "humanPlayersOk": true,
+          "expectedVsActualExplainedOk": false,
+          "allChecksPassed": false,
+          "failureCodes": [
+            "expected_vs_actual_unexplained"
+          ],
+          "explanation": "FAIL (expected_vs_actual_unexplained): actual 192.0 pts vs expected 83.9 [58.7, 109.1] (ramp 100% (2/2))."
+        }
+      }
+    },
+    "soloAudit": {
+      "runId": null,
+      "studyId": null,
+      "contextId": null,
+      "candidateId": "B1",
+      "botId": "B1",
+      "expectedTotalPts": 83.9,
+      "expectedRangePts": [
+        58.7,
+        109.1
+      ],
+      "actualTotalPts": 192.0,
+      "deltaPts": 108.1,
+      "autoPts": 27.0,
+      "teleopPts": 165.0,
+      "climbPts": 30.0,
+      "humanPts": 0,
+      "captured": 22,
+      "shots": 22,
+      "placed": 22,
+      "banked": 0,
+      "primaryLane": "direct",
+      "laneSummary": "ramp 100% (2/2)",
+      "sharpReversals": 14,
+      "uncommandedReversals": 3,
+      "minInwardFacingDot": 0.626,
+      "mannequinAlliances": [
+        "BLUE"
+      ],
+      "serialIntakeOk": true,
+      "pathSmoothnessOk": true,
+      "laneFidelityOk": true,
+      "climbDockingOk": true,
+      "routeExercisedOk": true,
+      "humanPlayersOk": true,
+      "expectedVsActualExplainedOk": false,
+      "allChecksPassed": false,
+      "failureCodes": [
+        "expected_vs_actual_unexplained"
+      ],
+      "explanation": "FAIL (expected_vs_actual_unexplained): actual 192.0 pts vs expected 83.9 [58.7, 109.1] (ramp 100% (2/2))."
+    },
+    "awardLines": {
+      "BLUE": {
+        "award.auto-run": 5.0,
+        "award.climbing": 30.0,
+        "award.scale-est-auto": 2.0,
+        "award.scale-sec-auto": 20.0,
+        "award.scale-sec-teleop": 135.0,
+        "award.win": 2.0
+      },
+      "RED": {}
+    },
+    "matchPointLines": {
+      "BLUE": [
+        {
+          "row": "award.auto-run",
+          "term": "AUTO-RUN",
+          "label": "AUTO-RUN",
+          "si": 5.0
+        },
+        {
+          "row": "award.climbing",
+          "term": "CLIMBING",
+          "label": "CLIMBING",
+          "si": 30.0
+        },
+        {
+          "row": "award.scale-est-auto",
+          "term": "{'not_stated': 'the manual prints no name for it'}",
+          "label": "SCALE OWNERSHIP established (AUTO)",
+          "si": 2.0
+        },
+        {
+          "row": "award.scale-sec-auto",
+          "term": "SCALE",
+          "label": "SCALE OWNERSHIP per second (AUTO)",
+          "si": 20.0
+        },
+        {
+          "row": "award.scale-sec-teleop",
+          "term": "SCALE",
+          "label": "SCALE OWNERSHIP per second (TELEOP)",
+          "si": 135.0
+        }
+      ],
+      "RED": []
+    },
+    "rankingPointLines": {
+      "BLUE": [
+        {
+          "row": "award.win",
+          "term": "Win",
+          "label": "Win RP",
+          "si": 2.0
+        }
+      ],
+      "RED": []
+    }
+  }
+}

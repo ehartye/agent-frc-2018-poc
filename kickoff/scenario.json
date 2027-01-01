@@ -1,0 +1,357 @@
+{
+  "id": "power-up-2018",
+  "title": "2018 FIRST POWER UP Conceptual Scenario",
+  "scope": "curated-2018-cp2",
+  "season": "2018",
+  "corridorGraph": "corridor-graph.json",
+  "nativeAreas": [
+    "zone.power-cube-zone blue 1",
+    "zone.power-cube-zone red 1",
+    "zone.exchange-zone blue 1",
+    "zone.exchange-zone red 1",
+    "zone.portal blue 1",
+    "zone.portal blue 2",
+    "zone.portal red 1",
+    "zone.portal red 2",
+    "zone.null-territory blue 1",
+    "zone.null-territory red 1",
+    "zone.alliance-half blue 1",
+    "zone.alliance-half red 1",
+    "zone.platform-zone blue 1",
+    "zone.platform-zone red 1",
+    "zone.field none 1",
+    "zone.alliance-station blue 1",
+    "zone.alliance-station red 1"
+  ],
+  "robots": [
+    {
+      "id": "B1",
+      "alliance": "BLUE",
+      "slot": 1,
+      "bot": "bots/scale-switch-cycler.json",
+      "behavior": "behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "startXY": [
+        5.45,
+        -1.15
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "B2",
+      "alliance": "BLUE",
+      "slot": 2,
+      "bot": "bots/switch-vault-banker.json",
+      "behavior": "behaviors/cycler-park.json",
+      "driver": "veteran",
+      "startXY": [
+        5.45,
+        0.0
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "B3",
+      "alliance": "BLUE",
+      "slot": 3,
+      "bot": "bots/scale-rung-climber.json",
+      "behavior": "behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "startXY": [
+        5.45,
+        1.15
+      ],
+      "startYawRad": 3.1416
+    },
+    {
+      "id": "R1",
+      "alliance": "RED",
+      "slot": 1,
+      "bot": "bots/scale-switch-cycler.json",
+      "behavior": "behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "startXY": [
+        -5.45,
+        -1.15
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R2",
+      "alliance": "RED",
+      "slot": 2,
+      "bot": "bots/switch-vault-banker.json",
+      "behavior": "behaviors/cycler-park.json",
+      "driver": "veteran",
+      "startXY": [
+        -5.45,
+        0.0
+      ],
+      "startYawRad": 0.0
+    },
+    {
+      "id": "R3",
+      "alliance": "RED",
+      "slot": 3,
+      "bot": "bots/scale-rung-climber.json",
+      "behavior": "behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "startXY": [
+        -5.45,
+        1.15
+      ],
+      "startYawRad": 0.0
+    }
+  ],
+  "stock": "season",
+  "staffedSupplies": "season",
+  "preload": "season",
+  "scoringTargets": {
+    "BLUE": [
+      {
+        "targetId": "blue-scale-1",
+        "mode": "place",
+        "supportKey": "thing.scale-plate none 1",
+        "centerXYZ": [
+          0.0,
+          1.827,
+          1.902
+        ],
+        "shootXY": [
+          1.15,
+          1.827
+        ],
+        "priority": 4.0,
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "targetId": "blue-switch-1",
+        "mode": "place",
+        "supportKey": "thing.switch-plate blue 1",
+        "centerXYZ": [
+          3.962,
+          1.368,
+          0.61
+        ],
+        "shootXY": [
+          3.962,
+          2.518
+        ],
+        "priority": 3.0,
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "targetId": "blue-exchange",
+        "mode": "place",
+        "supportKey": "thing.exchange blue 1",
+        "centerXYZ": [
+          8.389,
+          -0.921,
+          0.25
+        ],
+        "shootXY": [
+          7.45,
+          -0.921
+        ],
+        "priority": 2.5,
+        "afterScore": "leave",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "targetId": "red-switch-1",
+        "mode": "place",
+        "supportKey": "thing.switch-plate red 1",
+        "centerXYZ": [
+          -3.963,
+          1.368,
+          0.61
+        ],
+        "shootXY": [
+          -3.963,
+          2.518
+        ],
+        "priority": 1.2,
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      }
+    ],
+    "RED": [
+      {
+        "targetId": "red-scale-2",
+        "mode": "place",
+        "supportKey": "thing.scale-plate none 2",
+        "centerXYZ": [
+          0.0,
+          -1.827,
+          1.902
+        ],
+        "shootXY": [
+          -1.15,
+          -1.827
+        ],
+        "priority": 4.0,
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "targetId": "red-switch-2",
+        "mode": "place",
+        "supportKey": "thing.switch-plate red 2",
+        "centerXYZ": [
+          -3.962,
+          -1.368,
+          0.61
+        ],
+        "shootXY": [
+          -3.962,
+          -2.518
+        ],
+        "priority": 3.0,
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "targetId": "red-exchange",
+        "mode": "place",
+        "supportKey": "thing.exchange red 1",
+        "centerXYZ": [
+          -8.389,
+          0.921,
+          0.25
+        ],
+        "shootXY": [
+          -7.45,
+          0.921
+        ],
+        "priority": 2.5,
+        "afterScore": "leave",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      },
+      {
+        "targetId": "blue-switch-2",
+        "mode": "place",
+        "supportKey": "thing.switch-plate blue 2",
+        "centerXYZ": [
+          3.963,
+          -1.368,
+          0.61
+        ],
+        "shootXY": [
+          3.963,
+          -2.518
+        ],
+        "priority": 1.2,
+        "afterScore": "rest",
+        "pieceKinds": [
+          "piece.power-cube"
+        ]
+      }
+    ]
+  },
+  "endgameTargets": {
+    "BLUE": [
+      {
+        "key": "thing.rung blue 1",
+        "approachXY": [
+          1.15,
+          0.0
+        ],
+        "targetXYZ": [
+          0.4615,
+          0.0,
+          2.1125
+        ],
+        "periods": [
+          "TELEOP"
+        ],
+        "pointsByPeriod": {
+          "TELEOP": 30.0
+        },
+        "minReachHeightM": 2.1125,
+        "stepReachM": 2.1125,
+        "requiredBumperBottomM": 0.1151,
+        "liftBodyBottomM": 0.12,
+        "levelRank": 1,
+        "endsXYZ": [
+          [
+            0.4615,
+            -0.1651,
+            2.1125
+          ],
+          [
+            0.4615,
+            0.1651,
+            2.1125
+          ]
+        ],
+        "awardIds": [
+          "award.climbing",
+          "award.parking"
+        ],
+        "ladderKeys": [
+          "thing.rung blue 1"
+        ]
+      }
+    ],
+    "RED": [
+      {
+        "key": "thing.rung red 1",
+        "approachXY": [
+          -1.15,
+          0.0
+        ],
+        "targetXYZ": [
+          -0.4615,
+          0.0,
+          2.1125
+        ],
+        "periods": [
+          "TELEOP"
+        ],
+        "pointsByPeriod": {
+          "TELEOP": 30.0
+        },
+        "minReachHeightM": 2.1125,
+        "stepReachM": 2.1125,
+        "requiredBumperBottomM": 0.1151,
+        "liftBodyBottomM": 0.12,
+        "levelRank": 1,
+        "endsXYZ": [
+          [
+            -0.4615,
+            -0.1651,
+            2.1125
+          ],
+          [
+            -0.4615,
+            0.1651,
+            2.1125
+          ]
+        ],
+        "awardIds": [
+          "award.climbing",
+          "award.parking"
+        ],
+        "ladderKeys": [
+          "thing.rung red 1"
+        ]
+      }
+    ]
+  }
+}

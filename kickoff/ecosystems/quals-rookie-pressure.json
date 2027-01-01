@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "quals-rookie-pressure",
+  "name": "Week-1 Qualification Pressure (scale-dominance)",
+  "basis": "Tests B1 with the emergent role structure under rookie/erratic human execution faults.",
+  "slots": {
+    "B2": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "archetypeId": "scale-switch-cycler",
+      "driver": "erratic"
+    },
+    "B3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "archetypeId": "scale-rung-climber",
+      "driver": "rookie"
+    },
+    "R1": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "archetypeId": "scale-switch-cycler",
+      "driver": "rookie"
+    },
+    "R2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "archetypeId": "switch-vault-banker",
+      "driver": "rookie"
+    },
+    "R3": {
+      "bot": "../bots/vault-specialist.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "archetypeId": "vault-specialist",
+      "driver": "rookie"
+    }
+  }
+}

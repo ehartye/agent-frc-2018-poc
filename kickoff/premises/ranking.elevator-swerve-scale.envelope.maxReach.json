@@ -1,0 +1,28 @@
+{
+  "id": "ranking.elevator-swerve-scale.envelope.maxReach",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope max horizontal reach 12 in (304.8 mm), labelled assumed: 0.305 m horizontal extension clearing bumpers and plate lip.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      304.8
+    ]
+  },
+  "observes": "envelope.maxReachMm",
+  "betterDirection": "lower",
+  "base": 304.8,
+  "authored": {
+    "value": 12,
+    "unit": "in"
+  }
+}

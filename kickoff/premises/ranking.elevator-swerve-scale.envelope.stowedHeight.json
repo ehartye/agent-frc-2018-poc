@@ -1,0 +1,28 @@
+{
+  "id": "ranking.elevator-swerve-scale.envelope.stowedHeight",
+  "scenario": "elevator-swerve-scale as the focal blue robot in concept study ranking, contexts emergent-champion-mirror, emergent-best-counter, quals-rookie-pressure, counter-defense-denier.",
+  "scenarioId": "ranking",
+  "phase": "conceptual-design",
+  "source": {
+    "file": "kickoff/concept-selection.json"
+  },
+  "category": "geometry",
+  "basis": "Conceptual envelope stowed height 48 in (1219.2 mm), labelled assumed: 1.219 m stowed height inside 55 in (1.397 m) starting height limit.",
+  "unit": "mm",
+  "interfaces": [
+    "robot"
+  ],
+  "criterion": {
+    "range": [
+      0,
+      1219.2
+    ]
+  },
+  "observes": "envelope.stowedHeightMm",
+  "betterDirection": "lower",
+  "base": 1219.2,
+  "authored": {
+    "value": 48,
+    "unit": "in"
+  }
+}

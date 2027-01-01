@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "emergent-best-counter",
+  "name": "Emergent Best Counter (scale-dominance vs vault-switch-rush)",
+  "basis": "Tests B1 inside scale-dominance's partner structure against its strongest empirical counter (vault-switch-rush).",
+  "slots": {
+    "B2": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "archetypeId": "scale-switch-cycler",
+      "driver": "veteran"
+    },
+    "B3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "archetypeId": "scale-rung-climber",
+      "driver": "veteran"
+    },
+    "R1": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "archetypeId": "scale-switch-cycler",
+      "driver": "veteran"
+    },
+    "R2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "archetypeId": "switch-vault-banker",
+      "driver": "veteran"
+    },
+    "R3": {
+      "bot": "../bots/vault-specialist.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "archetypeId": "vault-specialist",
+      "driver": "veteran"
+    }
+  }
+}

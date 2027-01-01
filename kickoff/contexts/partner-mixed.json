@@ -1,0 +1,38 @@
+{
+  "schema": "agent-frc/concept-ecosystem@1",
+  "id": "partner-mixed",
+  "name": "Mixed Partners (1 Scale Climber + 1 Vault Banker)",
+  "basis": "Typical regional mix: B2 handles Scale/Switch+Climb, B3 banks Switch/Vault and parks.",
+  "slots": {
+    "B2": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-rung-climber"
+    },
+    "B3": {
+      "bot": "../bots/vault-specialist.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "vault-specialist"
+    },
+    "R1": {
+      "bot": "../bots/scale-switch-cycler.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-switch-cycler"
+    },
+    "R2": {
+      "bot": "../bots/switch-vault-banker.json",
+      "behavior": "../behaviors/cycler-park.json",
+      "driver": "veteran",
+      "archetypeId": "switch-vault-banker"
+    },
+    "R3": {
+      "bot": "../bots/scale-rung-climber.json",
+      "behavior": "../behaviors/cycler-climb.json",
+      "driver": "veteran",
+      "archetypeId": "scale-rung-climber"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schema": "agent-frc/kickoff-archetype-approval@1",
+  "status": "approved",
+  "recordedAt": "2027-01-01T23:17:13.337Z",
+  "actor": {
+    "kind": "students",
+    "who": "2018 Design Pod"
+  },
+  "upstreamMotionScope": {
+    "file": "motion-scope.json",
+    "sha256": "5b51b5006221a407e23dc4bd8e91dff67ea7a5bfabc93f4bc53566ec1fb5b9f4"
+  },
+  "motionNarratives": {
+    "file": "motion-narratives.json",
+    "sha256": "fdbfa4a743200d93039a62e87f21e216806096ffbeabf17a772198eedb2d7df2"
+  },
+  "rationale": "Approved 5 contrasting CP2 archetypes calibrated to Tier-1 kinematic sweeps (n=3), separate Tier-2 physics3d spot-checks and cp2-combo-* replays, and strictly pre-2018 compendium priors (maxSeasonSeen=2017): Scale+Switch high-reach swerve cycler, fast Switch+Vault banker, Exchange/Vault specialist, differential Scale+Rung climber, and counter-defense Switch denier.",
+  "archetypes": [
+    {
+      "id": "scale-switch-cycler",
+      "name": "Scale + Switch High-Reach Cycler",
+      "roleSummary": "Swerve high-reach guided-elevator cycler (2.35 m release, 1.8 m/s lift) contesting Scale ownership (~1.90 m), tipping Switch, and climbing the 2.13 m Rung (3.2 s).",
+      "bot": {
+        "file": "bots/scale-switch-cycler.json",
+        "sha256": "45d57dcac61e5669be9dc4f87ad43642e67c7d795c5447043d9c53f0fac1158a"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-climb.json",
+        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "driveTopSpeedMps": 4.3,
+        "liftRateMps": 1.8,
+        "maxHeightM": 2.45,
+        "intakeSecPerPiece": 0.5,
+        "outputSecondsPerPiece": 0.4,
+        "climbTimeS": 3.2,
+        "reachHeightM": 2.2,
+        "massMaxKg": 51
+      },
+      "kneeCitations": [
+        "scale-reach-height@0.75",
+        "drive-speed@2.6",
+        "climb-time@7.2"
+      ],
+      "replayRunId": "cp2-combo-balanced"
+    },
+    {
+      "id": "switch-vault-banker",
+      "name": "Fast Switch + Vault Banker",
+      "roleSummary": "Compact low-CG swerve sprinter (0.95 m max release, 4.6 m/s) cycling Switch plates and Exchange/Vault Power Ups; Platform park endgame.",
+      "bot": {
+        "file": "bots/switch-vault-banker.json",
+        "sha256": "24090815d0a097dbd7317437f3197aaddf28baa1bb2e584831f7ed6d13e55f8d"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-park.json",
+        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "driveTopSpeedMps": 4.6,
+        "liftRateMps": 1.4,
+        "maxHeightM": 1.05,
+        "intakeSecPerPiece": 0.42,
+        "outputSecondsPerPiece": 0.32,
+        "reachHeightM": 0.55,
+        "massMaxKg": 46
+      },
+      "kneeCitations": [
+        "intake-cadence@1.05",
+        "release-cadence@1.2"
+      ],
+      "replayRunId": "cp2-combo-switch-vault"
+    },
+    {
+      "id": "vault-specialist",
+      "name": "Exchange / Vault Specialist",
+      "roleSummary": "Dedicated low-profile Exchange feeder (0.70 m max release, 0.30 s ejection) racing FORCE/BOOST/LEVITATE Power Ups; Platform park endgame.",
+      "bot": {
+        "file": "bots/vault-specialist.json",
+        "sha256": "b00b9b734b3f16f577b17fb9b90aacb94eaf8a1afa08f84415d64927332f63af"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-park.json",
+        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "driveTopSpeedMps": 4.2,
+        "liftRateMps": 1.2,
+        "maxHeightM": 0.8,
+        "intakeSecPerPiece": 0.4,
+        "outputSecondsPerPiece": 0.3,
+        "reachHeightM": 0.5,
+        "massMaxKg": 44
+      },
+      "kneeCitations": [
+        "release-cadence@1.2"
+      ],
+      "replayRunId": "cp2-combo-switch-vault"
+    },
+    {
+      "id": "scale-rung-climber",
+      "name": "Scale + Rung Climber (Differential)",
+      "roleSummary": "Lower-complexity differential-drive tall-elevator workhorse (2.35 m release, 1.5 m/s lift, 2.8 s winch climb) testing tank drivetrain trade-offs vs swerve.",
+      "bot": {
+        "file": "bots/scale-rung-climber.json",
+        "sha256": "2544fd398d8ae24b90024b2df401a5227b889905ad1690a70baebd507b62ff84"
+      },
+      "behavior": {
+        "file": "behaviors/cycler-climb.json",
+        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "driveTopSpeedMps": 3.9,
+        "liftRateMps": 1.5,
+        "maxHeightM": 2.45,
+        "intakeSecPerPiece": 0.6,
+        "outputSecondsPerPiece": 0.48,
+        "climbTimeS": 2.8,
+        "reachHeightM": 2.2,
+        "massMaxKg": 52
+      },
+      "kneeCitations": [
+        "scale-reach-height@0.75",
+        "climb-time@7.2"
+      ],
+      "replayRunId": "cp2-combo-scale-focus"
+    },
+    {
+      "id": "switch-denier",
+      "name": "Counter-Defense Switch Denier",
+      "roleSummary": "Heavy low-CG differential defender disrupting opposing Switch and Exchange lanes with Platform park endgame fallback.",
+      "bot": {
+        "file": "bots/switch-denier.json",
+        "sha256": "a26b944ff8633ed055df6f342808e200c2c82380f9578dcd7280864924877a1d"
+      },
+      "behavior": {
+        "file": "behaviors/zone-denier.json",
+        "sha256": "53f2f4b742bd89ed0b61a8d4061f12ecb6ba1cdde8e45e4b8f70acdde6fa3c8a"
+      },
+      "driverTier": "veteran",
+      "headline": {
+        "driveTopSpeedMps": 3.8,
+        "liftRateMps": 1.1,
+        "maxHeightM": 0.95,
+        "intakeSecPerPiece": 0.65,
+        "outputSecondsPerPiece": 0.45,
+        "reachHeightM": 0.5,
+        "massMaxKg": 54
+      },
+      "kneeCitations": [
+        "endgame-reach-height@0.5"
+      ],
+      "replayRunId": "cp2-combo-balanced"
+    }
+  ]
+}
