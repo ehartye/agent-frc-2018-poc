@@ -3,15 +3,15 @@
   "season": 2018,
   "compendiumCutoffBefore": 2018,
   "cutoffMode": "exclusive-before",
-  "kernelRevision": "675077881d933739945b5be9fe3cc2029661d90a",
-  "pluginVersion": "0.236.0",
-  "sealedAtUtc": "2027-01-02T00:54:17.488Z",
+  "kernelRevision": "7264c19767aef48eeb236efa3ae1d4be73a90bbf",
+  "pluginVersion": "0.237.0",
+  "sealedAtUtc": "2027-01-02T02:18:00.048Z",
   "isolation": {
     "verified": false,
     "reason": "no-transcript-supplied"
   },
   "files": {
-    "concept-selection.json": "53f63b3f28bcee27a58f6b0558219347e02c73e0026bab61b015fbfd45d3222b",
+    "concept-selection.json": "729978d84a89636c4dcc54e339279f06f7a74a53b7a651e0ab6a4a17889fa561",
     "morphological-coverage.json": "86625506f2869635b6de142c1b43832441f9fba02d86c6af498f24dc36c8f16e",
     "concepts/compact-switch-vault.json": "1507291b04f013d8c9ae80ecba1279c01826e8f4de8de9545d7a0b108cadb33e",
     "concepts/dualfaces-passthrough-cycler.json": "dfbf0235c3e55c775acce65273530aca49899689f1628c6ebcf111f2a4c9f184",
@@ -19,6 +19,6 @@
     "concepts/elevator-tank-scale.json": "5b186f216b19058d04964fe9644de903d975b553c1ab4b8f89303e8e26a41e81",
     "concepts/pivot-arm-contester.json": "fd7d8032efd42c3838e347eac93da4e8ce0150f0fc61cdd2facfc2d908e69511",
     "concepts/sprinter-no-climb.json": "e21d2b0f10d1c96720a56e69113db0d65f664d9fdde86a922dd99b298c108113",
-    "handoffs/elevator-swerve-scale.concept-handoff.json": "5dfd8030efee39c3b6e96ac034960c6c36d7eacda59cbcfcb0e4a092ca015ea6"
+    "handoffs/elevator-swerve-scale.concept-handoff.json": "e016c828ea4bf93947dc6fd5e43918f50f98523f97df0c3181c3d1fb4132cb3e"
   }
 }

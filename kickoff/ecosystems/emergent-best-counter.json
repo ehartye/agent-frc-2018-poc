@@ -1,8 +1,8 @@
 {
   "schema": "agent-frc/concept-ecosystem@1",
   "id": "emergent-best-counter",
-  "name": "Emergent Best Counter (scale-dominance vs vault-switch-rush)",
-  "basis": "Tests B1 inside scale-dominance's partner structure against its strongest empirical counter (vault-switch-rush).",
+  "name": "Emergent Best Counter (scale-dominance vs defense-disruptor)",
+  "basis": "Tests B1 inside scale-dominance's partner structure against its strongest empirical counter (defense-disruptor).",
   "slots": {
     "B2": {
       "bot": "../bots/scale-switch-cycler.json",
@@ -29,9 +29,9 @@
       "driver": "veteran"
     },
     "R3": {
-      "bot": "../bots/vault-specialist.json",
-      "behavior": "../behaviors/cycler-park.json",
-      "archetypeId": "vault-specialist",
+      "bot": "../bots/switch-denier.json",
+      "behavior": "../behaviors/zone-denier.json",
+      "archetypeId": "switch-denier",
       "driver": "veteran"
     }
   }

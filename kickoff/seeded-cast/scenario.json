@@ -32,8 +32,8 @@
       "behavior": "behaviors/independent-cycler.json",
       "driver": "veteran",
       "startXY": [
-        5.156,
-        -1.132
+        7.77,
+        -2.55
       ],
       "startYawRad": 3.1416
     },
@@ -45,8 +45,8 @@
       "behavior": "behaviors/independent-cycler.json",
       "driver": "veteran",
       "startXY": [
-        5.156,
-        0.0
+        7.77,
+        0.7
       ],
       "startYawRad": 3.1416
     },
@@ -58,8 +58,8 @@
       "behavior": "behaviors/independent-cycler.json",
       "driver": "veteran",
       "startXY": [
-        5.156,
-        1.132
+        7.77,
+        2.35
       ],
       "startYawRad": 3.1416
     },
@@ -71,8 +71,8 @@
       "behavior": "behaviors/independent-cycler.json",
       "driver": "veteran",
       "startXY": [
-        -5.156,
-        -1.132
+        -7.77,
+        2.55
       ],
       "startYawRad": 0.0
     },
@@ -84,8 +84,8 @@
       "behavior": "behaviors/independent-cycler.json",
       "driver": "veteran",
       "startXY": [
-        -5.156,
-        0.0
+        -7.77,
+        -0.7
       ],
       "startYawRad": 0.0
     },
@@ -97,8 +97,8 @@
       "behavior": "behaviors/independent-cycler.json",
       "driver": "veteran",
       "startXY": [
-        -5.156,
-        1.132
+        -7.77,
+        -2.35
       ],
       "startYawRad": 0.0
     }
