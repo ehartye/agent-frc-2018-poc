@@ -8,7 +8,7 @@
   },
   "upstreamRoleSelection": {
     "file": "role-selection.json",
-    "sha256": "a5a104ff115d382fdc6524c0645bbb68ff4fa07b52bf051462f59304dc8b3ca8"
+    "sha256": "08fb1cb5096fb09b2c95ec815f56cb7907f058fd08d8235c5fffb9c1604930f8"
   },
   "rationale": "Approved 6 contrasting concept@1 candidates (6/6 concept-check feasible, 0 rule errors, rear-chamfer convention) spanning linear-elevator swerve vs differential tank baseline, dual-face pass-through elevator, low-CG Switch/Vault parker, pivoting-arm contester, and lightweight non-climbing sprinter.",
   "candidates": [
@@ -35,7 +35,7 @@
       ],
       "checkReceipt": {
         "file": "checks/elevator-swerve-scale.json",
-        "sha256": "9fc53fe45795f190758502269378662d02dfcc60d28c407ba2e72cec10f2d040",
+        "sha256": "038e8965beb41feded4234b0f28a329247e9f46605bec7e42598dee6c33514a8",
         "feasible": true
       },
       "betsOn": "Omnidirectional swerve agility around Switch/Scale/Exchange, proven two-stage linear carriage packaging, full Scale + 2.13 m Rung reach (+25 pts over park), and CP3a scale-dominance alignment.",
@@ -70,7 +70,7 @@
       "baselineControl": true,
       "checkReceipt": {
         "file": "checks/elevator-tank-scale.json",
-        "sha256": "0ecd69a1e11afd567e00fd6ffac6bf10e838dccd0625f3cd527720ef6995374a",
+        "sha256": "f6feed517cf2f4e2d36fa16d2de233fb6e64990b6333265d1f2c2ce363be28c9",
         "feasible": true
       },
       "betsOn": "Lowest drivetrain complexity, robust traction, and matched Scale + Rung envelope serving as the tank-vs-swerve ablation baseline.",
@@ -103,7 +103,7 @@
       ],
       "checkReceipt": {
         "file": "checks/dualfaces-passthrough-cycler.json",
-        "sha256": "ac47a55dd5e4d94569fcac3cd98471add90daad55c2ce1277271e48375d63e52",
+        "sha256": "7acd72f1aa6f82865958d1572cf62835611605e6b9ca7d759106a4d00a15bff2",
         "feasible": true
       },
       "betsOn": "Front+back dual-face pass-through scoring carriage eliminates 180 deg turn-around between intake and Scale/Switch release (0.35 s release).",
@@ -137,7 +137,7 @@
       ],
       "checkReceipt": {
         "file": "checks/compact-switch-vault.json",
-        "sha256": "29094fa0a3679015e94a25433d7c34ff2b584f69af203bec4e0cb59b675cf9e1",
+        "sha256": "3d40df99bd865a795668649870c7ee03688cd84b2fc98e018a6bdb97ea4f752a",
         "feasible": true
       },
       "betsOn": "Ultra-low-CG compact chassis (0.62 m stowed, 39.9-46.5 kg, 4.60 m/s) maximizing Switch + Exchange/Vault Power Up cycle rate and tip resistance.",
@@ -170,7 +170,7 @@
       ],
       "checkReceipt": {
         "file": "checks/pivot-arm-contester.json",
-        "sha256": "66bd69126e9927d149f6e07abb4a6ac99edfe97cc55a65c1531cec70e0a2edc2",
+        "sha256": "834c40e3a284e870ecb1f4802446ea40c30bc629d92cfb4104d53030839d3306",
         "feasible": true
       },
       "betsOn": "Extended horizontal standoff reach (0.08-0.36 m) and wider heading tolerance (22 deg) for contested dual-face Scale placement plus 2.13 m Rung climb.",
@@ -203,7 +203,7 @@
       ],
       "checkReceipt": {
         "file": "checks/sprinter-no-climb.json",
-        "sha256": "44a2803222d62baeb871d69d0cf53f9f69ccc2f06e2a2c49a8342d7f1fb7baa3",
+        "sha256": "14d15fdc70e8865b442aa4f1492205cbca6343fd478577d1ac25f3ada9eea80a",
         "feasible": true
       },
       "betsOn": "Lightweight high-speed swerve sprinter (40.8-47.4 kg, 4.75 m/s, 2.10 m/s lift) freeing mass and late-match time by relying on LEVITATE or partner climbs under the 3-credit endgame cap.",

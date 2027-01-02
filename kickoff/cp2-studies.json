@@ -375,7 +375,7 @@
         }
       ],
       "narrative": {
-        "summary": "In Tier-1 kinematic 3v3 sweeps (n=3), output release dwell (0.20-1.20 s) is secondary to travel time (deliver is ~3-4% of active robot time) and flat within tug-of-war variance. In Tier-2 physics3d combo replays, rushing Switch+Vault without Scale control dropped BLUE from 328.0 to 301.0 pts while RED climbed from 359.0 to 401.0 pts.",
+        "summary": "In Tier-1 kinematic 3v3 sweeps (n=3), output release dwell (0.20-1.20 s) is secondary to travel time (deliver is ~3-4% of active robot time) and flat within tug-of-war variance. In Tier-2 physics3d combo replays on v0.237.0 (0 violations), triple Scale-focus scored 405.0 vs 262.0 pts, Balanced scored 298.0 vs 331.0 pts, and rushing Switch+Vault without Scale control scored 299.0 vs 419.0 pts.",
         "archetypeImplications": "Vault/Exchange banking is high-value as a complementary role (unlocking LEVITATE +30 pts and FORCE/BOOST Power Ups) rather than abandoning Scale ownership.",
         "diminishingReturns": [
           {

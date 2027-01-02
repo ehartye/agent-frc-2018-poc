@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/concept-selection@1",
   "selected": "elevator-swerve-scale",
-  "basis": "Unanimous #1 across all 5 studies on agent-frc v0.235.0 / kernel a699226: Tier-1 kinematic ranking (+68.88 mean margin, +17.50 worst margin, 2.875 RP, maximumRegret 16.5 — the only candidate positive in all 4 contexts), Tier-2 physics3d solo-scoring (192.0 pts, matchQc PASS, 18-21 cubes, Rung latch 138.7-140.5 s), partners (+14.25 vs -47.62 for non-climbing sprinter-no-climb when partners cannot climb), break-even (#1 with drive.topSpeed >= 12.8 ft/s and liftRate >= 1.4 m/s), and scale-vs-vault (#1, Scale-led beats Switch+Vault-led by +83.5 pts). Statistical status on ranking: pareto-co-leaders (leaderSeparatedFromRunnerUp: false; co-leader sprinter-no-climb at +50.38, pairedGap 18.5 +/- 13.5, collapses to -47.62 in partners). Selected elevator-swerve-scale for full-context robustness and self-sufficient 2.13 m Rung climbing.",
+  "basis": "Refreshed on agent-frc v0.237.0 / kernel 7264c19 with wall-backed starts and 0 violations across all 252 CP4 matches: #1 in Tier-1 kinematic ranking (+104.06 mean margin, +85.75 worst margin, 3.000 RP, maximumRegret 32 — positive in all 4 contexts), tied #1 in Tier-2 physics3d solo-scoring (186.0 pts, 0 violations, vs 169.0 tank and 157.0 non-climbing), positive in partners (+7.25 vs -16.75 sprinter-no-climb), and +118.5 pt advantage for Scale-led vs Switch+Vault-led priority. Statistical status on ranking: pareto-co-leaders (leaderSeparatedFromRunnerUp: false; co-leader sprinter-no-climb at +95.25, pairedGap 8.81 +/- 17.96, drops to -16.75 in partners).",
   "actor": {
     "kind": "students",
     "who": "2018 Design Pod"
   },
   "results": {
     "file": "kickoff/results/ranking.json",
-    "sha256": "09918b4e20efeecf5934aa84fb24cd8f4199f935a9d4d34eed4fe95e561a0d55"
+    "sha256": "b1c453f0c99b025ff59daf1040080db75384bea3c066bea054ceaa8ef7704ffe"
   },
   "concept": {
     "id": "elevator-swerve-scale",
@@ -25,13 +25,13 @@
       "id": "elevator-swerve-scale",
       "concept": "elevator-swerve-scale",
       "rank": 1,
-      "meanMargin": 68.875,
-      "worstMargin": 17.5,
-      "meanRp": 2.875,
-      "pairedSE": 16.991,
+      "meanMargin": 104.0625,
+      "worstMargin": 85.75,
+      "meanRp": 3,
+      "pairedSE": 13.594,
       "marginCI95": [
-        32.667,
-        105.083
+        75.094,
+        133.031
       ],
       "pareto": true,
       "featureCount": 2,
@@ -44,20 +44,77 @@
       "id": "sprinter-no-climb",
       "concept": "sprinter-no-climb",
       "rank": 2,
-      "meanMargin": 50.375,
-      "worstMargin": -51.25,
-      "meanRp": 2.625,
-      "pairedSE": 21.494,
+      "meanMargin": 95.25,
+      "worstMargin": 51.75,
+      "meanRp": 3,
+      "pairedSE": 9.909,
       "marginCI95": [
-        4.571,
-        96.179
+        74.134,
+        116.366
       ],
       "pareto": true,
       "featureCount": 2,
       "turret": false,
       "massLbMax": 104.5,
-      "pairedGapFromLeader": 18.5,
-      "pairedGapSE": 13.458
+      "pairedGapFromLeader": 8.813,
+      "pairedGapSE": 17.959
+    },
+    {
+      "id": "pivot-arm-contester",
+      "concept": "pivot-arm-contester",
+      "rank": 3,
+      "meanMargin": 90.875,
+      "worstMargin": -20.5,
+      "meanRp": 2.625,
+      "pairedSE": 21.466,
+      "marginCI95": [
+        45.131,
+        136.619
+      ],
+      "pareto": false,
+      "featureCount": 2,
+      "turret": false,
+      "massLbMax": 115.5,
+      "pairedGapFromLeader": 13.188,
+      "pairedGapSE": 22.295
+    },
+    {
+      "id": "compact-switch-vault",
+      "concept": "compact-switch-vault",
+      "rank": 4,
+      "meanMargin": 88.375,
+      "worstMargin": -1.25,
+      "meanRp": 2.75,
+      "pairedSE": 19.284,
+      "marginCI95": [
+        47.281,
+        129.469
+      ],
+      "pareto": true,
+      "featureCount": 2,
+      "turret": false,
+      "massLbMax": 102.5,
+      "pairedGapFromLeader": 15.688,
+      "pairedGapSE": 23.278
+    },
+    {
+      "id": "dualfaces-passthrough-cycler",
+      "concept": "dualfaces-passthrough-cycler",
+      "rank": 6,
+      "meanMargin": 58.125,
+      "worstMargin": -0.75,
+      "meanRp": 2.625,
+      "pairedSE": 19.341,
+      "marginCI95": [
+        16.909,
+        99.341
+      ],
+      "pareto": false,
+      "featureCount": 2,
+      "turret": false,
+      "massLbMax": 117,
+      "pairedGapFromLeader": 45.938,
+      "pairedGapSE": 22.015
     }
   ],
   "pareto": true,
@@ -70,49 +127,50 @@
       "rank": 1,
       "id": "elevator-swerve-scale",
       "concept": "elevator-swerve-scale",
-      "meanMargin": 68.875,
-      "worstMargin": 17.5,
-      "pairedSE": 16.991,
+      "meanMargin": 104.0625,
+      "worstMargin": 85.75,
+      "pairedSE": 13.594,
       "marginCI95": [
-        32.667,
-        105.083
+        75.094,
+        133.031
       ],
-      "maximumRegret": 16.5,
+      "maximumRegret": 32,
       "margins": {
-        "emergent-champion-mirror": 17.5,
-        "emergent-best-counter": 68.75,
-        "quals-rookie-pressure": 27.25,
-        "counter-defense-denier": 162
+        "emergent-champion-mirror": 85.75,
+        "emergent-best-counter": 106,
+        "quals-rookie-pressure": 118.5,
+        "counter-defense-denier": 106
       },
-      "meanRp": 2.875,
+      "meanRp": 3,
       "bonusRpRates": {
         "award.auto-quest": 1
       },
       "awardMeans": {
         "award.auto-quest": 1,
         "award.auto-run": 15,
-        "award.climbing": 28.125,
-        "award.levitate": 11.25,
-        "award.parking": 2.5,
-        "award.scale-est-auto": 1.375,
-        "award.scale-est-teleop": 1.875,
-        "award.scale-sec-auto": 3.5,
-        "award.scale-sec-teleop": 100.75,
+        "award.climbing": 26.25,
+        "award.levitate": 24.375,
+        "award.parking": 2.813,
+        "award.scale-est-auto": 0.375,
+        "award.scale-est-teleop": 3.125,
+        "award.scale-sec-auto": 1.5,
+        "award.scale-sec-teleop": 88.063,
         "award.switch-est-auto": 2,
-        "award.switch-sec-auto": 19.5,
-        "award.switch-sec-boost": 1.25,
-        "award.switch-sec-teleop": 134.375,
-        "award.vault-boost": 0.313,
-        "award.vault-levitate": 9.375,
-        "award.win": 1.875
+        "award.switch-sec-auto": 20.5,
+        "award.switch-sec-boost": 10,
+        "award.switch-sec-teleop": 130,
+        "award.vault-boost": 2.5,
+        "award.vault-force": 0.625,
+        "award.vault-levitate": 13.438,
+        "award.win": 2
       },
       "climbMeans": {
-        "focalRate": 0.938,
+        "focalRate": 0.875,
         "focalLevels": {
-          "TELEOP:L1": 0.938
+          "TELEOP:L1": 0.875
         },
         "allLevels": {
-          "TELEOP:L1": 1.938
+          "TELEOP:L1": 1.813
         }
       },
       "costSignals": {
@@ -145,29 +203,29 @@
         "default": false
       },
       "seedSpread": {
-        "meanRange": 75,
-        "maxRange": 112
+        "meanRange": 130.5,
+        "maxRange": 141
       }
     },
     {
       "rank": 2,
       "id": "sprinter-no-climb",
       "concept": "sprinter-no-climb",
-      "meanMargin": 50.375,
-      "worstMargin": -51.25,
-      "pairedSE": 21.494,
+      "meanMargin": 95.25,
+      "worstMargin": 51.75,
+      "pairedSE": 9.909,
       "marginCI95": [
-        4.571,
-        96.179
+        74.134,
+        116.366
       ],
-      "maximumRegret": 68.75,
+      "maximumRegret": 34,
       "margins": {
-        "emergent-champion-mirror": -51.25,
-        "emergent-best-counter": 69,
-        "quals-rookie-pressure": 43.75,
-        "counter-defense-denier": 140
+        "emergent-champion-mirror": 51.75,
+        "emergent-best-counter": 97,
+        "quals-rookie-pressure": 135.25,
+        "counter-defense-denier": 97
       },
-      "meanRp": 2.625,
+      "meanRp": 3,
       "bonusRpRates": {
         "award.auto-quest": 1
       },
@@ -175,26 +233,26 @@
         "award.auto-quest": 1,
         "award.auto-run": 15,
         "award.climbing": 24.375,
-        "award.levitate": 16.875,
-        "award.parking": 4.063,
-        "award.scale-est-auto": 1.375,
-        "award.scale-est-teleop": 2.625,
-        "award.scale-sec-auto": 1.875,
-        "award.scale-sec-teleop": 88,
+        "award.levitate": 11.25,
+        "award.parking": 1.875,
+        "award.scale-est-auto": 3.5,
+        "award.scale-est-teleop": 3.688,
+        "award.scale-sec-auto": 2.625,
+        "award.scale-sec-teleop": 90.063,
         "award.switch-est-auto": 2,
-        "award.switch-sec-auto": 19.5,
-        "award.switch-sec-boost": 6.25,
-        "award.switch-sec-teleop": 132.125,
-        "award.vault-boost": 1.563,
-        "award.vault-force": 0.313,
-        "award.vault-levitate": 10.938,
-        "award.win": 1.625
+        "award.switch-sec-auto": 20.5,
+        "award.switch-sec-boost": 5,
+        "award.switch-sec-teleop": 132.5,
+        "award.vault-boost": 1.25,
+        "award.vault-force": 1.25,
+        "award.vault-levitate": 9.688,
+        "award.win": 2
       },
       "climbMeans": {
         "focalRate": 0,
         "focalLevels": {},
         "allLevels": {
-          "TELEOP:L1": 1.688
+          "TELEOP:L1": 1.75
         }
       },
       "costSignals": {
@@ -211,8 +269,8 @@
       },
       "featureCount": 2,
       "pareto": true,
-      "pairedGapFromLeader": 18.5,
-      "pairedGapSE": 13.458,
+      "pairedGapFromLeader": 8.813,
+      "pairedGapSE": 17.959,
       "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 90,
@@ -227,55 +285,54 @@
         "default": false
       },
       "seedSpread": {
-        "meanRange": 106.5,
-        "maxRange": 233
+        "meanRange": 60.25,
+        "maxRange": 62
       }
     },
     {
       "rank": 3,
       "id": "pivot-arm-contester",
       "concept": "pivot-arm-contester",
-      "meanMargin": 33.625,
-      "worstMargin": -56.5,
-      "pairedSE": 22.499,
+      "meanMargin": 90.875,
+      "worstMargin": -20.5,
+      "pairedSE": 21.466,
       "marginCI95": [
-        -14.32,
-        81.57
+        45.131,
+        136.619
       ],
-      "maximumRegret": 74,
+      "maximumRegret": 106.25,
       "margins": {
-        "emergent-champion-mirror": -56.5,
-        "emergent-best-counter": 37.75,
-        "quals-rookie-pressure": 5,
-        "counter-defense-denier": 148.25
+        "emergent-champion-mirror": -20.5,
+        "emergent-best-counter": 116.75,
+        "quals-rookie-pressure": 150.5,
+        "counter-defense-denier": 116.75
       },
-      "meanRp": 2.375,
+      "meanRp": 2.625,
       "bonusRpRates": {
         "award.auto-quest": 1
       },
       "awardMeans": {
         "award.auto-quest": 1,
         "award.auto-run": 15,
-        "award.climbing": 28.125,
-        "award.levitate": 13.125,
-        "award.parking": 2.188,
-        "award.scale-est-auto": 1,
-        "award.scale-est-teleop": 2.625,
-        "award.scale-sec-auto": 1.375,
-        "award.scale-sec-teleop": 83.625,
+        "award.climbing": 24.375,
+        "award.levitate": 15,
+        "award.parking": 3.125,
+        "award.scale-est-auto": 0.375,
+        "award.scale-est-teleop": 2.938,
+        "award.scale-sec-auto": 0.75,
+        "award.scale-sec-teleop": 97.625,
         "award.switch-est-auto": 2,
-        "award.switch-sec-auto": 19.5,
-        "award.switch-sec-boost": 1.25,
-        "award.switch-sec-teleop": 134.375,
-        "award.vault-boost": 0.313,
-        "award.vault-force": 0.938,
+        "award.switch-sec-auto": 20.5,
+        "award.switch-sec-boost": 2.5,
+        "award.switch-sec-teleop": 133.75,
+        "award.vault-boost": 0.625,
         "award.vault-levitate": 10.938,
-        "award.win": 1.375
+        "award.win": 1.625
       },
       "climbMeans": {
-        "focalRate": 0.938,
+        "focalRate": 0.813,
         "focalLevels": {
-          "TELEOP:L1": 0.938
+          "TELEOP:L1": 0.813
         },
         "allLevels": {
           "TELEOP:L1": 1.813
@@ -295,9 +352,9 @@
       },
       "featureCount": 2,
       "pareto": false,
-      "pairedGapFromLeader": 35.25,
-      "pairedGapSE": 11.315,
-      "statisticallyTiedWithLeader": false,
+      "pairedGapFromLeader": 13.188,
+      "pairedGapSE": 22.295,
+      "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 99,
         "max": 115.5,
@@ -311,55 +368,217 @@
         "default": false
       },
       "seedSpread": {
-        "meanRange": 94,
-        "maxRange": 240
+        "meanRange": 118.75,
+        "maxRange": 224
       }
     },
     {
       "rank": 4,
-      "id": "dualfaces-passthrough-cycler",
-      "concept": "dualfaces-passthrough-cycler",
-      "meanMargin": 23.125,
-      "worstMargin": -128.75,
-      "pairedSE": 25.734,
+      "id": "compact-switch-vault",
+      "concept": "compact-switch-vault",
+      "meanMargin": 88.375,
+      "worstMargin": -1.25,
+      "pairedSE": 19.284,
       "marginCI95": [
-        -31.714,
-        77.964
+        47.281,
+        129.469
       ],
-      "maximumRegret": 146.25,
+      "maximumRegret": 87,
       "margins": {
-        "emergent-champion-mirror": -128.75,
-        "emergent-best-counter": 78.5,
-        "quals-rookie-pressure": 43,
-        "counter-defense-denier": 99.75
+        "emergent-champion-mirror": -1.25,
+        "emergent-best-counter": 117,
+        "quals-rookie-pressure": 120.75,
+        "counter-defense-denier": 117
       },
-      "meanRp": 2.375,
+      "meanRp": 2.75,
       "bonusRpRates": {
         "award.auto-quest": 1
       },
       "awardMeans": {
         "award.auto-quest": 1,
         "award.auto-run": 15,
-        "award.climbing": 30,
-        "award.levitate": 15,
+        "award.climbing": 26.25,
+        "award.levitate": 18.75,
         "award.parking": 1.875,
-        "award.scale-est-auto": 1,
-        "award.scale-est-teleop": 2.125,
-        "award.scale-sec-auto": 3.5,
-        "award.scale-sec-teleop": 75.063,
+        "award.scale-est-auto": 0.75,
+        "award.scale-est-teleop": 2.875,
+        "award.scale-sec-auto": 0.5,
+        "award.scale-sec-teleop": 104.813,
         "award.switch-est-auto": 2,
-        "award.switch-sec-auto": 15,
-        "award.switch-sec-boost": 6.25,
-        "award.switch-sec-teleop": 131.875,
-        "award.vault-boost": 1.563,
-        "award.vault-force": 0.313,
-        "award.vault-levitate": 11.25,
-        "award.win": 1.375
+        "award.switch-sec-auto": 4,
+        "award.switch-sec-boost": 2.5,
+        "award.switch-sec-teleop": 133.75,
+        "award.vault-boost": 0.625,
+        "award.vault-levitate": 12.5,
+        "award.win": 1.75
       },
       "climbMeans": {
-        "focalRate": 0.938,
+        "focalRate": 0,
+        "focalLevels": {},
+        "allLevels": {
+          "TELEOP:L1": 1.75
+        }
+      },
+      "costSignals": {
+        "driveType": "swerve",
+        "massLbMax": 102.5,
+        "inputPorts": 1,
+        "outputPorts": 1,
+        "multiFaceOutput": false,
+        "ranged": false,
+        "turret": false,
+        "adjustableElevation": false,
+        "firesWhileMoving": false,
+        "assumedShare": 0.9583333333333334
+      },
+      "featureCount": 2,
+      "pareto": true,
+      "pairedGapFromLeader": 15.688,
+      "pairedGapSE": 23.278,
+      "statisticallyTiedWithLeader": true,
+      "massLb": {
+        "min": 88,
+        "max": 102.5,
+        "minKg": 39.916129,
+        "maxKg": 46.493218,
+        "authoredUnit": "lb",
+        "authoredMin": 88,
+        "authoredMax": 102.5,
+        "label": "assumed",
+        "basis": "39.9-46.5 kg lightweight low-CG build with ample weight margin under 120 lb",
+        "default": false
+      },
+      "seedSpread": {
+        "meanRange": 107,
+        "maxRange": 193
+      }
+    },
+    {
+      "rank": 5,
+      "id": "elevator-tank-scale",
+      "concept": "elevator-tank-scale",
+      "meanMargin": 60.0625,
+      "worstMargin": -30,
+      "pairedSE": 27.301,
+      "marginCI95": [
+        1.884,
+        118.241
+      ],
+      "maximumRegret": 115.75,
+      "margins": {
+        "emergent-champion-mirror": -30,
+        "emergent-best-counter": 73.75,
+        "quals-rookie-pressure": 122.75,
+        "counter-defense-denier": 73.75
+      },
+      "meanRp": 2.5,
+      "bonusRpRates": {
+        "award.auto-quest": 1
+      },
+      "awardMeans": {
+        "award.auto-quest": 1,
+        "award.auto-run": 15,
+        "award.climbing": 16.875,
+        "award.levitate": 15,
+        "award.parking": 3.75,
+        "award.scale-est-auto": 0.625,
+        "award.scale-est-teleop": 2.063,
+        "award.scale-sec-auto": 2,
+        "award.scale-sec-teleop": 76.375,
+        "award.switch-est-auto": 2,
+        "award.switch-sec-auto": 20.5,
+        "award.switch-sec-boost": 8.75,
+        "award.switch-sec-teleop": 130.625,
+        "award.vault-boost": 2.188,
+        "award.vault-force": 0.625,
+        "award.vault-levitate": 11.563,
+        "award.win": 1.5
+      },
+      "climbMeans": {
+        "focalRate": 0.563,
         "focalLevels": {
-          "TELEOP:L1": 0.938
+          "TELEOP:L1": 0.563
+        },
+        "allLevels": {
+          "TELEOP:L1": 1.563
+        }
+      },
+      "costSignals": {
+        "driveType": "differential",
+        "massLbMax": 114.5,
+        "inputPorts": 1,
+        "outputPorts": 1,
+        "multiFaceOutput": false,
+        "ranged": false,
+        "turret": false,
+        "adjustableElevation": false,
+        "firesWhileMoving": false,
+        "assumedShare": 0.9615384615384616
+      },
+      "featureCount": 2,
+      "pareto": false,
+      "pairedGapFromLeader": 44,
+      "pairedGapSE": 20.398,
+      "statisticallyTiedWithLeader": false,
+      "massLb": {
+        "min": 97,
+        "max": 114.5,
+        "minKg": 43.99846,
+        "maxKg": 51.936326,
+        "authoredUnit": "lb",
+        "authoredMin": 97,
+        "authoredMax": 114.5,
+        "label": "assumed",
+        "basis": "44.0-51.9 kg target within 120 lb (54.43 kg) limit; pre-2018 tank range 110-115 lb",
+        "default": false
+      },
+      "seedSpread": {
+        "meanRange": 218,
+        "maxRange": 267
+      }
+    },
+    {
+      "rank": 6,
+      "id": "dualfaces-passthrough-cycler",
+      "concept": "dualfaces-passthrough-cycler",
+      "meanMargin": 58.125,
+      "worstMargin": -0.75,
+      "pairedSE": 19.341,
+      "marginCI95": [
+        16.909,
+        99.341
+      ],
+      "maximumRegret": 86.5,
+      "margins": {
+        "emergent-champion-mirror": -0.75,
+        "emergent-best-counter": 50.75,
+        "quals-rookie-pressure": 131.75,
+        "counter-defense-denier": 50.75
+      },
+      "meanRp": 2.625,
+      "bonusRpRates": {
+        "award.auto-quest": 1
+      },
+      "awardMeans": {
+        "award.auto-quest": 1,
+        "award.auto-run": 15,
+        "award.climbing": 26.25,
+        "award.levitate": 9.375,
+        "award.parking": 1.563,
+        "award.scale-est-auto": 0.375,
+        "award.scale-est-teleop": 2.125,
+        "award.scale-sec-auto": 1.5,
+        "award.scale-sec-teleop": 80.688,
+        "award.switch-est-auto": 2,
+        "award.switch-sec-auto": 20.5,
+        "award.switch-sec-teleop": 135,
+        "award.vault-levitate": 9.688,
+        "award.win": 1.625
+      },
+      "climbMeans": {
+        "focalRate": 0.875,
+        "focalLevels": {
+          "TELEOP:L1": 0.875
         },
         "allLevels": {
           "TELEOP:L1": 1.875
@@ -379,9 +598,9 @@
       },
       "featureCount": 2,
       "pareto": false,
-      "pairedGapFromLeader": 45.75,
-      "pairedGapSE": 20.237,
-      "statisticallyTiedWithLeader": false,
+      "pairedGapFromLeader": 45.938,
+      "pairedGapSE": 22.015,
+      "statisticallyTiedWithLeader": true,
       "massLb": {
         "min": 101,
         "max": 117,
@@ -395,174 +614,8 @@
         "default": false
       },
       "seedSpread": {
-        "meanRange": 96,
-        "maxRange": 155
-      }
-    },
-    {
-      "rank": 5,
-      "id": "elevator-tank-scale",
-      "concept": "elevator-tank-scale",
-      "meanMargin": 9.25,
-      "worstMargin": -79.75,
-      "pairedSE": 24.258,
-      "marginCI95": [
-        -42.444,
-        60.944
-      ],
-      "maximumRegret": 101.75,
-      "margins": {
-        "emergent-champion-mirror": -79.75,
-        "emergent-best-counter": -23.25,
-        "quals-rookie-pressure": 24,
-        "counter-defense-denier": 116
-      },
-      "meanRp": 2.375,
-      "bonusRpRates": {
-        "award.auto-quest": 1
-      },
-      "awardMeans": {
-        "award.auto-quest": 1,
-        "award.auto-run": 15,
-        "award.climbing": 13.125,
-        "award.levitate": 22.5,
-        "award.parking": 3.125,
-        "award.scale-est-auto": 0.125,
-        "award.scale-est-teleop": 2.375,
-        "award.scale-sec-auto": 0.25,
-        "award.scale-sec-teleop": 72.125,
-        "award.switch-est-auto": 2,
-        "award.switch-sec-auto": 19,
-        "award.switch-sec-boost": 8.75,
-        "award.switch-sec-teleop": 130.625,
-        "award.vault-boost": 2.188,
-        "award.vault-force": 2.188,
-        "award.vault-levitate": 13.438,
-        "award.win": 1.375
-      },
-      "climbMeans": {
-        "focalRate": 0.438,
-        "focalLevels": {
-          "TELEOP:L1": 0.438
-        },
-        "allLevels": {
-          "TELEOP:L1": 1.375
-        }
-      },
-      "costSignals": {
-        "driveType": "differential",
-        "massLbMax": 114.5,
-        "inputPorts": 1,
-        "outputPorts": 1,
-        "multiFaceOutput": false,
-        "ranged": false,
-        "turret": false,
-        "adjustableElevation": false,
-        "firesWhileMoving": false,
-        "assumedShare": 0.9615384615384616
-      },
-      "featureCount": 2,
-      "pareto": false,
-      "pairedGapFromLeader": 59.625,
-      "pairedGapSE": 17.114,
-      "statisticallyTiedWithLeader": false,
-      "massLb": {
-        "min": 97,
-        "max": 114.5,
-        "minKg": 43.99846,
-        "maxKg": 51.936326,
-        "authoredUnit": "lb",
-        "authoredMin": 97,
-        "authoredMax": 114.5,
-        "label": "assumed",
-        "basis": "44.0-51.9 kg target within 120 lb (54.43 kg) limit; pre-2018 tank range 110-115 lb",
-        "default": false
-      },
-      "seedSpread": {
-        "meanRange": 143.25,
-        "maxRange": 198
-      }
-    },
-    {
-      "rank": 6,
-      "id": "compact-switch-vault",
-      "concept": "compact-switch-vault",
-      "meanMargin": 7.9375,
-      "worstMargin": -132.5,
-      "pairedSE": 24.892,
-      "marginCI95": [
-        -45.107,
-        60.982
-      ],
-      "maximumRegret": 150,
-      "margins": {
-        "emergent-champion-mirror": -132.5,
-        "emergent-best-counter": 24.5,
-        "quals-rookie-pressure": 30.25,
-        "counter-defense-denier": 109.5
-      },
-      "meanRp": 2.25,
-      "bonusRpRates": {
-        "award.auto-quest": 1
-      },
-      "awardMeans": {
-        "award.auto-quest": 1,
-        "award.auto-run": 15,
-        "award.climbing": 20.625,
-        "award.levitate": 9.375,
-        "award.parking": 2.5,
-        "award.scale-est-auto": 1,
-        "award.scale-est-teleop": 1.563,
-        "award.scale-sec-auto": 1.125,
-        "award.scale-sec-teleop": 74.813,
-        "award.switch-est-auto": 2,
-        "award.switch-sec-auto": 21.5,
-        "award.switch-sec-boost": 3.75,
-        "award.switch-sec-teleop": 133.125,
-        "award.vault-boost": 0.938,
-        "award.vault-force": 0.625,
-        "award.vault-levitate": 9.375,
-        "award.win": 1.25
-      },
-      "climbMeans": {
-        "focalRate": 0,
-        "focalLevels": {},
-        "allLevels": {
-          "TELEOP:L1": 1.688
-        }
-      },
-      "costSignals": {
-        "driveType": "swerve",
-        "massLbMax": 102.5,
-        "inputPorts": 1,
-        "outputPorts": 1,
-        "multiFaceOutput": false,
-        "ranged": false,
-        "turret": false,
-        "adjustableElevation": false,
-        "firesWhileMoving": false,
-        "assumedShare": 0.9583333333333334
-      },
-      "featureCount": 2,
-      "pareto": true,
-      "pairedGapFromLeader": 60.938,
-      "pairedGapSE": 18.334,
-      "statisticallyTiedWithLeader": false,
-      "massLb": {
-        "min": 88,
-        "max": 102.5,
-        "minKg": 39.916129,
-        "maxKg": 46.493218,
-        "authoredUnit": "lb",
-        "authoredMin": 88,
-        "authoredMax": 102.5,
-        "label": "assumed",
-        "basis": "39.9-46.5 kg lightweight low-CG build with ample weight margin under 120 lb",
-        "default": false
-      },
-      "seedSpread": {
-        "meanRange": 94.5,
-        "maxRange": 166
+        "meanRange": 129,
+        "maxRange": 188
       }
     }
   ],
@@ -645,7 +698,7 @@
       },
       "reading": null,
       "modelVersion": 34,
-      "kernelRevision": "a699226350fba90b66a172639b793497039a79f5"
+      "kernelRevision": "7264c19767aef48eeb236efa3ae1d4be73a90bbf"
     },
     "mode": "kinematic",
     "seeds": [
@@ -662,49 +715,49 @@
         "fact": "measure",
         "missing": "the EXTENSION of thing.robot",
         "trials": 96,
-        "ticks": 243450
+        "ticks": 231714
       },
       {
         "test": "limit.g14-repin-wait",
         "fact": "measure",
         "missing": "the DURATION of thing.robot",
         "trials": 96,
-        "ticks": 243450
+        "ticks": 231714
       },
       {
         "test": "limit.g14-separation",
         "fact": "conditions.1",
         "missing": "the DISTANCE of thing.robot",
         "trials": 96,
-        "ticks": 243450
+        "ticks": 231714
       },
       {
         "test": "limit.g14-separation",
         "fact": "conditions.1",
         "missing": "the other robot of a state or rule between two robots (OTHER_ROBOT is not refereed in version 1)",
         "trials": 96,
-        "ticks": 243450
+        "ticks": 231714
       },
       {
         "test": "limit.g15-clear-distance",
         "fact": "measure",
         "missing": "the DISTANCE of thing.robot",
-        "trials": 19,
-        "ticks": 182
+        "trials": 64,
+        "ticks": 449
       },
       {
         "test": "limit.r66-bandwidth",
         "fact": "measure",
         "missing": "the DATA_RATE of thing.robot",
         "trials": 96,
-        "ticks": 243450
+        "ticks": 231714
       },
       {
         "test": "req.a05",
         "fact": "actor",
         "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 3393
+        "ticks": 2862
       },
       {
         "test": "req.g03-a",
@@ -732,21 +785,21 @@
         "fact": "actor",
         "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 40671
+        "ticks": 38715
       },
       {
         "test": "req.h11",
         "fact": "actor",
         "missing": "facts about thing.coach (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 40575
+        "ticks": 38619
       },
       {
         "test": "req.h12",
         "fact": "actor",
         "missing": "facts about thing.coach (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 40575
+        "ticks": 38619
       },
       {
         "test": "req.s02",
@@ -760,35 +813,35 @@
         "fact": "actor",
         "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 40575
+        "ticks": 38619
       },
       {
         "test": "req.s05",
         "fact": "demands.1",
         "missing": "a geometry item for zone zone.outside-field",
         "trials": 96,
-        "ticks": 243450
+        "ticks": 231714
       },
       {
         "test": "req.s06",
         "fact": "actor",
         "missing": "facts about thing.drive-team (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 40575
+        "ticks": 38619
       },
       {
         "test": "req.t10",
         "fact": "actor",
         "missing": "facts about thing.pit-crew (a snapshot holds facts about robots and pieces)",
         "trials": 96,
-        "ticks": 40575
+        "ticks": 38619
       }
     ],
     "incompleteScoreNotes": []
   },
   "officialLimits": {
     "basis": {
-      "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+      "kernelRevision": "7264c19767aef48eeb236efa3ae1d4be73a90bbf",
       "season": "2018",
       "edition": [
         {

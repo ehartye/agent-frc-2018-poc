@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+  "kernelRevision": "7264c19767aef48eeb236efa3ae1d4be73a90bbf",
   "seconds": 150,
   "id": "ranking",
   "basis": "Tier-1 paired kinematic ranking across CP3a exported ecosystems plus Switch/Exchange counter-defense (4 contexts x 4 seeds = 96 matches; kept strictly separate from Tier-2 physics3d).",
@@ -103,7 +103,7 @@
       "slot": "B1",
       "ecosystem": {
         "file": "../ecosystems/emergent-best-counter.json",
-        "sha256": "d3a725862378c35560ac1fb4e49d85cf794260d0ef8ae793d213a2a9f4c9958c"
+        "sha256": "2e385fd17905ea23b1652e1868cfd114690ee7356e570ec4a0eb289c73ed6ff1"
       },
       "basis": "CP3a best counter matchup (scale-dominance vs vault-switch-rush, veteran)."
     },
@@ -113,7 +113,7 @@
       "slot": "B1",
       "ecosystem": {
         "file": "../ecosystems/quals-rookie-pressure.json",
-        "sha256": "b3087d28186e4f1aefa5e3bc2671a1581262d4d9cb37fbfa8287bc77c0fad9e5"
+        "sha256": "238daedf6ffa95233c383666b9f576b9d64d4b0bf205976ece856926353fee08"
       },
       "basis": "Week-1 qualification pressure with rookie/erratic execution faults."
     },

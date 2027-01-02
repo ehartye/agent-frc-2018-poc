@@ -32,8 +32,8 @@
       "behavior": "behaviors/cycler-climb.json",
       "driver": "veteran",
       "startXY": [
-        5.45,
-        -1.15
+        7.77,
+        -2.55
       ],
       "startYawRad": 3.1416
     },
@@ -41,12 +41,12 @@
       "id": "B2",
       "alliance": "BLUE",
       "slot": 2,
-      "bot": "bots/switch-vault-banker.json",
-      "behavior": "behaviors/cycler-park.json",
+      "bot": "bots/scale-switch-cycler.json",
+      "behavior": "behaviors/cycler-climb.json",
       "driver": "veteran",
       "startXY": [
-        5.45,
-        0.0
+        7.77,
+        0.7
       ],
       "startYawRad": 3.1416
     },
@@ -58,8 +58,8 @@
       "behavior": "behaviors/cycler-climb.json",
       "driver": "veteran",
       "startXY": [
-        5.45,
-        1.15
+        7.77,
+        2.35
       ],
       "startYawRad": 3.1416
     },
@@ -71,8 +71,8 @@
       "behavior": "behaviors/cycler-climb.json",
       "driver": "veteran",
       "startXY": [
-        -5.45,
-        -1.15
+        -7.77,
+        2.55
       ],
       "startYawRad": 0.0
     },
@@ -84,8 +84,8 @@
       "behavior": "behaviors/cycler-park.json",
       "driver": "veteran",
       "startXY": [
-        -5.45,
-        0.0
+        -7.77,
+        -0.7
       ],
       "startYawRad": 0.0
     },
@@ -97,8 +97,8 @@
       "behavior": "behaviors/cycler-climb.json",
       "driver": "veteran",
       "startXY": [
-        -5.45,
-        1.15
+        -7.77,
+        -2.35
       ],
       "startYawRad": 0.0
     }
@@ -140,7 +140,7 @@
           3.962,
           2.518
         ],
-        "priority": 2.5,
+        "priority": 2.0,
         "afterScore": "rest",
         "pieceKinds": [
           "piece.power-cube"
@@ -159,7 +159,7 @@
           7.45,
           -0.921
         ],
-        "priority": 1.5,
+        "priority": 1.0,
         "afterScore": "leave",
         "pieceKinds": [
           "piece.power-cube"
@@ -178,7 +178,7 @@
           -3.963,
           2.518
         ],
-        "priority": 1.0,
+        "priority": 0.8,
         "afterScore": "rest",
         "pieceKinds": [
           "piece.power-cube"

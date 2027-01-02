@@ -1,6 +1,6 @@
 {
   "schema": "agent-frc/meta-discovery-report@1",
-  "scenario": "kickoff\\scenario.json",
+  "scenario": "kickoff/scenario.json",
   "seeds": 2,
   "pressures": [
     {
@@ -15,74 +15,74 @@
       "payoffMatrix": [
         [
           0.0,
-          -69.5,
-          -99.25,
-          -146.75,
-          -26.5
+          -78.0,
+          -137.5,
+          -52.5,
+          25.75
         ],
         [
-          69.5,
+          78.0,
           0.0,
-          -104.0,
-          19.25,
-          23.0
+          -109.0,
+          15.0,
+          41.5
         ],
         [
-          99.25,
-          104.0,
+          137.5,
+          109.0,
           0.0,
-          42.0,
-          37.75
+          54.75,
+          15.5
         ],
         [
-          146.75,
-          -19.25,
-          -42.0,
+          52.5,
+          -15.0,
+          -54.75,
           0.0,
-          42.0
+          -1.75
         ],
         [
-          26.5,
-          -23.0,
-          -37.75,
-          -42.0,
+          -25.75,
+          -41.5,
+          -15.5,
+          1.75,
           0.0
         ]
       ],
       "cellSeMatrix": [
         [
           0.0,
-          61.0,
-          17.75,
-          26.75,
-          39.5
+          24.5,
+          12.0,
+          41.5,
+          6.25
         ],
         [
-          61.0,
+          24.5,
           0.0,
-          9.5,
-          11.25,
-          8.0
-        ],
-        [
-          17.75,
-          9.5,
-          0.0,
-          42.5,
-          8.25
-        ],
-        [
-          26.75,
-          11.25,
-          42.5,
-          0.0,
-          14.5
-        ],
-        [
-          39.5,
-          8.0,
-          8.25,
+          39.0,
           14.5,
+          45.0
+        ],
+        [
+          12.0,
+          39.0,
+          0.0,
+          52.25,
+          20.0
+        ],
+        [
+          41.5,
+          14.5,
+          52.25,
+          0.0,
+          9.25
+        ],
+        [
+          6.25,
+          45.0,
+          20.0,
+          9.25,
           0.0
         ]
       ],
@@ -94,68 +94,34 @@
             "2018 Design Pod"
           ],
           "basis": "Three tall-elevator Scale/Switch cyclers contesting Scale ownership all match and stacking endgame Rung climbs.",
-          "nashWeight": 0.9996,
-          "meanMargin": 70.75,
-          "meanSe": 11.94,
-          "headToHeadSe": 42.5,
+          "nashWeight": 0.9999,
+          "meanMargin": 79.19,
+          "meanMatchPoints": 327.38,
+          "meanSe": 17.31,
+          "headToHeadSe": 20.0,
           "settled": false,
-          "worstMargin": 37.75,
-          "maxRegret": 47.5,
+          "worstMargin": 15.5,
+          "maxRegret": 26.0,
           "wins": 7,
           "losses": 1,
           "ties": 0,
           "roleClass": "unsettled-leader",
           "bestCounter": {
             "id": "vault-switch-rush",
-            "margin": 37.75
+            "margin": 15.5
           },
           "bestPrey": {
-            "id": "differential-value",
-            "margin": 104.0
+            "id": "defense-disruptor",
+            "margin": 137.5
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 2.67,
+            "meanDoubleCommits": 2.76,
             "meanCorridorBlocks": 0.0
           },
           "rank": 1,
           "recordRank": 1
-        },
-        {
-          "id": "scale-switch-core",
-          "name": "Balanced Scale + Switch + Vault",
-          "authors": [
-            "2018 Design Pod"
-          ],
-          "basis": "Two Scale-capable climbers paired with a fast Switch+Vault banker (auto-covers LEVITATE + 2 climbs for FACE THE BOSS).",
-          "nashWeight": 0.0004,
-          "meanMargin": 31.88,
-          "meanSe": 13.37,
-          "headToHeadSe": 42.5,
-          "settled": false,
-          "worstMargin": -42.0,
-          "maxRegret": 123.25,
-          "wins": 5,
-          "losses": 3,
-          "ties": 0,
-          "roleClass": "unsettled",
-          "bestCounter": {
-            "id": "scale-dominance",
-            "margin": -42.0
-          },
-          "bestPrey": {
-            "id": "defense-disruptor",
-            "margin": 146.75
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 0.0,
-            "meanDefendS": 0.0,
-            "meanDoubleCommits": 2.69,
-            "meanCorridorBlocks": 0.0
-          },
-          "rank": 2,
-          "recordRank": 3
         },
         {
           "id": "vault-switch-rush",
@@ -165,32 +131,69 @@
           ],
           "basis": "Fast low-CG Switch+Exchange specialists racing FORCE/BOOST/LEVITATE Power Ups while one climber anchors Scale + Rung.",
           "nashWeight": 0.0,
-          "meanMargin": -19.06,
-          "meanSe": 10.9,
-          "headToHeadSe": 14.5,
-          "settled": true,
-          "worstMargin": -42.0,
-          "maxRegret": 127.0,
-          "wins": 1,
-          "losses": 7,
+          "meanMargin": -20.25,
+          "meanMatchPoints": 286.31,
+          "meanSe": 12.62,
+          "headToHeadSe": 20.0,
+          "settled": false,
+          "worstMargin": -41.5,
+          "maxRegret": 163.25,
+          "wins": 3,
+          "losses": 5,
           "ties": 0,
-          "roleClass": "dominated",
+          "roleClass": "unsettled",
           "bestCounter": {
-            "id": "scale-switch-core",
-            "margin": -42.0
+            "id": "differential-value",
+            "margin": -41.5
           },
           "bestPrey": {
-            "id": "defense-disruptor",
-            "margin": 26.5
+            "id": "scale-switch-core",
+            "margin": 1.75
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 1.98,
+            "meanDoubleCommits": 1.88,
+            "meanCorridorBlocks": 0.0
+          },
+          "rank": 2,
+          "recordRank": 4
+        },
+        {
+          "id": "scale-switch-core",
+          "name": "Balanced Scale + Switch + Vault",
+          "authors": [
+            "2018 Design Pod"
+          ],
+          "basis": "Two Scale-capable climbers paired with a fast Switch+Vault banker (auto-covers LEVITATE + 2 climbs for FACE THE BOSS).",
+          "nashWeight": 0.0,
+          "meanMargin": -4.75,
+          "meanMatchPoints": 275.5,
+          "meanSe": 17.23,
+          "headToHeadSe": 9.25,
+          "settled": false,
+          "worstMargin": -54.75,
+          "maxRegret": 124.0,
+          "wins": 3,
+          "losses": 5,
+          "ties": 0,
+          "roleClass": "unsettled",
+          "bestCounter": {
+            "id": "scale-dominance",
+            "margin": -54.75
+          },
+          "bestPrey": {
+            "id": "defense-disruptor",
+            "margin": 52.5
+          },
+          "diagnostics": {
+            "meanWindowWaitS": 0.0,
+            "meanDefendS": 0.0,
+            "meanDoubleCommits": 2.75,
             "meanCorridorBlocks": 0.0
           },
           "rank": 3,
-          "recordRank": 4
+          "recordRank": 3
         },
         {
           "id": "differential-value",
@@ -199,29 +202,30 @@
             "2018 Design Pod"
           ],
           "basis": "All-differential fleet testing lower-cost tank drivetrains across Scale, Switch/Vault, and endgame Rung climb.",
-          "nashWeight": 0.0,
-          "meanMargin": 1.94,
-          "meanSe": 15.81,
-          "headToHeadSe": 8.0,
-          "settled": true,
-          "worstMargin": -104.0,
-          "maxRegret": 104.0,
-          "wins": 6,
-          "losses": 2,
+          "nashWeight": 0.0001,
+          "meanMargin": 6.38,
+          "meanMatchPoints": 275.94,
+          "meanSe": 16.5,
+          "headToHeadSe": 14.5,
+          "settled": false,
+          "worstMargin": -109.0,
+          "maxRegret": 109.0,
+          "wins": 5,
+          "losses": 3,
           "ties": 0,
-          "roleClass": "dominated",
+          "roleClass": "unsettled",
           "bestCounter": {
             "id": "scale-dominance",
-            "margin": -104.0
+            "margin": -109.0
           },
           "bestPrey": {
             "id": "defense-disruptor",
-            "margin": 69.5
+            "margin": 78.0
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 2.71,
+            "meanDoubleCommits": 2.78,
             "meanCorridorBlocks": 0.0
           },
           "rank": 4,
@@ -235,28 +239,29 @@
           ],
           "basis": "Pairs a tall Scale cycler and Switch/Vault banker with a heavy zone-denier disrupting the opposing Switch/Exchange lane.",
           "nashWeight": 0.0,
-          "meanMargin": -85.5,
-          "meanSe": 19.86,
-          "headToHeadSe": 61.0,
-          "settled": false,
-          "worstMargin": -146.75,
-          "maxRegret": 188.75,
-          "wins": 1,
-          "losses": 7,
+          "meanMargin": -60.56,
+          "meanMatchPoints": 246.31,
+          "meanSe": 12.51,
+          "headToHeadSe": 24.5,
+          "settled": true,
+          "worstMargin": -137.5,
+          "maxRegret": 187.0,
+          "wins": 2,
+          "losses": 6,
           "ties": 0,
-          "roleClass": "unsettled",
+          "roleClass": "dominated",
           "bestCounter": {
-            "id": "scale-switch-core",
-            "margin": -146.75
+            "id": "scale-dominance",
+            "margin": -137.5
           },
           "bestPrey": {
             "id": "vault-switch-rush",
-            "margin": -26.5
+            "margin": 25.75
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
-            "meanDefendS": 47.3,
-            "meanDoubleCommits": 1.55,
+            "meanDefendS": 47.1,
+            "meanDoubleCommits": 2.1,
             "meanCorridorBlocks": 0.0
           },
           "rank": 5,
@@ -277,8 +282,8 @@
           "redAllianceId": "vault-switch-rush",
           "title": "CP3a Meta (driver=rookie): scale-dominance (BLUE) vs vault-switch-rush (RED)",
           "score": {
-            "blue": 317.0,
-            "red": 432.0
+            "blue": 394.0,
+            "red": 308.0
           }
         }
       ]
@@ -295,74 +300,74 @@
       "payoffMatrix": [
         [
           0.0,
-          -13.25,
-          -145.5,
-          -153.25,
-          -58.0
+          1.5,
+          -118.75,
+          -136.25,
+          -10.5
         ],
         [
-          13.25,
+          -1.5,
           0.0,
-          -137.75,
-          -35.0,
-          -10.0
+          -31.0,
+          -83.0,
+          20.75
         ],
         [
-          145.5,
-          137.75,
+          118.75,
+          31.0,
           0.0,
-          41.25,
-          67.5
+          108.0,
+          26.0
         ],
         [
-          153.25,
-          35.0,
-          -41.25,
+          136.25,
+          83.0,
+          -108.0,
           0.0,
-          75.25
+          79.25
         ],
         [
-          58.0,
-          10.0,
-          -67.5,
-          -75.25,
+          10.5,
+          -20.75,
+          -26.0,
+          -79.25,
           0.0
         ]
       ],
       "cellSeMatrix": [
         [
           0.0,
-          119.75,
-          7.5,
-          27.75,
-          45.5
+          0.5,
+          13.75,
+          22.25,
+          13.0
         ],
         [
-          119.75,
+          0.5,
           0.0,
-          16.75,
-          73.5,
-          46.0
+          80.0,
+          68.0,
+          32.75
         ],
         [
-          7.5,
-          16.75,
+          13.75,
+          80.0,
           0.0,
-          12.75,
-          8.5
+          12.5,
+          4.5
         ],
         [
-          27.75,
-          73.5,
-          12.75,
+          22.25,
+          68.0,
+          12.5,
           0.0,
-          9.75
+          28.75
         ],
         [
-          45.5,
-          46.0,
-          8.5,
-          9.75,
+          13.0,
+          32.75,
+          4.5,
+          28.75,
           0.0
         ]
       ],
@@ -374,29 +379,30 @@
             "2018 Design Pod"
           ],
           "basis": "Three tall-elevator Scale/Switch cyclers contesting Scale ownership all match and stacking endgame Rung climbs.",
-          "nashWeight": 0.9993,
-          "meanMargin": 98.0,
-          "meanSe": 5.98,
-          "headToHeadSe": 12.75,
+          "nashWeight": 0.9995,
+          "meanMargin": 70.94,
+          "meanMatchPoints": 324.75,
+          "meanSe": 20.56,
+          "headToHeadSe": 12.5,
           "settled": true,
-          "worstMargin": 41.25,
-          "maxRegret": 7.75,
-          "wins": 8,
-          "losses": 0,
+          "worstMargin": 26.0,
+          "maxRegret": 53.25,
+          "wins": 7,
+          "losses": 1,
           "ties": 0,
           "roleClass": "meta-staple",
           "bestCounter": {
-            "id": "scale-switch-core",
-            "margin": 41.25
+            "id": "vault-switch-rush",
+            "margin": 26.0
           },
           "bestPrey": {
             "id": "defense-disruptor",
-            "margin": 145.5
+            "margin": 118.75
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 0.24,
+            "meanDoubleCommits": 0.29,
             "meanCorridorBlocks": 0.0
           },
           "rank": 1,
@@ -409,29 +415,30 @@
             "2018 Design Pod"
           ],
           "basis": "Two Scale-capable climbers paired with a fast Switch+Vault banker (auto-covers LEVITATE + 2 climbs for FACE THE BOSS).",
-          "nashWeight": 0.0007,
-          "meanMargin": 55.56,
-          "meanSe": 20.05,
-          "headToHeadSe": 12.75,
+          "nashWeight": 0.0005,
+          "meanMargin": 47.62,
+          "meanMatchPoints": 317.88,
+          "meanSe": 19.53,
+          "headToHeadSe": 12.5,
           "settled": true,
-          "worstMargin": -41.25,
-          "maxRegret": 102.75,
-          "wins": 5,
-          "losses": 3,
+          "worstMargin": -108.0,
+          "maxRegret": 108.0,
+          "wins": 6,
+          "losses": 2,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
             "id": "scale-dominance",
-            "margin": -41.25
+            "margin": -108.0
           },
           "bestPrey": {
             "id": "defense-disruptor",
-            "margin": 153.25
+            "margin": 136.25
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 0.47,
+            "meanDoubleCommits": 0.25,
             "meanCorridorBlocks": 0.0
           },
           "rank": 2,
@@ -445,32 +452,33 @@
           ],
           "basis": "Fast low-CG Switch+Exchange specialists racing FORCE/BOOST/LEVITATE Power Ups while one climber anchors Scale + Rung.",
           "nashWeight": 0.0,
-          "meanMargin": -18.69,
-          "meanSe": 16.5,
-          "headToHeadSe": 9.75,
+          "meanMargin": -28.88,
+          "meanMatchPoints": 284.75,
+          "meanSe": 11.42,
+          "headToHeadSe": 28.75,
           "settled": true,
-          "worstMargin": -75.25,
-          "maxRegret": 127.75,
-          "wins": 3,
-          "losses": 5,
+          "worstMargin": -79.25,
+          "maxRegret": 187.25,
+          "wins": 2,
+          "losses": 6,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
             "id": "scale-switch-core",
-            "margin": -75.25
+            "margin": -79.25
           },
           "bestPrey": {
             "id": "defense-disruptor",
-            "margin": 58.0
+            "margin": 10.5
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 0.33,
+            "meanDoubleCommits": 0.18,
             "meanCorridorBlocks": 0.0
           },
           "rank": 3,
-          "recordRank": 3
+          "recordRank": 5
         },
         {
           "id": "differential-value",
@@ -480,28 +488,29 @@
           ],
           "basis": "All-differential fleet testing lower-cost tank drivetrains across Scale, Switch/Vault, and endgame Rung climb.",
           "nashWeight": 0.0,
-          "meanMargin": -42.38,
-          "meanSe": 37.2,
-          "headToHeadSe": 46.0,
+          "meanMargin": -23.69,
+          "meanMatchPoints": 275.75,
+          "meanSe": 27.5,
+          "headToHeadSe": 32.75,
           "settled": false,
-          "worstMargin": -137.75,
-          "maxRegret": 140.0,
-          "wins": 3,
-          "losses": 5,
+          "worstMargin": -83.0,
+          "maxRegret": 191.0,
+          "wins": 2,
+          "losses": 6,
           "ties": 0,
           "roleClass": "unsettled",
           "bestCounter": {
-            "id": "scale-dominance",
-            "margin": -137.75
+            "id": "scale-switch-core",
+            "margin": -83.0
           },
           "bestPrey": {
-            "id": "defense-disruptor",
-            "margin": 13.25
+            "id": "vault-switch-rush",
+            "margin": 20.75
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 0.0,
-            "meanDoubleCommits": 0.27,
+            "meanDoubleCommits": 0.35,
             "meanCorridorBlocks": 0.0
           },
           "rank": 4,
@@ -515,50 +524,51 @@
           ],
           "basis": "Pairs a tall Scale cycler and Switch/Vault banker with a heavy zone-denier disrupting the opposing Switch/Exchange lane.",
           "nashWeight": 0.0,
-          "meanMargin": -92.5,
-          "meanSe": 32.82,
-          "headToHeadSe": 119.75,
-          "settled": false,
-          "worstMargin": -153.25,
-          "maxRegret": 194.5,
-          "wins": 1,
-          "losses": 7,
+          "meanMargin": -66.0,
+          "meanMatchPoints": 242.75,
+          "meanSe": 7.3,
+          "headToHeadSe": 0.5,
+          "settled": true,
+          "worstMargin": -136.25,
+          "maxRegret": 244.25,
+          "wins": 3,
+          "losses": 5,
           "ties": 0,
-          "roleClass": "unsettled",
+          "roleClass": "dominated",
           "bestCounter": {
             "id": "scale-switch-core",
-            "margin": -153.25
+            "margin": -136.25
           },
           "bestPrey": {
             "id": "differential-value",
-            "margin": -13.25
+            "margin": 1.5
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
             "meanDefendS": 47.3,
-            "meanDoubleCommits": 0.25,
+            "meanDoubleCommits": 0.14,
             "meanCorridorBlocks": 0.0
           },
           "rank": 5,
-          "recordRank": 5
+          "recordRank": 3
         }
       ],
       "activeMetaCycle": false,
       "championId": "scale-dominance",
-      "topCounterId": "scale-switch-core",
+      "topCounterId": "vault-switch-rush",
       "featuredReplays": [
         {
-          "runId": "cp3a-driver-veteran-scale-dominance-vs-scale-switch-core",
+          "runId": "cp3a-driver-veteran-scale-dominance-vs-vault-switch-rush",
           "kind": "champion-vs-counter",
           "pressure": "driver=veteran",
           "mode": "physics3d",
           "seed": 1,
           "blueAllianceId": "scale-dominance",
-          "redAllianceId": "scale-switch-core",
-          "title": "CP3a Meta (driver=veteran): scale-dominance (BLUE) vs scale-switch-core (RED)",
+          "redAllianceId": "vault-switch-rush",
+          "title": "CP3a Meta (driver=veteran): scale-dominance (BLUE) vs vault-switch-rush (RED)",
           "score": {
-            "blue": 383.0,
-            "red": 245.0
+            "blue": 284.0,
+            "red": 312.0
           }
         }
       ]
@@ -575,74 +585,74 @@
       "payoffMatrix": [
         [
           0.0,
-          -60.0,
-          -137.75,
-          -99.75,
-          -28.25
+          95.25,
+          -52.5,
+          -118.25,
+          -41.0
         ],
         [
-          60.0,
+          -95.25,
           0.0,
-          -127.5,
-          18.5,
-          9.75
+          -119.75,
+          -105.25,
+          -36.5
         ],
         [
-          137.75,
-          127.5,
+          52.5,
+          119.75,
           0.0,
-          120.75,
-          99.5
+          65.25,
+          87.25
         ],
         [
-          99.75,
-          -18.5,
-          -120.75,
+          118.25,
+          105.25,
+          -65.25,
           0.0,
-          20.0
+          85.25
         ],
         [
-          28.25,
-          -9.75,
-          -99.5,
-          -20.0,
+          41.0,
+          36.5,
+          -87.25,
+          -85.25,
           0.0
         ]
       ],
       "cellSeMatrix": [
         [
           0.0,
-          3.0,
-          10.75,
-          32.25,
-          20.25
+          12.25,
+          35.0,
+          28.75,
+          4.5
         ],
         [
-          3.0,
+          12.25,
           0.0,
-          37.0,
-          1.0,
-          37.75
+          35.25,
+          1.25,
+          14.0
         ],
         [
-          10.75,
-          37.0,
+          35.0,
+          35.25,
           0.0,
-          15.75,
-          13.0
+          25.25,
+          10.25
         ],
         [
-          32.25,
-          1.0,
-          15.75,
+          28.75,
+          1.25,
+          25.25,
           0.0,
-          10.0
+          29.75
         ],
         [
-          20.25,
-          37.75,
-          13.0,
-          10.0,
+          4.5,
+          14.0,
+          10.25,
+          29.75,
           0.0
         ]
       ],
@@ -654,24 +664,25 @@
             "2018 Design Pod"
           ],
           "basis": "Three tall-elevator Scale/Switch cyclers contesting Scale ownership all match and stacking endgame Rung climbs.",
-          "nashWeight": 1.0,
-          "meanMargin": 121.38,
-          "meanSe": 10.9,
-          "headToHeadSe": 13.0,
+          "nashWeight": 0.9993,
+          "meanMargin": 81.19,
+          "meanMatchPoints": 333.06,
+          "meanSe": 14.16,
+          "headToHeadSe": 25.25,
           "settled": true,
-          "worstMargin": 99.5,
-          "maxRegret": 0.0,
+          "worstMargin": 52.5,
+          "maxRegret": 65.75,
           "wins": 8,
           "losses": 0,
           "ties": 0,
           "roleClass": "meta-staple",
           "bestCounter": {
-            "id": "vault-switch-rush",
-            "margin": 99.5
+            "id": "defense-disruptor",
+            "margin": 52.5
           },
           "bestPrey": {
-            "id": "defense-disruptor",
-            "margin": 137.75
+            "id": "differential-value",
+            "margin": 119.75
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
@@ -683,30 +694,31 @@
           "recordRank": 1
         },
         {
-          "id": "vault-switch-rush",
-          "name": "Switch + Vault Power-Up Rush",
+          "id": "scale-switch-core",
+          "name": "Balanced Scale + Switch + Vault",
           "authors": [
             "2018 Design Pod"
           ],
-          "basis": "Fast low-CG Switch+Exchange specialists racing FORCE/BOOST/LEVITATE Power Ups while one climber anchors Scale + Rung.",
-          "nashWeight": 0.0,
-          "meanMargin": -25.25,
-          "meanSe": 11.47,
-          "headToHeadSe": 13.0,
+          "basis": "Two Scale-capable climbers paired with a fast Switch+Vault banker (auto-covers LEVITATE + 2 climbs for FACE THE BOSS).",
+          "nashWeight": 0.0007,
+          "meanMargin": 60.88,
+          "meanMatchPoints": 320.56,
+          "meanSe": 12.12,
+          "headToHeadSe": 25.25,
           "settled": true,
-          "worstMargin": -99.5,
-          "maxRegret": 140.75,
-          "wins": 3,
-          "losses": 5,
+          "worstMargin": -65.25,
+          "maxRegret": 65.25,
+          "wins": 6,
+          "losses": 2,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
             "id": "scale-dominance",
-            "margin": -99.5
+            "margin": -65.25
           },
           "bestPrey": {
             "id": "defense-disruptor",
-            "margin": 28.25
+            "margin": 118.25
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
@@ -715,33 +727,34 @@
             "meanCorridorBlocks": 0.0
           },
           "rank": 2,
-          "recordRank": 4
+          "recordRank": 2
         },
         {
-          "id": "scale-switch-core",
-          "name": "Balanced Scale + Switch + Vault",
+          "id": "vault-switch-rush",
+          "name": "Switch + Vault Power-Up Rush",
           "authors": [
             "2018 Design Pod"
           ],
-          "basis": "Two Scale-capable climbers paired with a fast Switch+Vault banker (auto-covers LEVITATE + 2 climbs for FACE THE BOSS).",
+          "basis": "Fast low-CG Switch+Exchange specialists racing FORCE/BOOST/LEVITATE Power Ups while one climber anchors Scale + Rung.",
           "nashWeight": 0.0,
-          "meanMargin": -4.88,
-          "meanSe": 9.32,
-          "headToHeadSe": 10.0,
+          "meanMargin": -23.75,
+          "meanMatchPoints": 293.88,
+          "meanSe": 8.68,
+          "headToHeadSe": 29.75,
           "settled": true,
-          "worstMargin": -120.75,
-          "maxRegret": 146.0,
+          "worstMargin": -87.25,
+          "maxRegret": 150.5,
           "wins": 4,
           "losses": 4,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
             "id": "scale-dominance",
-            "margin": -120.75
+            "margin": -87.25
           },
           "bestPrey": {
             "id": "defense-disruptor",
-            "margin": 99.75
+            "margin": 41.0
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
@@ -753,41 +766,6 @@
           "recordRank": 3
         },
         {
-          "id": "differential-value",
-          "name": "Differential Value Fleet",
-          "authors": [
-            "2018 Design Pod"
-          ],
-          "basis": "All-differential fleet testing lower-cost tank drivetrains across Scale, Switch/Vault, and endgame Rung climb.",
-          "nashWeight": 0.0,
-          "meanMargin": -9.81,
-          "meanSe": 13.24,
-          "headToHeadSe": 1.0,
-          "settled": true,
-          "worstMargin": -127.5,
-          "maxRegret": 127.5,
-          "wins": 5,
-          "losses": 3,
-          "ties": 0,
-          "roleClass": "dominated",
-          "bestCounter": {
-            "id": "scale-dominance",
-            "margin": -127.5
-          },
-          "bestPrey": {
-            "id": "defense-disruptor",
-            "margin": 60.0
-          },
-          "diagnostics": {
-            "meanWindowWaitS": 0.0,
-            "meanDefendS": 0.0,
-            "meanDoubleCommits": 0.0,
-            "meanCorridorBlocks": 0.0
-          },
-          "rank": 4,
-          "recordRank": 2
-        },
-        {
           "id": "defense-disruptor",
           "name": "Scale Scorer + Counter-Defense Denier",
           "authors": [
@@ -795,27 +773,64 @@
           ],
           "basis": "Pairs a tall Scale cycler and Switch/Vault banker with a heavy zone-denier disrupting the opposing Switch/Exchange lane.",
           "nashWeight": 0.0,
-          "meanMargin": -81.44,
-          "meanSe": 9.92,
-          "headToHeadSe": 3.0,
+          "meanMargin": -29.12,
+          "meanMatchPoints": 263.88,
+          "meanSe": 11.78,
+          "headToHeadSe": 4.5,
           "settled": true,
-          "worstMargin": -137.75,
-          "maxRegret": 220.5,
+          "worstMargin": -118.25,
+          "maxRegret": 183.5,
+          "wins": 2,
+          "losses": 6,
+          "ties": 0,
+          "roleClass": "dominated",
+          "bestCounter": {
+            "id": "scale-switch-core",
+            "margin": -118.25
+          },
+          "bestPrey": {
+            "id": "differential-value",
+            "margin": 95.25
+          },
+          "diagnostics": {
+            "meanWindowWaitS": 0.0,
+            "meanDefendS": 47.1,
+            "meanDoubleCommits": 0.0,
+            "meanCorridorBlocks": 0.0
+          },
+          "rank": 4,
+          "recordRank": 4
+        },
+        {
+          "id": "differential-value",
+          "name": "Differential Value Fleet",
+          "authors": [
+            "2018 Design Pod"
+          ],
+          "basis": "All-differential fleet testing lower-cost tank drivetrains across Scale, Switch/Vault, and endgame Rung climb.",
+          "nashWeight": 0.0,
+          "meanMargin": -89.19,
+          "meanMatchPoints": 239.44,
+          "meanSe": 9.97,
+          "headToHeadSe": 12.25,
+          "settled": true,
+          "worstMargin": -119.75,
+          "maxRegret": 213.5,
           "wins": 0,
           "losses": 8,
           "ties": 0,
           "roleClass": "dominated",
           "bestCounter": {
             "id": "scale-dominance",
-            "margin": -137.75
+            "margin": -119.75
           },
           "bestPrey": {
             "id": "vault-switch-rush",
-            "margin": -28.25
+            "margin": -36.5
           },
           "diagnostics": {
             "meanWindowWaitS": 0.0,
-            "meanDefendS": 47.1,
+            "meanDefendS": 0.0,
             "meanDoubleCommits": 0.0,
             "meanCorridorBlocks": 0.0
           },
@@ -825,20 +840,20 @@
       ],
       "activeMetaCycle": false,
       "championId": "scale-dominance",
-      "topCounterId": "vault-switch-rush",
+      "topCounterId": "defense-disruptor",
       "featuredReplays": [
         {
-          "runId": "cp3a-driver-elite-scale-dominance-vs-vault-switch-rush",
+          "runId": "cp3a-driver-elite-scale-dominance-vs-defense-disruptor",
           "kind": "champion-vs-counter",
           "pressure": "driver=elite",
           "mode": "physics3d",
           "seed": 1,
           "blueAllianceId": "scale-dominance",
-          "redAllianceId": "vault-switch-rush",
-          "title": "CP3a Meta (driver=elite): scale-dominance (BLUE) vs vault-switch-rush (RED)",
+          "redAllianceId": "defense-disruptor",
+          "title": "CP3a Meta (driver=elite): scale-dominance (BLUE) vs defense-disruptor (RED)",
           "score": {
-            "blue": 211.0,
-            "red": 371.0
+            "blue": 264.0,
+            "red": 319.0
           }
         }
       ]

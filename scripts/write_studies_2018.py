@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 KICKOFF = ROOT / "kickoff"
 STUDIES_DIR = KICKOFF / "studies"
 CONTEXTS_DIR = KICKOFF / "contexts"
-KERNEL_REV = "a699226350fba90b66a172639b793497039a79f5"
+KERNEL_REV = "7264c19767aef48eeb236efa3ae1d4be73a90bbf"
 MATCH_SECONDS = 150
 
 

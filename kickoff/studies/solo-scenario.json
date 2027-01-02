@@ -32,8 +32,8 @@
       "behavior": "behaviors/cycler-climb.json",
       "driver": "veteran",
       "startXY": [
-        5.45,
-        -1.15
+        7.77,
+        -2.55
       ],
       "startYawRad": 3.1416
     }

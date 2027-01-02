@@ -1,14 +1,14 @@
 {
   "schema": "agent-frc/concept-handoff@1",
   "handoffId": "ch-elevator-swerve-scale-ef2de9126e",
-  "createdAt": "2027-01-02T00:54:17.421Z",
+  "createdAt": "2027-01-02T02:15:05.177Z",
   "origin": {
     "mode": "promoted",
     "selectionFile": "kickoff/concept-selection.json",
     "studyId": "ranking",
     "candidateId": "elevator-swerve-scale",
     "architectureName": "Linear-Elevator Swerve Scale + Rung Climber",
-    "basis": "Unanimous #1 across all 5 studies on agent-frc v0.235.0 / kernel a699226: Tier-1 kinematic ranking (+68.88 mean margin, +17.50 worst margin, 2.875 RP, maximumRegret 16.5 — the only candidate positive in all 4 contexts), Tier-2 physics3d solo-scoring (192.0 pts, matchQc PASS, 18-21 cubes, Rung latch 138.7-140.5 s), partners (+14.25 vs -47.62 for non-climbing sprinter-no-climb when partners cannot climb), break-even (#1 with drive.topSpeed >= 12.8 ft/s and liftRate >= 1.4 m/s), and scale-vs-vault (#1, Scale-led beats Switch+Vault-led by +83.5 pts). Statistical status on ranking: pareto-co-leaders (leaderSeparatedFromRunnerUp: false; co-leader sprinter-no-climb at +50.38, pairedGap 18.5 +/- 13.5, collapses to -47.62 in partners). Selected elevator-swerve-scale for full-context robustness and self-sufficient 2.13 m Rung climbing.",
+    "basis": "Refreshed on agent-frc v0.237.0 / kernel 7264c19 with wall-backed starts and 0 violations across all 252 CP4 matches: #1 in Tier-1 kinematic ranking (+104.06 mean margin, +85.75 worst margin, 3.000 RP, maximumRegret 32 — positive in all 4 contexts), tied #1 in Tier-2 physics3d solo-scoring (186.0 pts, 0 violations, vs 169.0 tank and 157.0 non-climbing), positive in partners (+7.25 vs -16.75 sprinter-no-climb), and +118.5 pt advantage for Scale-led vs Switch+Vault-led priority. Statistical status on ranking: pareto-co-leaders (leaderSeparatedFromRunnerUp: false; co-leader sprinter-no-climb at +95.25, pairedGap 8.81 +/- 17.96, drops to -16.75 in partners).",
     "actor": {
       "kind": "students",
       "who": "2018 Design Pod"

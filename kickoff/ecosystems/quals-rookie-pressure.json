@@ -29,9 +29,9 @@
       "driver": "rookie"
     },
     "R3": {
-      "bot": "../bots/vault-specialist.json",
-      "behavior": "../behaviors/cycler-park.json",
-      "archetypeId": "vault-specialist",
+      "bot": "../bots/switch-denier.json",
+      "behavior": "../behaviors/zone-denier.json",
+      "archetypeId": "switch-denier",
       "driver": "rookie"
     }
   }

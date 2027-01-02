@@ -1,7 +1,7 @@
 # 2018 FIRST POWER UP Strategy & Meta Synthesis (CP1–CP3a)
 
 > **Blind-history cutoff:** All external mechanism priors in this study use the exclusive pre-2018 cutoff (`--before 2018`, `maxSeasonSeen: 2017`, zero 2018+ team, robot, or championship references).  
-> **Runtime:** `agent-frc v0.235.0` pinned to `frc-design-kernel @ a699226350fba90b66a172639b793497039a79f5` (Python `3.14.10`, native `game_model.Referee` scoring across Auto-Run, Switch, Scale, Vault/Power-Ups, Park, and Rung Climb).
+> **Runtime:** `agent-frc v0.237.0` pinned to `frc-design-kernel @ 7264c19767aef48eeb236efa3ae1d4be73a90bbf` (Python `3.14.10`, native `game_model.Referee` scoring across Auto-Run, Switch, Scale, Vault/Power-Ups, Park, and Rung Climb).
 
 ## 1. CP1 Scope & Conservation Grounding
 
@@ -27,13 +27,13 @@ Tier-1 `kinematic` sweeps (`n=3` seeds) and Tier-2 `physics3d` confirmation spot
 
 Both `kinematic` and `physics3d` solo baselines complete **7/7 lifecycle stages `[OK]`** and score **`BLUE = 192.0`** natively (`ach.auto-run: 1`, `ach.climbing: 1`, `ach.scale-ownership-est: 1`, `ach.scale-ownership-sec: 145`, `award.climbing` on `thing.rung blue 1` at `140.3 s` / `141.7 s`). The sole `matchQc` flag (`solo_expectation_audit_failed`) is expected: the kernel's discrete linear expectation estimates `83.9 [58.7–109.1]`, whereas native `game_model.Referee` credits continuous passive Scale ownership seconds.
 
-### Tier-2 `physics3d` Whole-Match Schedule Comparison (`cp2-combo-*`)
+### Tier-2 `physics3d` Whole-Match Schedule Comparison (`cp2-combo-*`, `v0.237.0`, `0` violations)
 
-| Replay Run ID | Schedule Priorities (Scale / Switch / Exch / OppSw) | BLUE pts (RP) | RED pts (RP) | Key Outcome |
-| --- | --- | ---: | ---: | --- |
-| `cp2-combo-balanced` | `4.0 / 3.0 / 2.5 / 1.2` | **328.0** (1 RP) | 359.0 (2 RP) | 31 placements, 118 s Scale, 247 s Switch, 13 Vault cubes, 2 climbs. |
-| `cp2-combo-scale-focus` | `6.0 / 2.5 / 1.5 / 1.0` | **328.0** (1 RP) | 359.0 (2 RP) | Matches balanced trajectory because Scale already led priority order. |
-| `cp2-combo-switch-vault` | `1.0 / 4.5 / 5.0 / 1.5` | **301.0** (1 RP) | **401.0** (2 RP) | Abandoning Scale ceded 145 s Scale control to RED (-27 BLUE / +42 RED). |
+| Replay Run ID | Schedule Priorities (Scale / Switch / Exch / OppSw) | BLUE Fleet (`B1 / B2 / B3`) | BLUE pts (RP) | RED pts (RP) | Violations | Key Outcome |
+| --- | --- | --- | ---: | ---: | :---: | --- |
+| `cp2-combo-balanced` | `4.0 / 3.0 / 2.5 / 1.2` | `scale-switch-cycler` / `switch-vault-banker` / `scale-rung-climber` | **298.0** (1 RP) | 331.0 (3 RP) | **0** | Balanced: 33 Scale, 165 Switch, 25 Vault, 31 placed, 1 climb, 12.1° peak pitch. |
+| `cp2-combo-scale-focus` | `6.0 / 2.0 / 1.0 / 0.8` | `scale-switch-cycler` / `scale-switch-cycler` / `scale-rung-climber` | **405.0** (2 RP) | 262.0 (1 RP) | **0** | Triple Scale-capable: **151 Scale**, 134 Switch, 45 Vault, 30 placed, 1 climb, 20.7° peak pitch. |
+| `cp2-combo-switch-vault` | `1.0 / 4.5 / 5.0 / 1.5` | `scale-switch-cycler` / `switch-vault-banker` / `scale-rung-climber` | **299.0** (1 RP) | **419.0** (3 RP) | **0** | Switch+Vault rush: 10 Scale, **169 Switch**, 45 Vault, 31 placed, 1 climb, 13.3° peak pitch. |
 
 ### Pre-2018 Compendium Priors & Archetype Search (`--before 2018`)
 
@@ -55,16 +55,16 @@ Five contrasting, `concept-check` passing archetypes (`5/5 valid & feasible`) ar
 
 | Alliance Composition | `driver=rookie` | `driver=veteran` | `driver=elite` |
 | --- | --- | --- | --- |
-| **`scale-dominance`** (2× `scale-switch-cycler` + 1× `scale-rung-climber`) | **7-1-0, +70.8 ± 11.9, Nash 100%** | **8-0-0, +98.0 ± 6.0, Nash 100% (`meta-staple`)** | **8-0-0, +121.4 ± 10.9, Nash 100% (`meta-staple`)** |
-| `scale-switch-core` | 5-3-0, +31.9 ± 13.4 | 5-3-0, +55.6 ± 20.1 | 4-4-0, -4.9 ± 9.3 |
-| `vault-switch-rush` | 1-7-0, -19.1 ± 10.9 | 3-5-0, -18.7 ± 16.5 | 3-5-0, -25.2 ± 11.5 |
-| `differential-value` | 6-2-0, +1.9 ± 15.8 | 3-5-0, -42.4 ± 37.2 | 5-3-0, -9.8 ± 13.2 |
-| `defense-disruptor` | 1-7-0, -85.5 ± 19.9 | 1-7-0, -92.5 ± 32.8 | 0-8-0, -81.4 ± 9.9 |
+| **`scale-dominance`** (2× `scale-switch-cycler` + 1× `scale-rung-climber`) | **7-1-0, +79.2 ± 17.3, Nash 100.0%** | **7-1-0, +70.9 ± 20.6, Nash 100.0% (`meta-staple`)** | **8-0-0, +81.2 ± 14.2, Nash 99.9% (`meta-staple`)** |
+| `scale-switch-core` | 3-5-0, -4.8 ± 17.2 | 6-2-0, +47.6 ± 19.5 | 6-2-0, +60.9 ± 12.1 |
+| `vault-switch-rush` | 3-5-0, -20.2 ± 12.6 | 2-6-0, -28.9 ± 11.4 | 4-4-0, -23.8 ± 8.7 |
+| `differential-value` | 5-3-0, +6.4 ± 16.5 | 2-6-0, -23.7 ± 27.5 | 0-8-0, -89.2 ± 10.0 |
+| `defense-disruptor` | 2-6-0, -60.6 ± 12.5 | 3-5-0, -66.0 ± 7.3 | 2-6-0, -29.1 ± 11.8 |
 
 *Coverage note:* 14/15 alliance slots match approved CP2 archetypes directly; `differential-value` slot 3 pairs `switch-denier` with `cycler-park` instead of `zone-denier` (recorded honestly in `meta-matrix.json`).
 
 **Selected Role (`role-selection.json`):** **`scale-switch-cycler`** (fallback: **`scale-rung-climber`**).  
-Scale ownership dominates every driver tier and scales monotonically with execution quality (`+70.8` rookie → `+98.0` veteran → `+121.4` elite, undefeated `8-0-0` at veteran and elite). Abandoning Scale for Vault rush or full-time defense consistently loses 40–150 pts across all tested ecosystems.
+Scale ownership dominates every driver tier (`+79.2` rookie, `+70.9` veteran, `+81.2` elite, `~100%` Nash across all three, undefeated `8-0-0` at elite). All 3 packed `cp3a-*` `physics3d` replays (`rookie`, `veteran`, `elite`) record **`0` violations**. Abandoning Scale for Vault rush or full-time defense consistently loses across all tested ecosystems.
 
 **Exported CP3b/CP4 Ecosystems (`kickoff/ecosystems/`):**
 - `emergent-champion-mirror.json`

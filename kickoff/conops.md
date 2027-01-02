@@ -6,7 +6,7 @@
 
 ## Match Operating Loop (150 s)
 
-1. **AUTO (0–15 s):** Start behind `zone.auto-line` (`x = ±5.45 m`) with 1 preloaded `POWER CUBE`. Cross the `x = ±5.182 m` auto-line (`ach.auto-run`, +5 pts/robot), deliver the preload to `thing.scale-plate` (~1.90 m) or alliance `thing.switch-plate` (~0.61 m), and acquire a nearby cube from `zone.power-cube-zone` / staging line if time permits.
+1. **AUTO (0–15 s):** Start backed against `thing.alliance-wall` (`x = ±7.77 m`, strictly outside `zone.exchange-zone`) with 1 preloaded `POWER CUBE`. Cross the `x = ±5.182 m` auto-line (`ach.auto-run`, +5 pts/robot), deliver the preload to `thing.scale-plate` (~1.90 m) or alliance `thing.switch-plate` (~0.61 m), and acquire a nearby cube from `zone.power-cube-zone` / staging line if time permits.
 2. **TELEOP (15–120 s):** Repeat single-cube acquire–travel–place cycles (1-cube possession limit) prioritizing:
    - **High-leverage balance plates:** contest `thing.scale-plate` (neutral, 1 pt/s + 2 pt establish in Auto / 1 pt in Teleop) and own `thing.switch-plate`, with opportunistic placement onto opposing `thing.switch-plate` to disrupt red Switch seconds.
    - **Power Up banking (`thing.exchange` → `thing.vault`):** feed cubes through the lower Exchange opening (`0.25 m`) into the Vault columns to reach `LEVITATE` (30 pts, 1 robot cap), `BOOST` (double ownership pts for 10 s), and `FORCE` (override plate ownership for 10 s) when aligned with active ownership.

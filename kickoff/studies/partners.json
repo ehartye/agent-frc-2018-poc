@@ -2,7 +2,7 @@
   "schema": "agent-frc/concept-study@2",
   "side": "blue",
   "mode": "kinematic",
-  "kernelRevision": "a699226350fba90b66a172639b793497039a79f5",
+  "kernelRevision": "7264c19767aef48eeb236efa3ae1d4be73a90bbf",
   "seconds": 150,
   "id": "partners",
   "basis": "Partner versatility across 4 partner compositions plus base scenario pair (seeds 1-2, Tier-1 kinematic).",
@@ -16,11 +16,11 @@
       "basis": "Linear-elevator swerve Scale + Switch cycler with 2.13 m Rung climb.",
       "concept": {
         "file": "../concepts/elevator-swerve-scale.json",
-        "sha256": "c2d600773151f5ccf9c4b597e3f51d41425103a10f8ea60c05edcb71a08d3bee"
+        "sha256": "4b141712820ea92cc8a3d05f221d86f0d30544008e62aa9bdd8c940e3e974b3d"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -28,11 +28,11 @@
       "basis": "Differential (tank) drivetrain baseline matching linear-elevator Scale reach and Rung climb.",
       "concept": {
         "file": "../concepts/elevator-tank-scale.json",
-        "sha256": "0723ac9827ff83bdc069d83b70bbffc366cf91d9bb4f5370edf8b0bf36de7ea1"
+        "sha256": "5b186f216b19058d04964fe9644de903d975b553c1ab4b8f89303e8e26a41e81"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -40,11 +40,11 @@
       "basis": "Dual-face (front/back) pass-through elevator swerve cycler with 2.13 m Rung climb.",
       "concept": {
         "file": "../concepts/dualfaces-passthrough-cycler.json",
-        "sha256": "c35432d46bf0a2543b4ae57b628e6d067d75ffb02c4a5fe0248429ac13ca091d"
+        "sha256": "dfbf0235c3e55c775acce65273530aca49899689f1628c6ebcf111f2a4c9f184"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -52,11 +52,11 @@
       "basis": "Low-CG fast Switch + Exchange/Vault banker with Platform park endgame.",
       "concept": {
         "file": "../concepts/compact-switch-vault.json",
-        "sha256": "64c85d3fa87a3bb1f00ef7293630a5ac1c6817886883ed0459ac2327f56ef124"
+        "sha256": "1507291b04f013d8c9ae80ecba1279c01826e8f4de8de9545d7a0b108cadb33e"
       },
       "behavior": {
         "file": "../behaviors/cycler-park.json",
-        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+        "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
       }
     },
     {
@@ -64,11 +64,11 @@
       "basis": "Dual-face pivoting-arm Scale + Switch contester with extended standoff reach and Rung climb.",
       "concept": {
         "file": "../concepts/pivot-arm-contester.json",
-        "sha256": "664b6a55fee8b2ecf13a972968d386de352cfeb31c065c625e5590fbc41fdea6"
+        "sha256": "fd7d8032efd42c3838e347eac93da4e8ce0150f0fc61cdd2facfc2d908e69511"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -76,11 +76,11 @@
       "basis": "Max-throughput lightweight swerve Scale/Switch/Vault sprinter omitting climb hardware.",
       "concept": {
         "file": "../concepts/sprinter-no-climb.json",
-        "sha256": "4d000f82ee6d74a5c354e9d38b03d5f9d2793a12fb1047e42d88d4c5e724a90b"
+        "sha256": "e21d2b0f10d1c96720a56e69113db0d65f664d9fdde86a922dd99b298c108113"
       },
       "behavior": {
         "file": "../behaviors/cycler-park.json",
-        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+        "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
       }
     }
   ],
@@ -103,7 +103,7 @@
       "basis": "Rookie Switch+Vault and Vault specialist partners (no partner climb).",
       "ecosystem": {
         "file": "../contexts/partner-weak.json",
-        "sha256": "46a179013ee99708789e14b6320bfe8057aa4df2dba05531feb2c201b2078f77"
+        "sha256": "6e7b325781574987ff0e32737a3d9b3224bf4653b7faee8748dcc77ce1c09934"
       }
     },
     {
@@ -111,7 +111,7 @@
       "basis": "Elite Scale+Switch and Scale+Rung climbing partners.",
       "ecosystem": {
         "file": "../contexts/partner-strong.json",
-        "sha256": "d13ba8de22811495d63ff99703cbb9f5d59a9851f11ee05f637373eded7ee348"
+        "sha256": "c4011ff5bf699337858bb8dd042b0bd8ff69ca29868acb0eddf97cc6054a205c"
       }
     },
     {
@@ -119,7 +119,7 @@
       "basis": "One Scale+Rung climber plus one Exchange/Vault specialist.",
       "ecosystem": {
         "file": "../contexts/partner-mixed.json",
-        "sha256": "59c35c543d7eb1013ced920c87d8ffba5247fe3ba00596deca5050d80685e973"
+        "sha256": "411d54b27a387f9a86a12c71a30d3f2cbf2888bb628ba5056ad1a432719e2c46"
       }
     },
     {
@@ -127,7 +127,7 @@
       "basis": "Two Exchange/Vault/Switch non-climbing partners.",
       "ecosystem": {
         "file": "../contexts/partner-vault-heavy.json",
-        "sha256": "7b69020d9d9d1bfd5df2d85550fce005c3a85fbd2bc94c8060de3b44b72debaa"
+        "sha256": "c1ab73dacf4e3470e3bcbed70e6f5d36f1ca410c1f1d9b899e8d6068e9fe3283"
       }
     }
   ],
