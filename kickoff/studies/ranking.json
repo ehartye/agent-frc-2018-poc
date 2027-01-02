@@ -18,11 +18,11 @@
       "basis": "Linear-elevator swerve Scale + Switch cycler with 2.13 m Rung climb.",
       "concept": {
         "file": "../concepts/elevator-swerve-scale.json",
-        "sha256": "c2d600773151f5ccf9c4b597e3f51d41425103a10f8ea60c05edcb71a08d3bee"
+        "sha256": "4b141712820ea92cc8a3d05f221d86f0d30544008e62aa9bdd8c940e3e974b3d"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -30,11 +30,11 @@
       "basis": "Differential (tank) drivetrain baseline matching linear-elevator Scale reach and Rung climb.",
       "concept": {
         "file": "../concepts/elevator-tank-scale.json",
-        "sha256": "0723ac9827ff83bdc069d83b70bbffc366cf91d9bb4f5370edf8b0bf36de7ea1"
+        "sha256": "5b186f216b19058d04964fe9644de903d975b553c1ab4b8f89303e8e26a41e81"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -42,11 +42,11 @@
       "basis": "Dual-face (front/back) pass-through elevator swerve cycler with 2.13 m Rung climb.",
       "concept": {
         "file": "../concepts/dualfaces-passthrough-cycler.json",
-        "sha256": "c35432d46bf0a2543b4ae57b628e6d067d75ffb02c4a5fe0248429ac13ca091d"
+        "sha256": "dfbf0235c3e55c775acce65273530aca49899689f1628c6ebcf111f2a4c9f184"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -54,11 +54,11 @@
       "basis": "Low-CG fast Switch + Exchange/Vault banker with Platform park endgame.",
       "concept": {
         "file": "../concepts/compact-switch-vault.json",
-        "sha256": "64c85d3fa87a3bb1f00ef7293630a5ac1c6817886883ed0459ac2327f56ef124"
+        "sha256": "1507291b04f013d8c9ae80ecba1279c01826e8f4de8de9545d7a0b108cadb33e"
       },
       "behavior": {
         "file": "../behaviors/cycler-park.json",
-        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+        "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
       }
     },
     {
@@ -66,11 +66,11 @@
       "basis": "Dual-face pivoting-arm Scale + Switch contester with extended standoff reach and Rung climb.",
       "concept": {
         "file": "../concepts/pivot-arm-contester.json",
-        "sha256": "664b6a55fee8b2ecf13a972968d386de352cfeb31c065c625e5590fbc41fdea6"
+        "sha256": "fd7d8032efd42c3838e347eac93da4e8ce0150f0fc61cdd2facfc2d908e69511"
       },
       "behavior": {
         "file": "../behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       }
     },
     {
@@ -78,11 +78,11 @@
       "basis": "Max-throughput lightweight swerve Scale/Switch/Vault sprinter omitting climb hardware.",
       "concept": {
         "file": "../concepts/sprinter-no-climb.json",
-        "sha256": "4d000f82ee6d74a5c354e9d38b03d5f9d2793a12fb1047e42d88d4c5e724a90b"
+        "sha256": "e21d2b0f10d1c96720a56e69113db0d65f664d9fdde86a922dd99b298c108113"
       },
       "behavior": {
         "file": "../behaviors/cycler-park.json",
-        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+        "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
       }
     }
   ],
@@ -123,7 +123,7 @@
       "slot": "B1",
       "ecosystem": {
         "file": "../contexts/counter-defense-denier.json",
-        "sha256": "6f6ad7a227778c7503fd3150d56681cf1ac8b1c49d964d1e40701cb6f631c8be"
+        "sha256": "c07a6daeeac35a275e0c05bc34482396df26484ba7d96a7e31a54d7b81056ac9"
       },
       "basis": "Opponent fields a dedicated Switch/Exchange zone denier alongside two scorers."
     }

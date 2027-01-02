@@ -1,7 +1,7 @@
 {
   "schema": "agent-frc/kickoff-candidate-pool@1",
   "status": "approved",
-  "recordedAt": "2027-01-01T23:24:05.086Z",
+  "recordedAt": "2027-01-02T00:52:05.787Z",
   "actor": {
     "kind": "students",
     "who": "2018 Design Pod"
@@ -17,25 +17,25 @@
       "name": "Linear-Elevator Swerve Scale + Rung Climber",
       "concept": {
         "file": "concepts/elevator-swerve-scale.json",
-        "sha256": "c2d600773151f5ccf9c4b597e3f51d41425103a10f8ea60c05edcb71a08d3bee"
+        "sha256": "4b141712820ea92cc8a3d05f221d86f0d30544008e62aa9bdd8c940e3e974b3d"
       },
       "behavior": {
         "file": "behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       },
       "allowedBehaviors": [
         {
           "file": "behaviors/cycler-climb.json",
-          "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+          "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
         },
         {
           "file": "behaviors/cycler-park.json",
-          "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+          "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
         }
       ],
       "checkReceipt": {
         "file": "checks/elevator-swerve-scale.json",
-        "sha256": "b3ac0b55ce9c5e3cdcd836549dbc2434793c984bc7c5de3a30fcb9d3e3bfa089",
+        "sha256": "9fc53fe45795f190758502269378662d02dfcc60d28c407ba2e72cec10f2d040",
         "feasible": true
       },
       "betsOn": "Omnidirectional swerve agility around Switch/Scale/Exchange, proven two-stage linear carriage packaging, full Scale + 2.13 m Rung reach (+25 pts over park), and CP3a scale-dominance alignment.",
@@ -51,26 +51,26 @@
       "name": "Linear-Elevator Tank Scale + Rung Climber",
       "concept": {
         "file": "concepts/elevator-tank-scale.json",
-        "sha256": "0723ac9827ff83bdc069d83b70bbffc366cf91d9bb4f5370edf8b0bf36de7ea1"
+        "sha256": "5b186f216b19058d04964fe9644de903d975b553c1ab4b8f89303e8e26a41e81"
       },
       "behavior": {
         "file": "behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       },
       "allowedBehaviors": [
         {
           "file": "behaviors/cycler-climb.json",
-          "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+          "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
         },
         {
           "file": "behaviors/cycler-park.json",
-          "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+          "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
         }
       ],
       "baselineControl": true,
       "checkReceipt": {
         "file": "checks/elevator-tank-scale.json",
-        "sha256": "a5cfb4d0a04cbd5a2f2b45aa809368a144c829aa62114a64f4936c514c43bb83",
+        "sha256": "0ecd69a1e11afd567e00fd6ffac6bf10e838dccd0625f3cd527720ef6995374a",
         "feasible": true
       },
       "betsOn": "Lowest drivetrain complexity, robust traction, and matched Scale + Rung envelope serving as the tank-vs-swerve ablation baseline.",
@@ -85,25 +85,25 @@
       "name": "Dual-Face Pass-Through Scale + Switch Cycler",
       "concept": {
         "file": "concepts/dualfaces-passthrough-cycler.json",
-        "sha256": "c35432d46bf0a2543b4ae57b628e6d067d75ffb02c4a5fe0248429ac13ca091d"
+        "sha256": "dfbf0235c3e55c775acce65273530aca49899689f1628c6ebcf111f2a4c9f184"
       },
       "behavior": {
         "file": "behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       },
       "allowedBehaviors": [
         {
           "file": "behaviors/cycler-climb.json",
-          "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+          "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
         },
         {
           "file": "behaviors/cycler-park.json",
-          "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+          "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
         }
       ],
       "checkReceipt": {
         "file": "checks/dualfaces-passthrough-cycler.json",
-        "sha256": "b4feaaf9a4b1b5dde8ae8d08d69b4621f79e735fa983f8bc22ebbbd3525b99f4",
+        "sha256": "ac47a55dd5e4d94569fcac3cd98471add90daad55c2ce1277271e48375d63e52",
         "feasible": true
       },
       "betsOn": "Front+back dual-face pass-through scoring carriage eliminates 180 deg turn-around between intake and Scale/Switch release (0.35 s release).",
@@ -119,25 +119,25 @@
       "name": "Low-CG Fast Switch + Vault Banker (Park)",
       "concept": {
         "file": "concepts/compact-switch-vault.json",
-        "sha256": "64c85d3fa87a3bb1f00ef7293630a5ac1c6817886883ed0459ac2327f56ef124"
+        "sha256": "1507291b04f013d8c9ae80ecba1279c01826e8f4de8de9545d7a0b108cadb33e"
       },
       "behavior": {
         "file": "behaviors/cycler-park.json",
-        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+        "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
       },
       "allowedBehaviors": [
         {
           "file": "behaviors/cycler-park.json",
-          "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+          "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
         },
         {
           "file": "behaviors/cycler-no-climb.json",
-          "sha256": "02633e9d942e0456dcdbc68ed7de6c2c9a0315cd7062a969dea8e6a474b9332c"
+          "sha256": "5f69720fc4f3c74cfdb7198d3b99fc994db092323e05bf8984304d94abdb9021"
         }
       ],
       "checkReceipt": {
         "file": "checks/compact-switch-vault.json",
-        "sha256": "2322018fb06d7aa7ff4cfa84106fe265a0a58111884b661b6fb9dc14d8dc73d5",
+        "sha256": "29094fa0a3679015e94a25433d7c34ff2b584f69af203bec4e0cb59b675cf9e1",
         "feasible": true
       },
       "betsOn": "Ultra-low-CG compact chassis (0.62 m stowed, 39.9-46.5 kg, 4.60 m/s) maximizing Switch + Exchange/Vault Power Up cycle rate and tip resistance.",
@@ -152,25 +152,25 @@
       "name": "Pivoting-Arm Scale + Switch Contester",
       "concept": {
         "file": "concepts/pivot-arm-contester.json",
-        "sha256": "664b6a55fee8b2ecf13a972968d386de352cfeb31c065c625e5590fbc41fdea6"
+        "sha256": "fd7d8032efd42c3838e347eac93da4e8ce0150f0fc61cdd2facfc2d908e69511"
       },
       "behavior": {
         "file": "behaviors/cycler-climb.json",
-        "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+        "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
       },
       "allowedBehaviors": [
         {
           "file": "behaviors/cycler-climb.json",
-          "sha256": "36d36a15a2a92a7cf2bebd457de0ce173eea0fa31b26bcbc5cc3ff925cd14cc3"
+          "sha256": "5d43cda73c3c3e95189675acafde167074799a9d07d8c87c09d1ce05c6767457"
         },
         {
           "file": "behaviors/cycler-park.json",
-          "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+          "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
         }
       ],
       "checkReceipt": {
         "file": "checks/pivot-arm-contester.json",
-        "sha256": "e8cd6c65b8a1496a176ea8a885f3f6ab6c0ad0b1dd0283ca111a62a3d312fc24",
+        "sha256": "66bd69126e9927d149f6e07abb4a6ac99edfe97cc55a65c1531cec70e0a2edc2",
         "feasible": true
       },
       "betsOn": "Extended horizontal standoff reach (0.08-0.36 m) and wider heading tolerance (22 deg) for contested dual-face Scale placement plus 2.13 m Rung climb.",
@@ -185,25 +185,25 @@
       "name": "Max-Throughput Non-Climbing Scale Sprinter",
       "concept": {
         "file": "concepts/sprinter-no-climb.json",
-        "sha256": "4d000f82ee6d74a5c354e9d38b03d5f9d2793a12fb1047e42d88d4c5e724a90b"
+        "sha256": "e21d2b0f10d1c96720a56e69113db0d65f664d9fdde86a922dd99b298c108113"
       },
       "behavior": {
         "file": "behaviors/cycler-park.json",
-        "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+        "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
       },
       "allowedBehaviors": [
         {
           "file": "behaviors/cycler-park.json",
-          "sha256": "8dd06696edc65c7d5eb9119d3902baee3e0e1e0a7737f8e2613683b760caa5c3"
+          "sha256": "49f9d708e3606ae32200ba299e755b460c9b9441e31cf180da6ca5f34a3a6593"
         },
         {
           "file": "behaviors/cycler-no-climb.json",
-          "sha256": "02633e9d942e0456dcdbc68ed7de6c2c9a0315cd7062a969dea8e6a474b9332c"
+          "sha256": "5f69720fc4f3c74cfdb7198d3b99fc994db092323e05bf8984304d94abdb9021"
         }
       ],
       "checkReceipt": {
         "file": "checks/sprinter-no-climb.json",
-        "sha256": "7754958278a41c81081b77d4c37580101e9f25893ff526b547207cf44301164d",
+        "sha256": "44a2803222d62baeb871d69d0cf53f9f69ccc2f06e2a2c49a8342d7f1fb7baa3",
         "feasible": true
       },
       "betsOn": "Lightweight high-speed swerve sprinter (40.8-47.4 kg, 4.75 m/s, 2.10 m/s lift) freeing mass and late-match time by relying on LEVITATE or partner climbs under the 3-credit endgame cap.",

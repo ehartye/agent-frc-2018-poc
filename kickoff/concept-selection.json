@@ -8,12 +8,12 @@
   },
   "results": {
     "file": "kickoff/results/ranking.json",
-    "sha256": "d76d0f22c1812a345eae1b08a931ad85217212ca0bb8f634a272f081d395fe7e"
+    "sha256": "09918b4e20efeecf5934aa84fb24cd8f4199f935a9d4d34eed4fe95e561a0d55"
   },
   "concept": {
     "id": "elevator-swerve-scale",
     "file": "kickoff/concepts/elevator-swerve-scale.json",
-    "sha256": "c2d600773151f5ccf9c4b597e3f51d41425103a10f8ea60c05edcb71a08d3bee"
+    "sha256": "4b141712820ea92cc8a3d05f221d86f0d30544008e62aa9bdd8c940e3e974b3d"
   },
   "scenarioId": "ranking",
   "wasFirst": true,
@@ -654,7 +654,7 @@
       3,
       4
     ],
-    "workers": 4,
+    "workers": 8,
     "openAxes": [],
     "openRefereeTests": [
       {

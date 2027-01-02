@@ -1,1 +1,4 @@
 * text=auto eol=lf
+*.gz binary
+*.glb binary
+*.png binary

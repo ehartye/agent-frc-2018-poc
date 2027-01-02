@@ -1,13 +1,13 @@
 {
   "schema": "agent-frc/concept-handoff@1",
-  "handoffId": "ch-elevator-swerve-scale-89d05bcba1",
-  "createdAt": "2027-01-01T23:42:03.362Z",
+  "handoffId": "ch-elevator-swerve-scale-ef2de9126e",
+  "createdAt": "2027-01-02T00:54:17.421Z",
   "origin": {
     "mode": "promoted",
     "selectionFile": "kickoff/concept-selection.json",
     "studyId": "ranking",
     "candidateId": "elevator-swerve-scale",
-    "architectureName": "Elevator Swerve Scale 1.0",
+    "architectureName": "Linear-Elevator Swerve Scale + Rung Climber",
     "basis": "Unanimous #1 across all 5 studies on agent-frc v0.235.0 / kernel a699226: Tier-1 kinematic ranking (+68.88 mean margin, +17.50 worst margin, 2.875 RP, maximumRegret 16.5 — the only candidate positive in all 4 contexts), Tier-2 physics3d solo-scoring (192.0 pts, matchQc PASS, 18-21 cubes, Rung latch 138.7-140.5 s), partners (+14.25 vs -47.62 for non-climbing sprinter-no-climb when partners cannot climb), break-even (#1 with drive.topSpeed >= 12.8 ft/s and liftRate >= 1.4 m/s), and scale-vs-vault (#1, Scale-led beats Switch+Vault-led by +83.5 pts). Statistical status on ranking: pareto-co-leaders (leaderSeparatedFromRunnerUp: false; co-leader sprinter-no-climb at +50.38, pairedGap 18.5 +/- 13.5, collapses to -47.62 in partners). Selected elevator-swerve-scale for full-context robustness and self-sufficient 2.13 m Rung climbing.",
     "actor": {
       "kind": "students",
