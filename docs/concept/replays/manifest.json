@@ -2634,5 +2634,6 @@
       }
     }
   ],
-  "fieldCadSha256": "422bb5500094618b2b70a0e877b8918a8ef3434ffea78df57551064e0214db33"
+  "fieldCadSha256": "422bb5500094618b2b70a0e877b8918a8ef3434ffea78df57551064e0214db33",
+  "fieldGlb": "../../field-cache/422bb5500094618b2b70a0e877b8918a8ef3434ffea78df57551064e0214db33/viewer-field.glb.gz"
 }
